@@ -1,0 +1,375 @@
+<!--
+  Development harness for the app-conversation UI: it stubs the API so the
+  real app.js renders the real screen without a server. It lives outside
+  web/ on purpose — web/ is served to every visitor.
+
+  To use it: copy this file into web/, serve web/ (python3 -m http.server),
+  open /app-conversation-harness.html at 390x844, then delete the copy.
+-->
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="KEMET AI mobile messaging">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <link rel="stylesheet" href="/styles.css">
+  <title>KEMET AI</title>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <button id="backButton" class="icon-button hidden" aria-label="رجوع">→</button>
+      <div class="brand">
+        <div class="brand-mark"><img src="/icons/icon-192.png" alt="KEMET" width="42" height="42"></div>
+        <div>
+          <strong>KEMET AI</strong>
+          <small id="connectionState">متصل بالخادم</small>
+        </div>
+      </div>
+      <button id="refreshButton" class="icon-button" aria-label="تحديث">↻</button>
+      <button id="logoutButton" class="icon-button hidden" aria-label="خروج">⏻</button>
+    </header>
+
+    <main>
+      <section id="authPanel" class="panel hidden">
+        <div class="section-heading">
+          <div>
+            <h1 id="authTitle">تسجيل الدخول</h1>
+            <p id="authSubtitle">ادخل إلى حسابك في KEMET</p>
+          </div>
+        </div>
+
+        <form id="authForm" class="auth-form">
+          <label class="field">
+            <span>البريد الإلكتروني</span>
+            <input id="authEmail" type="email" autocomplete="username"
+              inputmode="email" required>
+          </label>
+
+          <label class="field hidden" id="displayNameField">
+            <span>الاسم</span>
+            <input id="authDisplayName" type="text" autocomplete="name"
+              maxlength="100">
+          </label>
+
+          <label class="field">
+            <span>كلمة المرور</span>
+            <input id="authPassword" type="password" autocomplete="current-password"
+              minlength="12" required>
+          </label>
+
+          <button id="authSubmit" type="submit" class="primary-button">تسجيل الدخول</button>
+          <button id="authToggle" type="button" class="link-button">ليس لديك حساب؟ إنشاء حساب</button>
+          <p class="send-hint">كلمة المرور ١٢ حرفًا على الأقل.</p>
+        </form>
+      </section>
+
+      <section id="conversationPanel" class="panel">
+        <div class="section-heading">
+          <div>
+            <h1>المحادثات</h1>
+            <p>رسائلك واتصالاتك</p>
+          </div>
+          <button id="todayButton" class="install-button">اليوم</button>
+          <button id="remindersButton" class="install-button">التذكيرات ⏰</button>
+          <button id="settingsButton" class="install-button">الإعدادات ⚙</button>
+          <button id="installButton" class="install-button hidden">تثبيت التطبيق</button>
+        </div>
+
+        <div class="chat-controls">
+          <button id="newChatButton" class="primary-button" type="button">محادثة جديدة</button>
+          <input id="chatSearch" class="chat-search" type="search"
+                 placeholder="ابحث في المحادثات" autocomplete="off" />
+        </div>
+
+        <div id="conversationList" class="conversation-list">
+          <div class="empty-state">جاري تحميل المحادثات...</div>
+        </div>
+      </section>
+
+      <section id="settingsPanel" class="panel hidden">
+        <div class="section-heading">
+          <div>
+            <h1>الإعدادات</h1>
+            <p>مفتاح الذكاء الاصطناعي اللي بيكتب مسودات الردود.</p>
+          </div>
+        </div>
+
+        <div id="statusPanel" class="status-panel" aria-live="polite">
+          <div class="status-grid" id="statusGrid"></div>
+          <ul id="statusMissing" class="status-missing"></ul>
+          <p id="statusLast" class="send-hint"></p>
+        </div>
+
+        <div id="pendingBox" class="status-panel hidden">
+          <strong>جهات منتظرة تأكيدك</strong>
+          <p class="send-hint">دي أرقام أو شاتات بعتتلك ومحدش رد عليها. اضغط "ده أنا" لو تعرفها.</p>
+          <div id="pendingList" class="conversation-list"></div>
+        </div>
+
+        <p id="brainState" class="send-hint"></p>
+
+        <form id="settingsForm" class="auth-form" autocomplete="off">
+          <label class="field">
+            <span>رابط المزوّد (Base URL)</span>
+            <input id="settingsBaseUrl" type="url" dir="ltr" required>
+          </label>
+          <label class="field">
+            <span>الموديل</span>
+            <input id="settingsModel" type="text" dir="ltr" required>
+          </label>
+
+          <div id="keySaved" class="key-saved hidden">
+            <span>مفتاح API: <strong>محفوظ ✓</strong></span>
+            <button id="keyChange" type="button" class="link-button">تغيير</button>
+          </div>
+          <label class="field" id="keyField">
+            <span>مفتاح API</span>
+            <input id="settingsKey" type="password" dir="ltr"
+              autocomplete="new-password" spellcheck="false">
+          </label>
+
+          <button id="settingsSave" type="submit" class="primary-button">حفظ</button>
+          <button id="settingsTest" type="button" class="link-button">جرّب المفتاح</button>
+          <p id="testResult" class="send-hint" role="status"></p>
+        </form>
+
+        <section class="settings-block" id="telegramBlock">
+          <h2>تليجرام</h2>
+          <div id="tgSaved" class="key-saved hidden">
+            <span>توكن البوت: <strong>محفوظ ✓</strong></span>
+            <button id="tgChange" type="button" class="link-button">تغيير</button>
+          </div>
+          <label class="field" id="tgField">
+            <span>توكن البوت (من BotFather)</span>
+            <input id="tgToken" type="password" dir="ltr" autocomplete="new-password" spellcheck="false">
+          </label>
+          <button id="tgSave" type="button" class="primary-button">حفظ</button>
+          <button id="tgTest" type="button" class="link-button">جرّب</button>
+          <label class="field">
+            <span>عنوان السيرفر العام (https://...)</span>
+            <input id="tgPublicUrl" type="url" dir="ltr" placeholder="https://kemet.example.com">
+          </label>
+          <button id="tgWebhook" type="button" class="link-button">اربط تليجرام بالسيرفر</button>
+          <p id="tgResult" class="send-hint" role="status"></p>
+        </section>
+
+        <section class="settings-block" id="whatsappBlock">
+          <h2>واتساب</h2>
+          <div id="waSaved" class="key-saved hidden">
+            <span>Access token: <strong>محفوظ ✓</strong></span>
+            <button id="waChange" type="button" class="link-button">تغيير</button>
+          </div>
+          <label class="field" id="waTokenField">
+            <span>Access token</span>
+            <input id="waToken" type="password" dir="ltr" autocomplete="new-password" spellcheck="false">
+          </label>
+          <label class="field">
+            <span>Phone number ID</span>
+            <input id="waPhone" type="text" dir="ltr" inputmode="numeric" autocomplete="off">
+          </label>
+          <label class="field">
+            <span>App secret <small id="waSecretState"></small></span>
+            <input id="waSecret" type="password" dir="ltr" autocomplete="new-password" spellcheck="false">
+          </label>
+          <label class="field">
+            <span>Verify token <small id="waVerifyState"></small></span>
+            <input id="waVerify" type="password" dir="ltr" autocomplete="new-password" spellcheck="false">
+          </label>
+          <button id="waSave" type="button" class="primary-button">حفظ</button>
+          <button id="waTest" type="button" class="link-button">جرّب</button>
+          <p class="send-hint" dir="ltr" style="text-align:left">Webhook: /webhooks/whatsapp</p>
+          <p id="waResult" class="send-hint" role="status"></p>
+        </section>
+
+      </section>
+
+      <section id="todayPanel" class="panel hidden">
+        <div class="section-heading">
+          <div>
+            <h1>اليوم</h1>
+            <p id="todaySummary">جاري التحميل...</p>
+          </div>
+        </div>
+
+        <div class="status-panel">
+          <div class="status-grid" id="todayStatus"></div>
+          <p id="todayBrain" class="send-hint"></p>
+        </div>
+
+        <h2 class="today-title">تذكيرات الـ ٢٤ ساعة الجاية</h2>
+        <div id="todayReminders" class="conversation-list"></div>
+
+        <h2 class="today-title">ردود مستنية موافقتك</h2>
+        <div id="todayDrafts" class="conversation-list"></div>
+
+        <section class="settings-block" id="briefingBlock">
+          <h2 class="today-title">ملخص الصبح على تليجرام</h2>
+          <p class="send-hint">مقفول لحد ما تفتحه. بيتبعت مرة واحدة في اليوم، والشغّال لازم يكون شغال.</p>
+          <label class="field check-field">
+            <input id="briefingEnabled" type="checkbox">
+            <span>ابعتلي ملخص كل يوم</span>
+          </label>
+          <label class="field">
+            <span>يوصل لمين</span>
+            <select id="briefingRecipient"></select>
+          </label>
+          <label class="field">
+            <span>الساعة (بتوقيت القاهرة)</span>
+            <input id="briefingAt" type="time" dir="ltr" value="07:30">
+          </label>
+          <button id="briefingSave" type="button" class="primary-button">حفظ</button>
+          <p id="briefingResult" class="send-hint" role="status"></p>
+        </section>
+      </section>
+
+      <section id="remindersPanel" class="panel hidden">
+        <div class="section-heading">
+          <div>
+            <h1>التذكيرات</h1>
+            <p>بتوقيت القاهرة. كل تذكير بيظهر كمسودة تستنى موافقتك.</p>
+          </div>
+        </div>
+
+        <form id="reminderForm" class="auth-form">
+          <label class="field">
+            <span>المحادثة</span>
+            <select id="reminderRecipient" required></select>
+          </label>
+          <label class="field">
+            <span>نص التذكير</span>
+            <input id="reminderMessage" type="text" maxlength="4000" required>
+          </label>
+          <label class="field">
+            <span>الموعد (توقيت القاهرة)</span>
+            <input id="reminderAt" type="datetime-local" required>
+          </label>
+          <label class="field">
+            <span>التكرار</span>
+            <select id="reminderRecurrence">
+              <option value="once">مرة واحدة</option>
+              <option value="daily">كل يوم</option>
+              <option value="weekly">كل أسبوع</option>
+              <option value="interval">كل فترة (بالدقايق)</option>
+            </select>
+          </label>
+          <label class="field hidden" id="reminderIntervalField">
+            <span>كل كام دقيقة (٥ على الأقل)</span>
+            <input id="reminderInterval" type="number" min="5" step="1" value="60">
+          </label>
+          <button id="reminderSubmit" type="submit" class="primary-button">حفظ التذكير</button>
+          <button id="reminderCancel" type="button" class="link-button hidden">إلغاء التعديل</button>
+        </form>
+
+        <div id="reminderList" class="conversation-list">
+          <div class="empty-state">لا توجد تذكيرات.</div>
+        </div>
+      </section>
+
+      <section id="chatPanel" class="panel hidden">
+        <div class="chat-heading">
+          <div class="contact-avatar" id="contactAvatar">ك</div>
+          <div class="contact-info">
+            <strong id="chatTitle">المحادثة</strong>
+            <small id="chatSubtitle"></small>
+          </div>
+        </div>
+
+        <div id="messageList" class="message-list">
+          <div class="empty-state">اختر محادثة للبدء</div>
+        </div>
+
+        <div class="composer-tools">
+          <button id="attachToggle" type="button" class="link-button">إرفاق ملف</button>
+          <button id="ringToggle" type="button" class="link-button">نغمة</button>
+          <button id="templateToggle" type="button" class="link-button">إرسال قالب واتساب</button>
+          <input id="attachInput" type="file" class="hidden"
+            accept="image/*,audio/*,.pdf,.doc,.docx,.xls,.xlsx,.txt,.csv">
+        </div>
+
+        <form id="ringForm" class="auth-form template-form hidden">
+          <p class="field-hint">
+            النغمة تُقرأ بصوت عالٍ وتتبعت كرسالة صوتية، وتتكرر لحد ما يرد
+            عليك أو تخلص مراتها. الموافقة هنا واحدة لكل التكرارات.
+          </p>
+          <label class="field">
+            <span>الرسالة</span>
+            <input id="ringMessage" type="text" maxlength="500" required>
+          </label>
+          <label class="field">
+            <span>كل كام دقيقة (٢ إلى ٦٠)</span>
+            <input id="ringInterval" type="number" min="2" max="60" step="1" value="5">
+          </label>
+          <label class="field">
+            <span>أقصى عدد مرات (١ إلى ١٠)</span>
+            <input id="ringRepeats" type="number" min="1" max="10" step="1" value="5">
+          </label>
+          <button id="ringSubmit" type="submit" class="primary-button">شغّل النغمة</button>
+        </form>
+
+        <div id="ringBanner" class="ring-banner hidden"></div>
+
+        <form id="templateForm" class="auth-form template-form hidden">
+          <label class="field">
+            <span>اسم القالب</span>
+            <input id="templateName" type="text" value="hello_world" required>
+          </label>
+          <label class="field">
+            <span>اللغة</span>
+            <input id="templateLang" type="text" value="en_US" required>
+          </label>
+          <label class="field">
+            <span>المتغيرات (افصل بفاصلة، اتركها فارغة إن لم توجد)</span>
+            <input id="templateVars" type="text" placeholder="Ahmed,1234">
+          </label>
+          <button id="templateSend" type="submit" class="primary-button">إرسال القالب</button>
+        </form>
+
+        <form id="sendForm" class="send-form">
+          <textarea id="messageInput" rows="1" maxlength="4096"
+            placeholder="اكتب رسالتك..." required></textarea>
+          <button id="regenerateButton" type="button" class="ghost-button"
+            aria-label="إعادة توليد الرد" title="إعادة توليد الرد">↻ رد جديد</button>
+          <button id="sendButton" type="submit" aria-label="إرسال">➤</button>
+        </form>
+        <p class="send-hint" id="sendHint">تُرسل الرسائل عبر خادم KEMET.</p>
+      </section>
+    </main>
+
+    <div id="notice" class="notice hidden" role="status"></div>
+  </div>
+
+<script>
+// Visual harness: a canned API so the real app.js renders the real UI.
+const __json = (data, status = 200) =>
+  Promise.resolve(new Response(JSON.stringify(data), {
+    status, headers: { "Content-Type": "application/json" },
+  }));
+window.fetch = (input, options = {}) => {
+  const url = typeof input === "string" ? input : input.url;
+  const method = (options.method || "GET").toUpperCase();
+  if (url.includes("/app-conversations") && method === "POST" && !url.includes("/ask"))
+    return __json({ id: "app-1", title: "", created_at: new Date().toISOString() });
+  if (url.includes("/app-conversations") && url.includes("/messages"))
+    return __json({ items: [
+      { id: "m1", direction: "inbound", body: "اشرحلي الفرق بين المبتدأ والخبر", status: "approved", created_at: new Date().toISOString() },
+      { id: "m2", direction: "outbound", body: "المبتدأ اسم مرفوع بنبدأ بيه الجملة، والخبر هو اللي بيكمّل المعنى وبيقولنا حاجة عنه.", status: "draft", created_at: new Date().toISOString() },
+    ]});
+  if (url.includes("/conversations")) return __json({ items: [] });
+  return __json({});
+};
+localStorage.setItem("kemet-intro-seen-v1", "1");
+setTimeout(() => {
+  const button = document.getElementById("newChatButton");
+  if (button) button.click();
+}, 300);
+</script>
+  <script src="/intro.js" defer></script>
+  <script src="/conversations.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E2E — الرد المتدفّق</title>
+<link rel="stylesheet" href="/styles.css">
+<script src="/theme.js"></script>
+<script src="/chat_stream.js"></script>
+<style>
+  .stream-screen { padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .msg { max-width: 86%; padding: 11px 14px; border-radius: 16px; line-height: 1.7; font-size: 15px; }
+  .msg.user { align-self: flex-start; background: var(--accent); color: #14100a; }
+  .msg.bot { align-self: flex-end; background: var(--surface); border: 1px solid rgba(127,127,127,.22); }
+  .msg.bot.streaming::after {
+    content: "▍"; margin-inline-start: 2px; opacity: .8; animation: blink 1s steps(2) infinite;
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+  .composer { position: fixed; inset-inline: 0; bottom: 0; display: flex; gap: 8px; padding: 10px 12px;
+    background: var(--surface); border-top: 1px solid rgba(127,127,127,.2); }
+  .composer input { flex: 1; min-height: 44px; border-radius: 22px; border: 1px solid rgba(127,127,127,.3);
+    background: transparent; color: inherit; padding: 0 14px; font: inherit; }
+  .stop { display: none; }
+  .stop.on { display: inline-flex; }
+</style>
+</head>
+<body>
+<div class="stream-screen" id="chat">
+  <div class="msg user" id="question">الساعة كام دلوقتي؟</div>
+  <div class="msg bot streaming" id="reply"></div>
+</div>
+<div class="composer">
+  <input id="input" placeholder="اكتب رسالتك…" value="">
+  <button class="stop" id="stop" type="button">وقف</button>
+</div>
+<script>
+const EMAIL = "stream-" + Date.now() + "@example.com";
+const PASSWORD = "عبارة-اختبار-طويلة-123";
+async function post(path, body) {
+  const r = await fetch(path, { method: "POST", headers: { "content-type": "application/json" },
+    body: JSON.stringify(body), credentials: "same-origin" });
+  return r.status;
+}
+(async () => {
+  await post("/auth/register", { email: EMAIL, password: PASSWORD, display_name: "ستريم" });
+  await post("/auth/login", { email: EMAIL, password: PASSWORD });
+  const appearance = await fetch("/api/appearance", { credentials: "same-origin" }).then(r => r.json()).catch(() => null);
+  if (appearance && window.KemetTheme) {
+    KemetTheme.apply(document, KemetTheme.pick(appearance.themes, appearance.current, appearance.default));
+  }
+  const reply = document.getElementById("reply");
+  const stopButton = document.getElementById("stop");
+  const input = document.getElementById("input");
+  const question = document.getElementById("question");
+  const controller = new AbortController();
+  // زي الشات الحقيقي: النص بيتنقل لفقاعة المستخدم ومربع الكتابة بيتفضّى
+  question.textContent = input.value.trim() || "الساعة كام دلوقتي؟";
+  input.value = "";
+  stopButton.classList.add("on");
+  stopButton.addEventListener("click", () => controller.abort());
+  let result = { ok: false, text: "" };
+  try {
+    result = await KemetChatStream.send("/api/chat/stream", {
+      body: { message: "الساعة كام دلوقتي؟" },
+      signal: controller.signal,
+      onDelta: (delta, all) => { reply.textContent = all; }
+    });
+  } finally {
+    // الحالة النهائية لازم تترجع مهما حصل: المؤشر بيقف وزرار الوقف بيختفي
+    reply.classList.remove("streaming");
+    stopButton.classList.remove("on");
+    document.title = "E2E stream " + (result.ok ? "ok" : "fail") +
+      " len=" + (result.text || "").length;
+  }
+})();
+</script>
+</body>
+</html>

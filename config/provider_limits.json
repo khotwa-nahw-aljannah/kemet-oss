@@ -1,0 +1,139 @@
+{
+  "_note": "حدود المزوّدين المجانية كبيانات، مش أرقام في الكود. كل رقم معاه مصدره وتاريخ التحقق وحالته: declared = مقروء من صفحة المزوّد، observed = مقروء من هيدرز/جسم 429 وقت التشغيل. اللي مش معلن بيبقى null — ممنوع نخمّنه.",
+  "verified_on": "2026-12-15",
+  "providers": {
+    "groq": {
+      "source": "https://console.groq.com/docs/rate-limits",
+      "note": "الحدود على مستوى المؤسسة، والجدول في الصفحة هو الأساس للموديلات المعلنة.",
+      "models": {
+        "openai/gpt-oss-120b": {
+          "rpd": 100,
+          "rpm": 10,
+          "tpm": 8000,
+          "state": "declared",
+          "verified_on": "2026-12-15"
+        },
+        "openai/gpt-oss-20b": {
+          "rpd": 100,
+          "rpm": 10,
+          "tpm": 8000,
+          "state": "declared",
+          "verified_on": "2026-12-15"
+        },
+        "whisper-large-v3": {
+          "rpd": 100,
+          "rpm": 10,
+          "ash": 1800,
+          "asd": 7200,
+          "state": "declared",
+          "verified_on": "2026-12-15"
+        }
+      }
+    },
+    "gemini": {
+      "source": "https://ai.google.dev/gemini-api/docs/rate-limits",
+      "note": "صفحة جوجل بتقول الحدود لكل مشروع ولكل موديل، وبتتنفّذ على RPM/TPM/RPD، وبتتصفّر منتصف الليل بتوقيت المحيط الهادي (= ١٠ الصبح بتوقيت القاهرة). الأرقام التفاعلية بتتقرا من لوحة Rate Limit في AI Studio للحساب — قرأناها ١٧ ديسمبر ٢٠٢٦ لمشروع kemet.",
+      "models": {
+        "gemini-3.5-flash-lite": {
+          "rpd": 500,
+          "rpm": 15,
+          "tpm": 250000,
+          "state": "declared",
+          "verified_on": "2026-12-17",
+          "source": "https://aistudio.google.com/app/rate-limit?project=gen-lang-client-0198356392",
+          "note": "لوحة Rate Limit في AI Studio، مشروع kemet (gen-lang-client-0198356392)، Free tier، مقروءة ١٧ ديسمبر ٢٠٢٦: ١٥ RPM · 250K TPM · ٥٠٠ RPD. ده الموديل الافتراضي للشات."
+        },
+        "gemini-4-hydrogen": {
+          "rpd": 20,
+          "rpm": 5,
+          "tpm": 250000,
+          "state": "declared",
+          "verified_on": "2026-12-17",
+          "source": "https://aistudio.google.com/app/rate-limit?project=gen-lang-client-0198356392",
+          "note": "نفس اللوحة، نفس اليوم: ٥ RPM · ٢٠ RPD — عشان كده مش الافتراضي. سايبينه هنا عشان الرقم معلن ومصدره معروف بدل ما يتشال بلا أثر."
+        }
+      }
+    },
+    "pollinations": {
+      "source": "https://github.com/pollinations/pollinations",
+      "note": "بلا مفتاح ومفيش جدول حدود معلن؛ بنحط سقف تشغيلي محلي بس.",
+      "models": {
+        "openai-fast": {
+          "rpd": null,
+          "rpm": null,
+          "tpm": null,
+          "state": "unpublished",
+          "verified_on": "2026-12-15"
+        }
+      }
+    },
+    "cloudflare": {
+      "models": {
+        "@cf/deepseek-ai/deepseek-v4.1-flash-1214": {
+          "rpd": 0,
+          "rpm": null,
+          "tpm": null,
+          "state": "excluded: paid",
+          "source": "https://developers.cloudflare.com/changelog/post/2026-12-14-deepseek-v4.1-flash-1214-workers-ai/",
+          "note": "Paid access required — not on Workers Free billing; billed per token ($0.30/M in, $1.20/M out), not neurons. ممنوع كمسار أساسي أو احتياطي.",
+          "checked_at": "2026-12-15",
+          "verified_on": "2026-12-15"
+        },
+        "@cf/meta/llama-3.1-8b-instruct-fp8-fast": {
+          "rpd": 450,
+          "rpm": 300,
+          "tpm": null,
+          "state": "derived",
+          "neurons_per_m_input": 4119,
+          "neurons_per_m_output": 34868,
+          "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "limits_source": "https://developers.cloudflare.com/workers-ai/platform/limits/",
+          "note": "الموديل الافتراضي للأسئلة العادية. ١٠٬٠٠٠ نيورون/يوم مجانًا (تتصفّر ٠٠:٠٠ UTC). الحساب: ٤٬١١٩ إدخال + ٣٤٬٨٦٨ خرج لكل مليون توكن؛ إجابة عادية ~٥٠٠ توكن إدخال و~٤٠٠ خرج ⇒ ~٢٢ نيورون للإجابة ⇒ ~٤٥٠ إجابة/يوم. الرقم ده حساب من سعرين معلنيّن، مش سقف معلن من كلاودفلير.",
+          "checked_at": "2026-12-17",
+          "verified_on": "2026-12-17"
+        },
+        "@cf/qwen/qwen3.8-27b": {
+          "rpd": 50,
+          "rpm": 300,
+          "tpm": null,
+          "state": "derived",
+          "neurons_per_m_input": 40909,
+          "neurons_per_m_output": 290909,
+          "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "limits_source": "https://developers.cloudflare.com/workers-ai/platform/limits/",
+          "note": "بيتحجز للسؤال اللي محتاج استدلال (model_choice) وكموديل احتياطي. نفس الحساب: ~١٩٨ نيورون للإجابة ⇒ ~٥٠ إجابة/يوم من الـ١٠٬٠٠٠. مش سقف معلن، ده حساب.",
+          "checked_at": "2026-12-17",
+          "verified_on": "2026-12-17"
+        }
+      }
+    },
+    "kilo": {
+      "source": "https://kilo.ai/docs/getting-started/rate-limits-and-costs",
+      "note": "الصفحة بتعلن سقف ساعي مش يومي: «Free models: 200 requests per hour per IP» (اتقرت ١٦ ديسمبر ٢٠٢٦). اليومي = ٢٠٠×٢٤ حساب على الرقم المعلن، مش رقم مخمّن. الحاجز التشغيلي (٨٠٠) هو الأضيق فبيحكم.",
+      "models": {
+        "upstage/solar-mini-4-5-free": {
+          "rpd": 4800,
+          "rph": 200,
+          "rpm": 3,
+          "tpm": null,
+          "state": "declared",
+          "verified_on": "2026-12-16",
+          "source": "https://kilo.ai/docs/getting-started/rate-limits-and-costs"
+        }
+      }
+    },
+    "horde": {
+      "source": "https://aihorde.net/",
+      "note": "Horde مابينشرش سقف يومي: العمالة متطوعين والأولوية بالكريدت مش بعدد الطلبات. الرقم ١٥٠ حارس تشغيلي محلي (اختيارنا) مش حد من Horde — اترفع من ٥٠ في ١٨ ديسمبر ٢٠٢٦ بقرار الوالد لأنه المزوّد الوحيد اللي كان بيرد فعلًا (٢.٥ ثانية)، ومخصص لرسايل أحمد الحقيقية بس: الحملة ممنوعة عليه في الكود. الرجوع بكوميت واحد.",
+      "models": {
+        "koboldcpp/Apertus-v1.5-8B": {
+          "rpd": 150,
+          "rpm": null,
+          "tpm": null,
+          "state": "operational-guard",
+          "verified_on": "2026-12-18"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+KEMET/
+├── migrations/
+│   ├── 0290_module_adapters.sql          (b) Auth, memory and vault tables/adapters
+│   ├── 0297_unified_core.sql             (a) Reconstructed core; kemet_users dependency
+│   ├── 0298_connectors_outbox.sql        (a) Connector accounts, recipients, outbox, events
+│     └── 0299_legacy_data_cutover.sql    (a) Legacy delivery cutover and quarantine
+│
+├── app/
+│   ├── main.py                           (b) FastAPI application and router mounting
+│   ├── config.py                         (b) Environment-backed settings
+│   ├── db.py                             (b) Async PostgreSQL engine and session factory
+│   ├── security.py                       (b) Existing authenticated-session and CSRF helpers
+│   ├── dependencies.py                   (b) Shared request dependencies
+│   ├── auth_service.py                   (b) Registration, login, logout and session lifecycle
+│   ├── auth_routes.py                    (b) Authentication HTTP routes
+│   ├── api.py                            (a) Mobile PWA API router
+│   ├── outbox_repository.py               (a) Drafts, approvals, events and safety operations
+│   ├── outbox_worker.py                   (a) Outbox delivery worker
+│   ├── delivery_reconciliation.py         (a) Telegram/WhatsApp delivery reconciliation
+│   ├── whatsapp_webhook.py                (a) WhatsApp status webhook and signature verification
+│   ├── telegram_webhook.py                (b) Telegram webhook verification and inbound handling
+│   ├── connector_accounts.py              (b) Owner-scoped connector account access
+│   ├── recipient_registry.py              (b) Trusted recipient verification and opt-in
+│   ├── adapters/
+│   │   ├── __init__.py                    (b) Adapter package
+│   │   ├── auth.py                        (b) Auth dependencies exposed to API
+│   │   ├── memory.py                      (b) PostgreSQL memory adapter
+│   │   ├── vault.py                       (b) Encrypted vault adapter and secret resolver
+│   │   ├── telegram.py                    (b) Telegram Bot API adapter
+│   │   └── whatsapp.py                    (b) Official WhatsApp Cloud API adapter
+│   ├── memory_repository.py               (b) Owner-scoped memory persistence
+│   ├── vault_repository.py                (b) Encrypted-envelope persistence
+│   ├── task_repository.py                 (b) Durable task queue persistence
+│   ├── task_worker.py                     (b) Background task worker
+│   └── routes/
+│       ├── account_routes.py              (b) Account/session routes
+│       └── connector_routes.py            (b) Connector management routes
+│
+├── docs/
+│   └── api_contract.md                    (a) PWA HTTP API contract
+│
+├── tests/
+│   ├── conftest.py                        (b) PostgreSQL integration fixtures
+│   ├── test_outbox_reconciliation.py      (a) Reconciliation unit tests
+│   └── test_integration_outbox_flow.py   (b) Real PostgreSQL outbox integration tests
+│
+├── web/
+│   ├── index.html                         (a) Mobile PWA shell
+│   ├── app.js                             (a) Conversation and messaging client
+│   ├── styles.css                         (a) Mobile-first RTL-friendly styling
+│   ├── manifest.webmanifest               (a) Installable PWA manifest
+│   └── sw.js                              (a) Offline static-shell service worker
+│
+├── docker-compose.test.yml                (b) Local PostgreSQL test service
+├── requirements.txt                       (b) Python dependencies
+├── .env.example                           (b) Environment variable template
+├── README.md                              (b) Setup, migrations and operation guide
+└── .gitignore                             (b) Local secrets, caches and generated files

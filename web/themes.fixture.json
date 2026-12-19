@@ -1,0 +1,176 @@
+{
+ "themes": [
+  {
+   "key": "cleopatra-light",
+   "palette": "cleopatra",
+   "mode": "light",
+   "label": "الفرعوني — فاتح",
+   "colors": {
+    "bg": "#FBF7EE",
+    "fg": "#161616",
+    "accent": "#D4AF37",
+    "surface": "#F1E7D2"
+   }
+  },
+  {
+   "key": "cleopatra-dark",
+   "palette": "cleopatra",
+   "mode": "dark",
+   "label": "الفرعوني — غامق",
+   "colors": {
+    "bg": "#0B0B0F",
+    "fg": "#F7F5EF",
+    "accent": "#D4AF37",
+    "surface": "#1A1712"
+   }
+  },
+  {
+   "key": "nile-light",
+   "palette": "nile",
+   "mode": "light",
+   "label": "النيل — فاتح",
+   "colors": {
+    "bg": "#F2FAF8",
+    "fg": "#161616",
+    "accent": "#2A9D8F",
+    "surface": "#DCEEE9"
+   }
+  },
+  {
+   "key": "nile-dark",
+   "palette": "nile",
+   "mode": "dark",
+   "label": "النيل — غامق",
+   "colors": {
+    "bg": "#07211F",
+    "fg": "#F7F5EF",
+    "accent": "#2A9D8F",
+    "surface": "#0F3B36"
+   }
+  },
+  {
+   "key": "papyrus-light",
+   "palette": "papyrus",
+   "mode": "light",
+   "label": "البردية — فاتح",
+   "colors": {
+    "bg": "#FBF3E4",
+    "fg": "#161616",
+    "accent": "#B5651D",
+    "surface": "#F0E1C8"
+   }
+  },
+  {
+   "key": "papyrus-dark",
+   "palette": "papyrus",
+   "mode": "dark",
+   "label": "البردية — غامق",
+   "colors": {
+    "bg": "#20180F",
+    "fg": "#F7F5EF",
+    "accent": "#B5651D",
+    "surface": "#332617"
+   }
+  },
+  {
+   "key": "lapis-light",
+   "palette": "lapis",
+   "mode": "light",
+   "label": "اللازورد — فاتح",
+   "colors": {
+    "bg": "#F4F6FF",
+    "fg": "#161616",
+    "accent": "#3B5BDB",
+    "surface": "#E2E7FB"
+   }
+  },
+  {
+   "key": "lapis-dark",
+   "palette": "lapis",
+   "mode": "dark",
+   "label": "اللازورد — غامق",
+   "colors": {
+    "bg": "#0A1030",
+    "fg": "#F7F5EF",
+    "accent": "#3B5BDB",
+    "surface": "#141C46"
+   }
+  },
+  {
+   "key": "alabaster-light",
+   "palette": "alabaster",
+   "mode": "light",
+   "label": "الرخام — فاتح",
+   "colors": {
+    "bg": "#FDFCF8",
+    "fg": "#161616",
+    "accent": "#9C6B2F",
+    "surface": "#EFECE2"
+   }
+  },
+  {
+   "key": "alabaster-dark",
+   "palette": "alabaster",
+   "mode": "dark",
+   "label": "الرخام — غامق",
+   "colors": {
+    "bg": "#15140F",
+    "fg": "#F7F5EF",
+    "accent": "#9C6B2F",
+    "surface": "#24221A"
+   }
+  },
+  {
+   "key": "cleopatra_royal-light",
+   "palette": "cleopatra_royal",
+   "mode": "light",
+   "label": "كليوباترا الملكي — فاتح",
+   "colors": {
+    "bg": "#FCF8EF",
+    "fg": "#161616",
+    "accent": "#E3C05A",
+    "surface": "#EFE5CF"
+   }
+  },
+  {
+   "key": "cleopatra_royal-dark",
+   "palette": "cleopatra_royal",
+   "mode": "dark",
+   "label": "كليوباترا الملكي — غامق",
+   "colors": {
+    "bg": "#0A0B14",
+    "fg": "#F7F5EF",
+    "accent": "#E3C05A",
+    "surface": "#161A2B"
+   }
+  },
+  {
+   "key": "cleopatra_sun-light",
+   "palette": "cleopatra_sun",
+   "mode": "light",
+   "label": "كليوباترا الشمسي — فاتح",
+   "colors": {
+    "bg": "#FDF7E9",
+    "fg": "#161616",
+    "accent": "#B4762A",
+    "surface": "#F3E4C6"
+   }
+  },
+  {
+   "key": "cleopatra_sun-dark",
+   "palette": "cleopatra_sun",
+   "mode": "dark",
+   "label": "كليوباترا الشمسي — غامق",
+   "colors": {
+    "bg": "#171008",
+    "fg": "#F7F5EF",
+    "accent": "#B4762A",
+    "surface": "#2A1D10"
+   }
+  }
+ ],
+ "default": {
+  "palette": "cleopatra_royal",
+  "mode": "dark"
+ }
+}

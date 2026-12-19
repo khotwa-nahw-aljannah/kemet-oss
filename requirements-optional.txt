@@ -1,0 +1,8 @@
+# Optional extras. The app starts and works without them.
+# Text to speech for rings. Both are free and need no key. edge-tts gives an
+# Egyptian Arabic voice; gTTS is the fallback when edge-tts is blocked.
+edge-tts==7.0.0
+gTTS==2.5.4
+# Pillow draws the study table PNG (~3 MB wheel, no other dependencies; the
+# Arabic shaping comes from its bundled Raqm).
+Pillow==12.3.0

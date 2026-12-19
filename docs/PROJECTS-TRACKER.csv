@@ -1,0 +1,304 @@
+repo,url,license,readme_bullets,first_capability,status
+SillyTavern/SillyTavern,https://github.com/SillyTavern/SillyTavern,AGPL-3.0,3,واجهة أمامية لموديلات اللغة موجهة للمستخدم المتقدّم (شخصيات، سياق، أدوات),متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+anthropics/anthropic-sdk-python,https://github.com/anthropics/anthropic-sdk-python,Apache-2.0,4,عميل Python رسمي لواجهة Claude API: رسائل، أدوات، بث، ومهام طويلة,متحقّق: ترخيص + قدرات
+great-expectations/great_expectations,https://github.com/great-expectations/great_expectations,Apache-2.0,4,تعريف توقّعات على البيانات والتحقق منها قبل الاعتماد عليها,متحقّق: ترخيص + قدرات
+huggingface/peft,https://github.com/huggingface/peft,Apache-2.0,4,ضبط دقيق منخفض التكلفة (LoRA وأمثاله) لتكييف موديلات كبيرة بدون إعادة تدريبها كاملة,متحقّق: ترخيص + قدرات
+huggingface/tokenizers,https://github.com/huggingface/tokenizers,Apache-2.0,4,محرّك ترميز (tokenization) سريع لكل اللغات والموديلات، Rust مع واجهة Python,متحقّق: ترخيص + قدرات
+immich-app/immich,https://github.com/immich-app/immich,AGPL-3.0,4,بديل self-hosted لجوجل فوتوز: إدارة صور وفيديو عالية الأداء على سيرفرك,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+iterative/dvc,https://github.com/iterative/dvc,Apache-2.0,3,تتبّع نسخ البيانات والموديلات جوه Git + خطوط أنابيب خفيفة + تتبّع تجارب,متحقّق: ترخيص + قدرات
+langchain-ai/langsmith-sdk,https://github.com/langchain-ai/langsmith-sdk,MIT,2,المستودع ده اتحوّل لأرشيف؛ الـSDK بقى في langsmith-python وlangsmith-javascript,متحقّق ترخيص فقط — المستودع مؤرشف ومتحوّل
+openai/tiktoken,https://github.com/openai/tiktoken,MIT,3,مُرمِّز BPE سريع لموديلات OpenAI (نص ← أرقام والعكس),متحقّق: ترخيص + قدرات
+wandb/wandb,https://github.com/wandb/wandb,MIT,3,تتبّع وتصوير كل أجزاء مسار تدريب الموديل من البيانات للإنتاج,متحقّق: ترخيص + قدرات
+whylabs/whylogs,https://github.com/whylabs/whylogs,Apache-2.0,3,مكتبة مفتوحة لتسجيل أي نوع بيانات ومراقبة جودتها,متحقّق: ترخيص + قدرات
+2noise/ChatTTS,https://github.com/2noise/ChatTTS,AGPL-3.0,16,[ ] Coming Soon...,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+AntonOsika/gpt-engineer,https://github.com/AntonOsika/gpt-engineer,MIT,25,Specify software in natural language,متحقّق: ترخيص + قدرات
+AppFlowy-IO/AppFlowy,https://github.com/AppFlowy-IO/AppFlowy,AGPL-3.0,11,"Download AppFlowy Desktop (macOS, Windows, and Linux)",متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+CherryHQ/cherry-studio,https://github.com/CherryHQ/cherry-studio,AGPL-3.0,27,"🤖 Create agents with their own instructions, workspaces, models, and tool permissions.",متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+DLR-RM/stable-baselines3,https://github.com/DLR-RM/stable-baselines3,MIT,12,newer algorithms are regularly added to the SB3 Contrib repository,متحقّق: ترخيص + قدرات
+Farama-Foundation/Gymnasium,https://github.com/Farama-Foundation/Gymnasium,MIT,8,Classic Control - These are classic reinforcement learning based on real-world problems and physics.,متحقّق: ترخيص + قدرات
+HumanSignal/label-studio,https://github.com/HumanSignal/label-studio,Apache-2.0,25,Try out Label Studio,متحقّق: ترخيص + قدرات
+JaidedAI/EasyOCR,https://github.com/JaidedAI/EasyOCR,Apache-2.0,6,24 September 2024 - Version 1.7.2,متحقّق: ترخيص + قدرات
+Lightning-AI/pytorch-lightning,https://github.com/Lightning-AI/pytorch-lightning,Apache-2.0,27,Models become hardware agnostic,متحقّق: ترخيص + قدرات
+Mintplex-Labs/anything-llm,https://github.com/Mintplex-Labs/anything-llm,MIT,71,Dynamic Model Routing - Automatically route chats to the best provider & model for the conversation based on rules you d,متحقّق: ترخيص + قدرات
+NVIDIA/NeMo-Guardrails,https://github.com/NVIDIA/NeMo-Guardrails,Apache-2.0,7,"AI agents and coding assistants: Check proposed tool calls and returned results with tool rails, or connect an agent thr",متحقّق: ترخيص + قدرات
+NVIDIA/TensorRT-LLM,https://github.com/NVIDIA/TensorRT-LLM,Apache-2.0,119,[12/01] DeCo-Attention: Accurate and Fast 4-Bit Attention for Video Generation in TensorRT LLM,متحقّق: Apache-2.0 (فيه ملف مضمّن بترخيص BSD-3 — إشعار تابع)
+PaddlePaddle/PaddleSpeech,https://github.com/PaddlePaddle/PaddleSpeech,Apache-2.0,80,"📦 Ease of Use: low barriers to install, CLI, Server, and Streaming Server is available to quick-start your journey.",متحقّق: ترخيص + قدرات
+PrefectHQ/fastmcp,https://github.com/PrefectHQ/fastmcp,Apache-2.0,6,Upgrading from FastMCP 3,متحقّق: ترخيص + قدرات
+RasaHQ/rasa,https://github.com/RasaHQ/rasa,Apache-2.0,20,"No setup required: Open the playground, pick a template (Banking, Telecom, Support), and start building in your browser.",متحقّق: ترخيص + قدرات
+SeldonIO/MLServer,https://github.com/SeldonIO/MLServer,Apache-2.0,15,"Multi-model serving, letting users run multiple models within the same",متحقّق: ترخيص + قدرات
+SeldonIO/alibi,https://github.com/SeldonIO/alibi,BUSL-1.1 + Apache-2.0,38,Installation and Usage,مستبعد: ترخيص مختلط (BUSL-1.1) — مينفعش يتدمج
+SeldonIO/seldon-core,https://github.com/SeldonIO/seldon-core,BUSL-1.1 + Apache-2.0,5,"Pipelines: Deploy composable AI applications, leveraging Kafka for realtime data streaming between components",مستبعد: ترخيص مختلط (BUSL-1.1) — مينفعش يتدمج
+UKPLab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,Apache-2.0,41,"#0 (8.61): Berlin had a population of 3,520,031 registered inhabitants in an area of 891.82 square kilometers.",متحقّق: ترخيص + قدرات
+abetlen/llama-cpp-python,https://github.com/abetlen/llama-cpp-python,MIT,35,Low-level access to C API via ctypes interface.,متحقّق: ترخيص + قدرات
+autogluon/autogluon,https://github.com/autogluon/autogluon,Apache-2.0,4,AutoGluon Cloud (Recommended),متحقّق: ترخيص + قدرات
+axolotl-ai-cloud/axolotl,https://github.com/axolotl-ai-cloud/axolotl,Apache-2.0,51,"Reflection's Beam is now supported in Axolotl, with QLoRA and expert-parallel LoRA configs including NVFP4.",متحقّق: ترخيص + قدرات
+browser-use/browser-use,https://github.com/browser-use/browser-use,MIT,21,Path 1: Fully Hosted Cloud: Scale up with a fully hosted agent and browser.,متحقّق: ترخيص + قدرات
+browserbase/stagehand,https://github.com/browserbase/stagehand,MIT,9,⭐ Star this repo — it is how most people find Stagehand,متحقّق: ترخيص + قدرات
+catboost/catboost,https://github.com/catboost/catboost,Apache-2.0,20,Superior quality compared with other GBDT libraries on many datasets.,متحقّق: ترخيص + قدرات
+chidiwilliams/buzz,https://github.com/chidiwilliams/buzz,MIT,16,Transcribe audio and video files or Youtube links,متحقّق: ترخيص + قدرات
+cleanlab/cleanlab,https://github.com/cleanlab/cleanlab,Apache-2.0,8,"Use cleanlab to automatically check every: text, audio, image, or tabular dataset.",متحقّق: ترخيص + قدرات
+comet-ml/opik,https://github.com/comet-ml/opik,Apache-2.0,22,"LLM Evaluation: Datasets, experiments, and LLM-as-a-judge metrics for hallucination detection, moderation, and RAG asses",متحقّق: ترخيص + قدرات
+danielmiessler/Fabric,https://github.com/danielmiessler/Fabric,MIT,99,"v1.4.437 (March 16, 2026) — OpenAI Codex PLugin: Fabric now supports using OpenAI Codex (with your OpenAI subscription) ",متحقّق: ترخيص + قدرات
+dmlc/xgboost,https://github.com/dmlc/xgboost,Apache-2.0,2,Tianqi Chen and Carlos Guestrin. XGBoost: A Scalable Tree Boosting System. In 22nd SIGKDD Conference on Knowledge Discov,متحقّق: ترخيص + قدرات
+doccano/doccano,https://github.com/doccano/doccano,MIT,7,Collaborative annotation,متحقّق: ترخيص + قدرات
+enricoros/big-AGI,https://github.com/enricoros/big-AGI,MIT,89,Develop locally or self-host with Docker on your own infrastructure – guide,متحقّق: ترخيص + قدرات
+espnet/espnet,https://github.com/espnet/espnet,Apache-2.0,173,"ESPnet 202604 — Docker-based CI, PyTorch 2.9.1 support, FastSpeech2 inference ~1.9x faster at batch 8, new recipes (Kiny",متحقّق: ترخيص + قدرات
+evidentlyai/evidently,https://github.com/evidentlyai/evidently,Apache-2.0,14,🔡 Works with tabular and text data.,متحقّق: ترخيص + قدرات
+exo-explore/exo,https://github.com/exo-explore/exo,Apache-2.0,55,Automatic Device Discovery: Devices running exo automatically discover each other - no manual configuration.,متحقّق: ترخيص + قدرات
+explosion/spaCy,https://github.com/explosion/spaCy,MIT,16,Support for 70+ languages,متحقّق: ترخيص + قدرات
+facebookresearch/detectron2,https://github.com/facebookresearch/detectron2,Apache-2.0,4,"Includes new capabilities such as panoptic segmentation, Densepose, Cascade R-CNN, rotated bounding boxes, PointRend,",متحقّق: ترخيص + قدرات
+facebookresearch/faiss,https://github.com/facebookresearch/faiss,MIT,14,memory used per index vector,متحقّق: ترخيص + قدرات
+facebookresearch/segment-anything,https://github.com/facebookresearch/segment-anything,Apache-2.0,6,SAM 2 code: https://github.com/facebookresearch/segment-anything-2,متحقّق: ترخيص + قدرات
+feast-dev/feast,https://github.com/feast-dev/feast,Apache-2.0,73,We welcome contribution to all items in the roadmap!,متحقّق: ترخيص + قدرات
+getzep/zep,https://github.com/getzep/zep,Apache-2.0,10,Python: pip install zep-cloud,متحقّق: ترخيص + قدرات
+ggml-org/ggml,https://github.com/ggml-org/ggml,MIT,9,Plain C/C++ implementation without any dependencies,متحقّق: ترخيص + قدرات
+google/flax,https://github.com/google/flax,Apache-2.0,5,Flax NNX basics,متحقّق: ترخيص + قدرات
+google/jax,https://github.com/google/jax,Apache-2.0,6,Transformations,متحقّق: ترخيص + قدرات
+googleapis/python-genai,https://github.com/googleapis/python-genai,Apache-2.0,4,Gemini Developer API: Use the google-gemini/gemini-skills repository.,متحقّق: ترخيص + قدرات
+guardrails-ai/guardrails,https://github.com/guardrails-ai/guardrails,Apache-2.0,1,Shut the hell up!,متحقّق: ترخيص + قدرات
+h2oai/h2ogpt,https://github.com/h2oai/h2ogpt,Apache-2.0,101,"Private offline database of any documents (PDFs, Excel, Word, Images, Video Frames, YouTube, Audio, Code, Text, MarkDown",متحقّق: ترخيص + قدرات
+haotian-liu/LLaVA,https://github.com/haotian-liu/LLaVA,Apache-2.0,27,"[2024/05/10] 🔥 LLaVA-NeXT (Stronger) models are released, stronger LMM with support of LLama-3 (8B) and Qwen-1.5 (72B/11",متحقّق: ترخيص + قدرات
+hiyouga/LlamaFactory,https://github.com/hiyouga/LlamaFactory,Apache-2.0,89,Please refer to usage,متحقّق: ترخيص + قدرات
+huggingface/accelerate,https://github.com/huggingface/accelerate,Apache-2.0,26,from accelerate import Accelerator,متحقّق: ترخيص + قدرات
+huggingface/datasets,https://github.com/huggingface/datasets,Apache-2.0,15,Loading a dataset,متحقّق: ترخيص + قدرات
+huggingface/pytorch-image-models,https://github.com/huggingface/pytorch-image-models,Apache-2.0,360,Getting Started (Documentation),متحقّق: ترخيص + قدرات
+huggingface/text-embeddings-inference,https://github.com/huggingface/text-embeddings-inference,Apache-2.0,25,Supported Models,متحقّق: ترخيص + قدرات
+huggingface/text-generation-inference,https://github.com/huggingface/text-generation-inference,Apache-2.0,22,API documentation,متحقّق: ترخيص + قدرات
+huggingface/trl,https://github.com/huggingface/trl,Apache-2.0,6,"Trainers: Various fine-tuning methods are easily accessible via trainers like SFTTrainer, GRPOTrainer, AsyncGRPOTrainer,",متحقّق: ترخيص + قدرات
+invoke-ai/InvokeAI,https://github.com/invoke-ai/InvokeAI,Apache-2.0,18,Free to use under a commercially-friendly license,متحقّق: ترخيص + قدرات
+jina-ai/serve,https://github.com/jina-ai/serve,Apache-2.0,16,Native support for all major ML frameworks and data types,متحقّق: ترخيص + قدرات
+karakeep-app/karakeep,https://github.com/karakeep-app/karakeep,AGPL-3.0,38,"Bookmark links, take simple notes and store images and pdfs.",متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+kedro-org/kedro,https://github.com/kedro-org/kedro,Apache-2.0,5,Markdown copy of a page: remove the trailing / from any documentation URL and append .md. No request header is needed.,متحقّق: ترخيص + قدرات
+keras-team/keras,https://github.com/keras-team/keras,Apache-2.0,10,Accelerated model development: Ship deep learning solutions faster thanks to the high-level UX of Keras,متحقّق: ترخيص + قدرات
+kubeflow/pipelines,https://github.com/kubeflow/pipelines,Apache-2.0,12,End to end orchestration: enabling and simplifying the orchestration of end to end machine learning pipelines,متحقّق: ترخيص + قدرات
+logseq/logseq,https://github.com/logseq/logseq,AGPL-3.0,32,🚀 Database Version,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+m87-labs/moondream,https://github.com/m87-labs/moondream,Apache-2.0,1,"Modal - Modal lets you run jobs in the cloud, by just writing a few lines of Python. Here's an example of how to run Moo",متحقّق: ترخيص + قدرات
+marcotcr/lime,https://github.com/marcotcr/lime,BSD-2,9,"Basic usage, two class. We explain random forest classifiers.",متحقّق: BSD-2 من LICENSE
+mendableai/firecrawl,https://github.com/mendableai/firecrawl,AGPL-3.0,13,"Industry-leading reliability: Covers 96% of the web, including JS-heavy pages — no proxy headaches, just clean data (see",متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+microsoft/DeepSpeed,https://github.com/microsoft/DeepSpeed,Apache-2.0,29,"[2026/11] Cross-Layer Energy Analysis of Multimodal Training on Grace Hopper Superchips, presented at SC 2026 in Chicago",متحقّق: ترخيص + قدرات
+microsoft/FLAML,https://github.com/microsoft/FLAML,MIT,7,"FLAML enables economical automation and tuning for ML/AI workflows, including model selection and hyperparameter optimiz",متحقّق: ترخيص + قدرات
+microsoft/LightGBM,https://github.com/microsoft/LightGBM,MIT,15,Faster training speed and higher efficiency.,متحقّق: ترخيص + قدرات
+microsoft/onnxruntime,https://github.com/microsoft/onnxruntime,MIT,9,General Information: onnxruntime.ai,متحقّق: ترخيص + قدرات
+miurla/morphic,https://github.com/miurla/morphic,Apache-2.0,11,"AI-powered search with grounded, cited answers",متحقّق: ترخيص + قدرات
+ml-explore/mlx,https://github.com/ml-explore/mlx,MIT,10,Familiar APIs: MLX has a Python API that closely follows NumPy. MLX,متحقّق: ترخيص + قدرات
+modelcontextprotocol/python-sdk,https://github.com/modelcontextprotocol/python-sdk,MIT,3,"Build MCP servers that expose tools, resources, and prompts to any MCP host",متحقّق: ترخيص + قدرات
+mosaicml/llm-foundry,https://github.com/mosaicml/llm-foundry,Apache-2.0,32,"llmfoundry/ - source code for models, datasets, callbacks, utilities, etc.",متحقّق: ترخيص + قدرات
+myshell-ai/OpenVoice,https://github.com/myshell-ai/OpenVoice,MIT,4,Zengyi Qin at MIT,متحقّق: ترخيص + قدرات
+nanobrowser/nanobrowser,https://github.com/nanobrowser/nanobrowser,Apache-2.0,29,"Free. No subscription and no hidden costs. Use your own API key or a local model, and pay only for what you use.",متحقّق: ترخيص + قدرات
+onnx/onnx,https://github.com/onnx/onnx,Apache-2.0,11,Documentation of ONNX Python Package,متحقّق: ترخيص + قدرات
+onyx-dot-app/onyx,https://github.com/onyx-dot-app/onyx,MIT,27,🔍 Agentic RAG: Get best in class search and answer quality based on hybrid index + a custom agent harness tuned for info,متحقّق: ترخيص + قدرات
+oobabooga/text-generation-webui,https://github.com/oobabooga/text-generation-webui,AGPL-3.0,17,Vision (multimodal): Attach images to messages for visual understanding (tutorial).,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+open-mmlab/mmdetection,https://github.com/open-mmlab/mmdetection,Apache-2.0,41,Support of multiple tasks out of box,متحقّق: ترخيص + قدرات
+openai/openai-python,https://github.com/openai/openai-python,Apache-2.0,7,"Serializing back into JSON, model.tojson()",متحقّق: ترخيص + قدرات
+openvinotoolkit/openvino,https://github.com/openvinotoolkit/openvino,Apache-2.0,21,Community and Ecosystem: Join an active community contributing to the enhancement of deep learning performance across va,متحقّق: ترخيص + قدرات
+photoprism/photoprism,https://github.com/photoprism/photoprism,AGPL-3.0,10,Browse all your pictures without worrying about RAW images or video formats,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+pytorch/captum,https://github.com/pytorch/captum,BSD-3,24,pip install -e .[dev]: Also installs all tools necessary for development,متحقّق: ترخيص + قدرات
+pytorch/pytorch,https://github.com/pytorch/pytorch,BSD-3,47,Tensor computation (like NumPy) with strong GPU acceleration,متحقّق: ترخيص + قدرات
+roboflow/supervision,https://github.com/roboflow/supervision,MIT,2,💜 Built with Supervision,متحقّق: ترخيص + قدرات
+shap/shap,https://github.com/shap/shap,MIT,7,Sentiment Analysis with Logistic Regression - This notebook demonstrates how to explain a linear logistic regression sen,متحقّق: ترخيص + قدرات
+simonw/llm,https://github.com/simonw/llm,Apache-2.0,189,Run prompts from the command-line,متحقّق: ترخيص + قدرات
+steel-dev/steel-browser,https://github.com/steel-dev/steel-browser,Apache-2.0,15,Full Browser Control: Uses Puppeteer and CDP for complete control over Chrome instances -- allowing you to connect using,متحقّق: ترخيص + قدرات
+streamlit/streamlit,https://github.com/streamlit/streamlit,Apache-2.0,11,"Made for data. Hand a pandas, Polars, Snowpark, or PySpark dataframe straight to a",متحقّق: ترخيص + قدرات
+supermemoryai/supermemory,https://github.com/supermemoryai/supermemory,MIT,13,Claude Code plugin: https://github.com/supermemoryai/claude-supermemory,متحقّق: ترخيص + قدرات
+tensorflow/tensorboard,https://github.com/tensorflow/tensorboard,Apache-2.0,16,tf.summary.scalar,متحقّق: ترخيص + قدرات
+tensorflow/tensorflow,https://github.com/tensorflow/tensorflow,Apache-2.0,16,Clone the TensorFlow repository and switch to the appropriate branch for,متحقّق: Apache-2.0
+tesseract-ocr/tesseract,https://github.com/tesseract-ocr/tesseract,Apache-2.0,9,Installing Tesseract,متحقّق: ترخيص + قدرات
+traceloop/openllmetry,https://github.com/traceloop/openllmetry,Apache-2.0,20,✅ Azure Application Insights,متحقّق: ترخيص + قدرات
+triton-inference-server/server,https://github.com/triton-inference-server/server,BSD-3,40,[Supports multiple deep learning,متحقّق: ترخيص + قدرات
+turboderp-org/exllamav2,https://github.com/turboderp-org/exllamav2,MIT,12,ExLlamaV2 now supports paged attention via Flash Attention 2.5.7+,متحقّق: ترخيص + قدرات
+ultralytics/ultralytics,https://github.com/ultralytics/ultralytics,AGPL-3.0,5,mIoU val  values are for single-model single-scale on the Cityscapes validation set. Reproduce with yolo semantic val da,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+unslothai/unsloth,https://github.com/unslothai/unsloth,Apache-2.0,21,"Agents & Tools: Use local models with Claude Code, Codex, and MCP, including tool calling and code execution.",متحقّق: ترخيص + قدرات
+usememos/memos,https://github.com/usememos/memos,MIT,5,"Everyday writing. A single sentence can be a whole memo, or you can take your time with a longer entry, using Markdown t",متحقّق: ترخيص + قدرات
+zauberzeug/nicegui,https://github.com/zauberzeug/nicegui,MIT,35,browser-based graphical user interface,متحقّق: ترخيص + قدرات
+zylon-ai/private-gpt,https://github.com/zylon-ai/private-gpt,Apache-2.0,30,"Standard messages API (streaming, async, token counting)",متحقّق: ترخيص + قدرات
+coqui-ai/TTS,https://github.com/coqui-ai/TTS,UNKNOWN,61,📣 ⓍTTSv2 is here with 16 languages and better performance across the board.,مستبعد: ترخيص غير واضح
+mckaywrigley/chatbot-ui,https://github.com/mckaywrigley/chatbot-ui,UNKNOWN,19,Security issues,مستبعد: ترخيص غير واضح
+nltk/nltk,https://github.com/nltk/nltk,UNKNOWN,4,NLTK source code is distributed under the Apache 2.0 License.,مستبعد: ترخيص غير واضح
+scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn,UNKNOWN,2,تعلّم آلي كلاسيكي في بايثون (تصنيف/انحدار/تجميع) بأدوات تقييم,متحقّق: ترخيص + قدرات
+sigoden/aichat,https://github.com/sigoden/aichat,UNKNOWN,10,Rust Developers: cargo install aichat,مستبعد: ترخيص غير واضح
+crewAIInc/crewAI,https://github.com/crewAIInc/crewAI,MIT,94,CrewAI Crews: Optimize for autonomy and collaborative intelligence with role-based AI agents.,مكرر (محسوب في الـ٨١)
+home-assistant/core,https://github.com/home-assistant/core,Apache-2.0,0,أتمتة منزل مفتوحة المصدر: تحكّم محلي وخصوصية أولًا (من وصف المستودع على GitHub API),متحقّق: ترخيص + قدرات — الوصف من GitHub API (README مش متاح على raw)
+fastapi/fastapi,https://github.com/fastapi/fastapi,MIT,47,"Fast: Very high performance, on par with NodeJS and Go (thanks to Starlette and Pydantic). One of the fastest Python fra",متحقّق: ترخيص + قدرات
+pandas-dev/pandas,https://github.com/pandas-dev/pandas,BSD-3,13,Main Features(#main-features),متحقّق: ترخيص + قدرات
+numpy/numpy,https://github.com/numpy/numpy,BSD-3,19,Website: https://numpy.org,متحقّق: ترخيص + قدرات
+gradio-app/gradio,https://github.com/gradio-app/gradio,Apache-2.0,7,fn: the function to wrap a user interface (UI) around,متحقّق: ترخيص + قدرات
+ollama/ollama,https://github.com/ollama/ollama,MIT,166,ollama-python(https://github.com/ollama/ollama-python),متحقّق: ترخيص + قدرات
+langchain-ai/langchain,https://github.com/langchain-ai/langchain,MIT,18,"Deep Agents(https://docs.langchain.com/oss/python/deepagents/) — Build agents that can plan, use subagents, and leverage",متحقّق: ترخيص + قدرات
+run-llama/llama_index,https://github.com/run-llama/llama_index,MIT,12,Sign up for LlamaParse(https://cloud.llamaindex.ai?utmmedium=ligithub&utmsource=github&utmcampaign=2026--) — Create an a,متحقّق: ترخيص + قدرات
+huggingface/transformers,https://github.com/huggingface/transformers,Apache-2.0,17,"Pipeline(https://huggingface.co/docs/transformers/pipelinetutorial): Preprocess the input, run the model, and postproces",متحقّق: ترخيص + قدرات
+ggml-org/llama.cpp,https://github.com/ggml-org/llama.cpp,MIT,29,Visit https://llama.app and follow the instructions,متحقّق: ترخيص + قدرات
+ggerganov/whisper.cpp,https://github.com/ggerganov/whisper.cpp,MIT,64,Plain C/C++ implementation without dependencies,متحقّق: ترخيص + قدرات
+duckdb/duckdb,https://github.com/duckdb/duckdb,MIT,3,قاعدة بيانات تحليلية سريعة بتشتغل جوه التطبيق نفسه بلا سيرفر,متحقّق: ترخيص + قدرات
+qdrant/qdrant,https://github.com/qdrant/qdrant,Apache-2.0,20,Official:,متحقّق: ترخيص + قدرات
+chroma-core/chroma,https://github.com/chroma-core/chroma,Apache-2.0,4,Join the conversation on Discord(https://discord.com/invite/chromadb) - #contributing channel,متحقّق: ترخيص + قدرات
+open-webui/open-webui,https://github.com/open-webui/open-webui,BSD-3,3,Open Terminal(https://github.com/open-webui/open-terminal) / Terminals (Enterprise)(https://github.com/open-webui/termin,متحقّق: ترخيص + قدرات
+grafana/grafana,https://github.com/grafana/grafana,AGPL-3.0,16,Visualizations: Fast and flexible client side graphs with a multitude of options. Panel plugins offer many different way,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+prometheus/prometheus,https://github.com/prometheus/prometheus,Apache-2.0,21,A multi-dimensional data model (time series defined by metric name and set of key/value dimensions),متحقّق: ترخيص + قدرات
+typst/typst,https://github.com/typst/typst,Apache-2.0,22,Built-in markup for the most common formatting tasks,متحقّق: ترخيص + قدرات
+openai/whisper,https://github.com/openai/whisper,MIT,3,تعرّف عام على الكلام متعدد اللغات + ترجمة كلام وتحديد اللغة,متحقّق: ترخيص + قدرات
+rhasspy/piper,https://github.com/rhasspy/piper,MIT,1,التطوير اتنقل لـOHF-Voice/piper1-gpl؛ المستودع ده مش المكان الحالي,متحقّق ترخيص فقط — المستودع اتنقل
+sqlite/sqlite,https://github.com/sqlite/sqlite,Public Domain,2,محرّك SQL مدمج: المستودع ده كود المصدر اللي بيتبني منه، مش دليل استخدام,متحقّق: ترخيص + قدرات
+minio/minio,https://github.com/minio/minio,AGPL-3.0,14,S3 API Compatible – Seamless integration with existing S3 tools,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+apache/arrow,https://github.com/apache/arrow,Apache-2.0,12,Columnar vector and table-like containers (similar to data frames) supporting,متحقّق: Apache-2.0 (أو MIT — ترخيصين مسموحين)
+jupyter/notebook,https://github.com/jupyter/notebook,BSD-3,11,JupyterLab components for the frontend,متحقّق: ترخيص + قدرات
+plotly/dash,https://github.com/plotly/dash,MIT,14,Docs(https://dash.plotly.com/getting-started): Create your first Dash app in under 5 minutes,متحقّق: ترخيص + قدرات
+opencv/opencv,https://github.com/opencv/opencv,Apache-2.0,18,Homepage: <https://opencv.org>,متحقّق: ترخيص + قدرات
+danielgatis/rembg,https://github.com/danielgatis/rembg,MIT,32,i - single files,متحقّق: ترخيص + قدرات
+yt-dlp/yt-dlp,https://github.com/yt-dlp/yt-dlp,Unlicense,179,INSTALLATION(#installation),متحقّق: ترخيص + قدرات
+jgm/pandoc,https://github.com/jgm/pandoc,GPL-2.0,126,asciidoc (AsciiDoc(https://asciidoc.org/) markup),مستبعد: GPL — دراسة بس، مش دمج
+laurent22/joplin,https://github.com/laurent22/joplin,AGPL-3.0-or-later,1,تطبيق ملاحظات يهتم بالخصوصية مع مزامنة على ويندوز/ماك/لينكس/أندرويد/iOS (من GitHub API),متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج (الترخيص مقروء من LICENSE نفسه: AGPL-3.0-or-later كافتراضي، ومجلدات ليها LICENSE خاص بيها)
+excalidraw/excalidraw,https://github.com/excalidraw/excalidraw,MIT,42,💯 Free and open source: MIT licensed.,متحقّق: ترخيص + قدرات
+keepassxreboot/keepassxc,https://github.com/keepassxreboot/keepassxc,GPL-2.0,22,"Create, open, and save databases in the KDBX format (KeePass-compatible with KDBX4 and KDBX3)",متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+rclone/rclone,https://github.com/rclone/rclone,MIT,156,1Fichier :pagefacingup:(https://rclone.org/fichier/),متحقّق: ترخيص + قدرات
+restic/restic,https://github.com/restic/restic,BSD-2,14,Local directory(https://restic.readthedocs.io/en/latest/030preparinganewrepo.html#local),متحقّق: BSD-2 من LICENSE
+caddyserver/caddy,https://github.com/caddyserver/caddy,Apache-2.0,28,Features(#features),متحقّق: ترخيص + قدرات
+jsvine/pdfplumber,https://github.com/jsvine/pdfplumber,MIT,24,استخراج نص وجداول من PDF,متحقّق: MIT من LICENSE.txt
+python-openxml/python-docx,https://github.com/python-openxml/python-docx,MIT,0,قراءة/كتابة مستندات Word,متحقّق: MIT من LICENSE — README اتقرأ: بلا قائمة نقط
+pypdf/pypdf,https://github.com/pypdf/pypdf,BSD-3,0,تقسيم ودمج ملفات PDF محليًا,متحقّق ترخيص + قدرة — README.rst اتقرأ: بلا قائمة نقط
+pygments/pygments,https://github.com/pygments/pygments,BSD-2,2,تلوين كود الدروس في الرد,متحقّق ترخيص + قدرة
+KaTeX/KaTeX,https://github.com/KaTeX/KaTeX,MIT,4,عرض معادلات رياضية بسرعة في الواجهة,متحقّق: MIT من LICENSE
+mathjax/MathJax,https://github.com/mathjax/MathJax,Apache-2.0,5,عرض رياضيات في صفحات الويب,متحقّق: Apache-2.0 من LICENSE
+markdown-it/markdown-it,https://github.com/markdown-it/markdown-it,MIT,5,تحويل ماركداون الرد لعناصر منسّقة,متحقّق: MIT من LICENSE
+PrismJS/prism,https://github.com/PrismJS/prism,MIT,13,تلوين كود خفيف في الواجهة,متحقّق: MIT من LICENSE
+mermaid-js/mermaid,https://github.com/mermaid-js/mermaid,MIT,19,رسم مخططات من نص (شجرة نحو، خط زمني),متحقّق: MIT من LICENSE
+encode/uvicorn,https://github.com/encode/uvicorn,BSD-3,6,تشغيل خدمة كيميت على ASGI,متحقّق: BSD-3 من LICENSE.md
+encode/httpx,https://github.com/encode/httpx,BSD-3,34,نداءات HTTP غير حاجبة للمزوّدين,متحقّق: BSD-3 من LICENSE.md
+pydantic/pydantic,https://github.com/pydantic/pydantic,MIT,0,تحقق من شكل البيانات الداخلة,متحقّق: MIT من LICENSE — README اتقرأ: بلا قائمة نقط
+astral-sh/ruff,https://github.com/astral-sh/ruff,MIT,17,فحص وتنسيق كود الدروس,متحقّق: MIT من LICENSE
+pytest-dev/pytest,https://github.com/pytest-dev/pytest,MIT,6,تشغيل اختبارات الدروس,متحقّق ترخيص + قدرة
+jupyterlab/jupyterlab,https://github.com/jupyterlab/jupyterlab,BSD-3,34,بيئة الدفتر التفاعلي الكاملة,متحقّق: BSD-3 من LICENSE
+sympy/sympy,https://github.com/sympy/sympy,BSD-3,0,حل رمزي للرياضيات خطوة بخطوة,متحقّق: BSD-3 من LICENSE — README اتقرأ: بلا قائمة نقط
+ManimCommunity/manim,https://github.com/ManimCommunity/manim,MIT,10,رسوم متحركة لشرح المسائل,متحقّق: MIT من LICENSE
+plotly/plotly.py,https://github.com/plotly/plotly.py,MIT,5,رسوم بيانية تفاعلية للتقارير,متحقّق: MIT من LICENSE.txt
+marimo-team/marimo,https://github.com/marimo-team/marimo,Apache-2.0,13,دفتر بايثون قابل للتشغيل كسكربت,متحقّق: Apache-2.0 من LICENSE
+CAMeL-Lab/camel_tools,https://github.com/CAMeL-Lab/camel_tools,MIT,5,أدوات عربية: تشكيل، جذر، تحليل صرفي,متحقّق ترخيص + قدرة
+CAMeL-Lab/camel_parser,https://github.com/CAMeL-Lab/camel_parser,MIT,2,إعراب آلي للجملة العربية,متحقّق ترخيص + قدرة
+mkdocs/mkdocs,https://github.com/mkdocs/mkdocs,BSD-2,11,موقع توثيق من ماركداون,متحقّق: BSD-2 من LICENSE
+sphinx-doc/sphinx,https://github.com/sphinx-doc/sphinx,BSD-2,8,توثيق تقني منظم,متحقّق ترخيص + قدرة
+meilisearch/meilisearch,https://github.com/meilisearch/meilisearch,MIT AND OpenLDAP AND BUSL-1.1,31,بحث فوري في المستندات,مستبعد: ترخيص مختلط (MIT AND OpenLDAP AND BUSL-1.1) — من LICENSE
+unstructured-io/unstructured,https://github.com/unstructured-io/unstructured,Apache-2.0,20,تحويل مستندات لأجزاء قابلة للبحث,متحقّق: Apache-2.0 من LICENSE.md
+tiangolo/typer,https://github.com/tiangolo/typer,MIT,7,أوامر سطر أوامر لكيميت,متحقّق: MIT من LICENSE (قراءة كاملة)
+tiangolo/sqlmodel,https://github.com/tiangolo/sqlmodel,MIT,9,نماذج بيانات فوق SQLAlchemy,متحقّق: MIT من LICENSE (قراءة كاملة)
+encode/starlette,https://github.com/encode/starlette,BSD-3,18,أساس ASGI خفيف للخدمة,متحقّق: BSD-3 من LICENSE (قراءة كاملة)
+python-poetry/poetry,https://github.com/python-poetry/poetry,MIT,10,إدارة تبعيات المشروع,متحقّق: MIT من LICENSE (قراءة كاملة)
+Textualize/rich,https://github.com/Textualize/rich,MIT,0,طباعة منسّقة في الطرفية,متحقّق: MIT من LICENSE (قراءة كاملة) — README اتقرأ: بلا قائمة نقط
+Textualize/textual,https://github.com/Textualize/textual,MIT,0,واجهة طرفية تفاعلية,متحقّق: MIT من LICENSE (قراءة كاملة) — README اتقرأ: بلا قائمة نقط
+pallets/flask,https://github.com/pallets/flask,BSD-3,1,خدمة ويب صغيرة,متحقّق: BSD-3 من LICENSE (قراءة كاملة)
+pallets/jinja,https://github.com/pallets/jinja,BSD-3,9,قوالب نصية للتقارير,متحقّق: BSD-3 من LICENSE (قراءة كاملة)
+django/django,https://github.com/django/django,BSD-3,9,إطار ويب كامل,متحقّق ترخيص + قدرة
+sqlalchemy/sqlalchemy,https://github.com/sqlalchemy/sqlalchemy,MIT,13,طبقة قاعدة بيانات,متحقّق ترخيص + قدرة
+celery/celery,https://github.com/celery/celery,BSD-3,15,مهام خلفية مجدولة,متحقّق ترخيص + قدرة
+python-attrs/attrs,https://github.com/python-attrs/attrs,MIT,12,كلاسات بيانات خفيفة,متحقّق: MIT من ملف الترخيص (قراءة كاملة)
+marshmallow-code/marshmallow,https://github.com/marshmallow-code/marshmallow,MIT,9,تحقق وتسلسل بيانات,متحقّق ترخيص + قدرة
+jpadilla/pyjwt,https://github.com/jpadilla/pyjwt,MIT,0,توقيع رموز الجلسة,متحقّق ترخيص + قدرة — README.rst اتقرأ: بلا قائمة نقط
+msgspec/msgspec,https://github.com/msgspec/msgspec,BSD-3,4,تسلسل سريع لبيانات الردود,متحقّق: BSD-3 من ملف الترخيص (قراءة كاملة)
+aio-libs/aiohttp,https://github.com/aio-libs/aiohttp,Apache-2.0,9,نداءات HTTP غير حاجبة,متحقّق ترخيص + قدرة
+grantjenks/python-diskcache,https://github.com/grantjenks/python-diskcache,Apache-2.0,26,كاش على القرص بين التشغيلات,متحقّق ترخيص + قدرة
+joblib/joblib,https://github.com/joblib/joblib,BSD-3,8,تنفيذ متوازي لمهام ثقيلة,متحقّق ترخيص + قدرة
+networkx/networkx,https://github.com/networkx/networkx,BSD-3,9,تحليل شبكات المفاهيم بين الدروس,متحقّق ترخيص + قدرة
+statsmodels/statsmodels,https://github.com/statsmodels/statsmodels,BSD-3,64,إحصاء لتقارير الأداء,متحقّق: BSD-3 من ملف الترخيص (قراءة كاملة)
+LibreOffice/core,https://github.com/LibreOffice/core,AGPL-3.0,0,LibreOffice is an integrated office suite based on copyleft licenses,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+Mozilla-Ocho/llamafile,https://github.com/Mozilla-Ocho/llamafile,Apache-2.0,0,**llamafile lets you distribute and run LLMs with a single file.**,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+PaddlePaddle/PaddleOCR,https://github.com/PaddlePaddle/PaddleOCR,Apache-2.0,0,Global Leading OCR Toolkit & Document AI Engine,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+RVC-Project/Retrieval-based-Voice-Conversion-WebUI,https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI,MIT,0,Retrieval-based-Voice-Conversion-WebUI,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+SheetJS/sheetjs,https://github.com/SheetJS/sheetjs,Apache-2.0,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+VikParuchuri/marker,https://github.com/VikParuchuri/marker,Apache-2.0,0,State of the Art models for Document Intelligence,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+aiogram/aiogram,https://github.com/aiogram/aiogram,MIT,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+ankidroid/Anki-Android,https://github.com/ankidroid/Anki-Android,AGPL-3.0,0,An official port of the open source [Anki](https://apps.ankiweb.net/index.html) spaced repetition flashcard system to Android. Memorize anything with AnkiDroid!,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+deepset-ai/haystack,https://github.com/deepset-ai/haystack,Apache-2.0,0,| ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+docling-project/docling,https://github.com/docling-project/docling,MIT,0,Docling simplifies document processing by parsing diverse formats — including advanced PDF understanding — and providing seamless integrations with the generati,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+espeak-ng/espeak-ng,https://github.com/espeak-ng/espeak-ng,AGPL-3.0,0,eSpeak NG Text-to-Speech,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,MIT,0,--------------------------------------------------------------------------------,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+facebookresearch/nougat,https://github.com/facebookresearch/nougat,MIT,0,Nougat: Neural Optical Understanding for Academic Documents,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+k2-fsa/sherpa-onnx,https://github.com/k2-fsa/sherpa-onnx,Apache-2.0,0,|Speech recognition| [Speech synthesis][tts-url] | [Source separation][ss-url] |,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+linuxscout/mishkal,https://github.com/linuxscout/mishkal,AGPL-3.0,0,Mishkal Arabic text vocalization software مشكال لتشكيل النصوص العربية,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+microsoft/graphrag,https://github.com/microsoft/graphrag,MIT,0,> GraphRAG is a research project that explores the functional use of graphs to form a targeted context for question answering. Since our first release in July 2,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+microsoft/markitdown,https://github.com/microsoft/markitdown,MIT,0,"> MarkItDown performs I/O with the privileges of the current process. Like open() or requests.get(), it will access resources that the process itself can access",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+milvus-io/milvus,https://github.com/milvus-io/milvus,Apache-2.0,0,🐦 [Milvus](https://milvus.io/) is a high-performance vector database built for scale. It powers AI applications by efficiently organizing and searching vast amo,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+python-telegram-bot/python-telegram-bot,https://github.com/python-telegram-bot/python-telegram-bot,AGPL-3.0,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+speechbrain/speechbrain,https://github.com/speechbrain/speechbrain,Apache-2.0,0,| 📘 [Tutorials](https://speechbrain.readthedocs.io) | 🌐 [Website](https://speechbrain.github.io/) | 📚 [Documentation](https://speechbrain.readthedocs.io/en/late,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+vllm-project/vllm,https://github.com/vllm-project/vllm,Apache-2.0,0,"Easy, fast, and cheap LLM serving for everyone",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+BerriAI/litellm,https://github.com/BerriAI/litellm,MIT,0,Open Source AI Gateway for 100+ LLMs. Self-hosted. Enterprise-ready. Call any LLM in OpenAI format.,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+comfyanonymous/ComfyUI,https://github.com/comfyanonymous/ComfyUI,AGPL-3.0,0,**The most powerful and modular AI engine for content creation.**,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+langchain-ai/langgraph,https://github.com/langchain-ai/langgraph,MIT,0,Low-level orchestration framework for building stateful agents.,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+madmaze/pytesseract,https://github.com/madmaze/pytesseract,Apache-2.0,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+mozilla/pdf.js,https://github.com/mozilla/pdf.js,Apache-2.0,0,[PDF.js](https://mozilla.github.io/pdf.js/) is a Portable Document Format (PDF) viewer that is built with HTML5.,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+pdfminer/pdfminer.six,https://github.com/pdfminer/pdfminer.six,MIT,0,Pdfminer.six is a community maintained fork of the original PDFMiner. It is a tool for extracting information from PDF,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+Aider-AI/aider,https://github.com/Aider-AI/aider,Apache-2.0,0,AI Pair Programming in Your Terminal,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+Significant-Gravitas/AutoGPT,https://github.com/Significant-Gravitas/AutoGPT,MIT,0,AutoGPT — Your team of AI Experts,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+apify/crawlee,https://github.com/apify/crawlee,Apache-2.0,0,A web scraping and browser automation library,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+continuedev/continue,https://github.com/continuedev/continue,Apache-2.0,0,Pioneering open-source coding agent,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+flowiseai/flowise,https://github.com/flowiseai/flowise,Apache-2.0,0,English | [繁體中文](./i18n/README-TW.md) | [简体中文](./i18n/README-ZH.md) | [日本語](./i18n/README-JA.md) | [한국어](./i18n/README-KR.md),متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+geekan/MetaGPT,https://github.com/geekan/MetaGPT,MIT,0,MetaGPT: The Multi-Agent Framework,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+ggerganov/llama.cpp,https://github.com/ggerganov/llama.cpp,MIT,0,LLM inference in C/C++,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+huggingface/diffusers,https://github.com/huggingface/diffusers,Apache-2.0,0,"🤗 Diffusers is the go-to library for state-of-the-art pretrained diffusion models for generating images, audio, and even 3D structures of molecules. Whether you",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+instaloader/instaloader,https://github.com/instaloader/instaloader,MIT,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+langgenius/dify,https://github.com/langgenius/dify,Apache-2.0,0,![cover-v5-optimized](./images/GitHub_README_if.png),متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+microsoft/promptflow,https://github.com/microsoft/promptflow,MIT,0,"> Prompt flow in Microsoft Foundry and Azure Machine Learning will be retired on April 20, 2027. Prompt flow is no longer recommended for new development. Migra",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+microsoft/semantic-kernel,https://github.com/microsoft/semantic-kernel,MIT,0,> Semantic Kernel is now [Microsoft Agent Framework](https://github.com/microsoft/agent-framework)! Microsoft Agent Framework (MAF) is the enterprise‑ready succ,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+pytorch/audio,https://github.com/pytorch/audio,BSD,0,torchaudio: an audio library for PyTorch,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+pytorch/vision,https://github.com/pytorch/vision,BSD,0,"The torchvision package consists of popular datasets, model architectures, and common image transformations for computer",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+scrapy/scrapy,https://github.com/scrapy/scrapy,BSD,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+unclecode/crawl4ai,https://github.com/unclecode/crawl4ai,Apache-2.0,0,"**Crawl4AI Cloud is a hosted web scraping, extraction, and search API for AI agents and data pipelines.** Turn pages into clean Markdown for RAG, extract struct",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+PrefectHQ/prefect,https://github.com/PrefectHQ/prefect,Apache-2.0,0,Prefect is a workflow orchestration framework for building data pipelines in Python.,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+apache/airflow,https://github.com/apache/airflow,Apache-2.0,0,"[Apache Airflow](https://airflow.apache.org/docs/apache-airflow/stable/) (or simply Airflow) is a platform to programmatically author, schedule, and monitor wor",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+dask/dask,https://github.com/dask/dask,BSD,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+deepspeedai/DeepSpeed,https://github.com/deepspeedai/DeepSpeed,Apache-2.0,0,"DeepSpeed hosts regular office hours on the last Tuesday of each month at 12:00 America/New_York to discuss development plans, features, etc. This meeting is pu",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+encode/databases,https://github.com/encode/databases,BSD,0,Databases gives you simple asyncio support for a range of databases.,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+jazzband/pip-tools,https://github.com/jazzband/pip-tools,BSD,0,pip-tools = pip-compile + pip-sync,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+jina-ai/jina,https://github.com/jina-ai/jina,Apache-2.0,0,"Jina-serve is a framework for building and deploying AI services that communicate via gRPC, HTTP and WebSockets. Scale your services from local development to p",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+psf/black,https://github.com/psf/black,MIT,0,The Uncompromising Code Formatter,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+pypa/pip,https://github.com/pypa/pip,MIT,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+python/mypy,https://github.com/python/mypy,GPL-3.0,0,Mypy: Static Typing for Python,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+qdrant/qdrant-client,https://github.com/qdrant/qdrant-client,Apache-2.0,0,Python Client library for the Qdrant vector search engine.,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+ray-project/ray,https://github.com/ray-project/ray,Apache-2.0,0,![](https://github.com/ray-project/ray/raw/master/doc/source/images/ray_header_logo.png),متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+tiangolo/fastapi,https://github.com/tiangolo/fastapi,MIT,0,"FastAPI framework, high performance, easy to learn, fast to code, ready for production",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+Kozea/WeasyPrint,https://github.com/Kozea/WeasyPrint,BSD,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+Rikorose/DeepFilterNet,https://github.com/Rikorose/DeepFilterNet,Apache-2.0,0,A Low Complexity Speech Enhancement Framework for Full-Band Audio (48kHz) using on Deep Filtering.,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+deedy5/duckduckgo_search,https://github.com/deedy5/duckduckgo_search,MIT,0,DDGS | Dux Distributed Global Search,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+eternnoir/pyTelegramBotAPI,https://github.com/eternnoir/pyTelegramBotAPI,LGPL-3.0,0,"A simple, but extensible Python implementation for the Telegram Bot API.",متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+jmcnamara/XlsxWriter,https://github.com/jmcnamara/XlsxWriter,BSD,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+jupyter/nbconvert,https://github.com/jupyter/nbconvert,BSD,0,Jupyter Notebook Conversion,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+linuxscout/arramooz,https://github.com/linuxscout/arramooz,LGPL-3.0,0,Arabic Dictionary for Morphological analysis,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+mpmath/mpmath,https://github.com/mpmath/mpmath,BSD,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+numba/numba,https://github.com/numba/numba,BSD,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+pikepdf/pikepdf,https://github.com/pikepdf/pikepdf,GPL-3.0,0,"**Read, write, repair, and transform PDFs in Python -- powered by qpdf.**",متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+posit-dev/great-tables,https://github.com/posit-dev/great-tables,MIT,0,_Absolutely Delightful Table-making in Python_,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+pyannote/pyannote-audio,https://github.com/pyannote/pyannote-audio,MIT,0,![pyannote.audio social preview](https://raw.githubusercontent.com/pyannote/pyannote-audio/main/.github/social-preview.png),متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+pyrogram/pyrogram,https://github.com/pyrogram/pyrogram,AGPL-3.0,0,Telegram MTProto API Framework for Python,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+ggml-org/whisper.cpp,https://github.com/ggml-org/whisper.cpp,MIT,0,![whisper.cpp](https://user-images.githubusercontent.com/1991296/235238348-05d0f6a4-da44-4900-a1de-d0707e75b763.jpeg),متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+mozilla/TTS,https://github.com/mozilla/TTS,GPL-3.0,0,TTS: Text-to-Speech for all.,متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+ocrmypdf/OCRmyPDF,https://github.com/ocrmypdf/OCRmyPDF,GPL-3.0,0,"OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched or copy-pasted.",متحقّق: ترخيص + قدرات — copyleft: دراسة بس، مش دمج
+psf/requests,https://github.com/psf/requests,Apache-2.0,0,"**Requests** is a simple, yet elegant, HTTP library.",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+pydantic/pydantic-core,https://github.com/pydantic/pydantic-core,MIT,0,"This repository is the (archived) original home of `pydantic-core`, which is a key piece of Pydantic >= 2. It now resides inside the main `pydantic` repository.",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+stanfordnlp/stanza,https://github.com/stanfordnlp/stanza,Apache-2.0,0,Stanza: A Python NLP Library for Many Human Languages,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+Delgan/loguru,https://github.com/Delgan/loguru,MIT,0,______________________________________________________________________,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+agronholm/apscheduler,https://github.com/agronholm/apscheduler,MIT,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+jiaaro/pydub,https://github.com/jiaaro/pydub,MIT,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+redis/redis-py,https://github.com/redis/redis-py,MIT,0,The Python interface to the Redis key-value store.,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+sqlalchemy/alembic,https://github.com/sqlalchemy/alembic,MIT,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+Unstructured-IO/unstructured,https://github.com/Unstructured-IO/unstructured,Apache-2.0,0,Open-Source Pre-Processing Tools for Unstructured Data,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+chainlit/chainlit,https://github.com/chainlit/chainlit,Apache-2.0,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+dagster-io/dagster,https://github.com/dagster-io/dagster,Apache-2.0,0,python_modules/dagster/README.md,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+microsoft/playwright-python,https://github.com/microsoft/playwright-python,Apache-2.0,0,"Playwright is a Python library to automate [Chromium](https://www.chromium.org/Home), [Firefox](https://www.mozilla.org/en-US/firefox/new/) and [WebKit](https:/",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+pola-rs/polars,https://github.com/pola-rs/polars,MIT,0,Polars: Extremely fast Query Engine for DataFrames and SQL,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+altair-viz/altair,https://github.com/altair-viz/altair,BSD,0,"**Vega-Altair** is a declarative statistical visualization library for Python. With Vega-Altair, you can spend more time understanding your data and its meaning",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+bokeh/bokeh,https://github.com/bokeh/bokeh,BSD,0,"[Bokeh](https://bokeh.org) is an interactive visualization library for modern web browsers. It provides elegant, concise construction of versatile graphics and",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+flairNLP/flair,https://github.com/flairNLP/flair,MIT,0,![alt text](resources/docs/flair_logo_2020_FINAL_day_dpi72.png#gh-light-mode-only),متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+huggingface/huggingface_hub,https://github.com/huggingface/huggingface_hub,Apache-2.0,0,The official CLI and Python client for the Hugging Face Hub.,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+ipython/ipython,https://github.com/ipython/ipython,BSD,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+jupyter/jupyterlab,https://github.com/jupyter/jupyterlab,BSD,0,**[Installation](#installation)** |,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+karpathy/nanoGPT,https://github.com/karpathy/nanoGPT,MIT,0,![nanoGPT](assets/nanogpt.jpg),متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+mwaskom/seaborn,https://github.com/mwaskom/seaborn,BSD,0,محتاج وصف — README مش مقروء,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+FlowiseAI/Flowise,https://github.com/FlowiseAI/Flowise,Apache-2.0,0,English | [繁體中文](./i18n/README-TW.md) | [简体中文](./i18n/README-ZH.md) | [日本語](./i18n/README-JA.md) | [한국어](./i18n/README-KR.md),متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+SYSTRAN/faster-whisper,https://github.com/SYSTRAN/faster-whisper,MIT,0,Faster Whisper transcription with CTranslate2,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+activepieces/activepieces,https://github.com/activepieces/activepieces,MIT,0,An open source replacement for Zapier,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+apache/superset,https://github.com/apache/superset,Apache-2.0,0,"A modern, enterprise-ready business intelligence web application.",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+beeware/toga,https://github.com/beeware/toga,BSD,0,"A Python native, OS native GUI toolkit.",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+flet-dev/flet,https://github.com/flet-dev/flet,Apache-2.0,0,Build cross-platform apps in Python. No frontend experience required.,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+google/mediapipe,https://github.com/google/mediapipe,Apache-2.0,0,**Attention:** *See [https://developers.google.com/edge/mediapipe](https://developers.google.com/edge/mediapipe/solutions/),متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+holoviz/panel,https://github.com/holoviz/panel,BSD,0,Build data apps with the Python tools you know,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+kivy/kivy,https://github.com/kivy/kivy,MIT,0,[Kivy](https://www.kivy.org) is an open-source [Python](https://python.org) framework,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+langflow-ai/langflow,https://github.com/langflow-ai/langflow,MIT,0,[Langflow](https://langflow.org) is a powerful platform for building and deploying AI-powered agents and workflows. It provides developers with both a visual au,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+r0x0r/pywebview,https://github.com/r0x0r/pywebview,BSD,0,_pywebview_ is a lightweight native webview wrapper that allows to display HTML content in its own native GUI window. It gives you power of web technologies in,متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)
+reflex-dev/reflex,https://github.com/reflex-dev/reflex,Apache-2.0,0,"**✨ Performant, customizable web apps in pure Python. Deploy in seconds. ✨**",متحقّق: ترخيص + قدرات — دمج ممكن (ترخيص متساهل)

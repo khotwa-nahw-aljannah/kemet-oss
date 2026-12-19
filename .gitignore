@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+/tmp/*.env
+
+# مفتاح تشفير محلي بيتولّد وقت التشغيل — ممنوع يتكمّت
+data/settings.key
+
+# مفتاح تشفير محلي بيتولّد وقت التشغيل — ممنوع يتكمّت
+data/settings.key
+.env
+.venv/
+*.sqlite
+__pycache__/
+*.pyc
+.pytest_cache/

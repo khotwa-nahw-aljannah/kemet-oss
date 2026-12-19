@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كيميت — سيرفرات MCP</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; background: #0f1115; color: #e8eaf0; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  p.hint { color: #9aa3b2; margin: 0 0 20px; font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: right; padding: 10px 8px; border-bottom: 1px solid #232733; font-size: 14px; }
+  th { color: #9aa3b2; font-weight: 600; }
+  .ok { color: #4ade80; }
+  .off { color: #f87171; }
+  .empty { color: #9aa3b2; padding: 18px 0; }
+</style>
+</head>
+<body>
+<h1>سيرفرات MCP</h1>
+<p class="hint">السيرفرات بتتسجّل من إعداد السيرفر (KEMET_MCP_SERVERS). الصفحة دي بتعرض بس — مفيش تنفيذ من هنا.</p>
+<div id="out" class="empty">بيحمّل…</div>
+<script>
+async function load() {
+  const out = document.getElementById('out');
+  try {
+    const response = await fetch('/api/mcp/servers', {credentials: 'same-origin'});
+    const data = await response.json();
+    if (!data.count) {
+      out.className = 'empty';
+      out.textContent = data.error || 'مفيش سيرفرات MCP مسجّلة.';
+      return;
+    }
+    const rows = data.servers.map(function (server) {
+      const state = server.error
+        ? '<span class="off">واقف: ' + server.error + '</span>'
+        : '<span class="ok">' + server.tools.length + ' أداة</span>';
+      const tools = (server.tools || []).map(function (tool) {
+        return tool.name + (tool.read_only ? '' : ' (كتابة)');
+      }).join('، ');
+      return '<tr><td>' + server.name + '</td><td>' + state + '</td><td>' + tools + '</td></tr>';
+    }).join('');
+    out.className = '';
+    out.innerHTML = '<table><thead><tr><th>السيرفر</th><th>الحالة</th><th>الأدوات</th></tr></thead><tbody>' + rows + '</tbody></table>';
+  } catch (error) {
+    out.className = 'empty';
+    out.textContent = 'مقدرتش أقرأ السيرفرات: ' + error;
+  }
+}
+load();
+</script>
+</body>
+</html>

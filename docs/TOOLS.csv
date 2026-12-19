@@ -1,0 +1,534 @@
+n,service,action,access,risk,scope,what,source,mock_tested
+1,Gmail,list_messages,read,low,gmail:list_messages,اقرأ عناوين آخر الرسائل,https://developers.google.com/gmail/api,mock
+2,Gmail,get_message,read,medium,gmail:get_message,اقرأ نص رسالة واحدة,https://developers.google.com/gmail/api,mock
+3,Gmail,search_messages,read,medium,gmail:search_messages,ابحث بكلمة في البريد,https://developers.google.com/gmail/api,mock
+4,Gmail,create_draft,write,medium,gmail:create_draft,جهّز مسودة رد بدون إرسال,https://developers.google.com/gmail/api,mock
+5,Gmail,send_message,write,high,gmail:send_message,يبعت بريد باسم أحمد,https://developers.google.com/gmail/api,mock
+6,Gmail,list_labels,read,low,gmail:list_labels,اقرأ تصنيفات البريد,https://developers.google.com/gmail/api,mock
+7,Gmail,modify_labels,write,medium,gmail:modify_labels,يحرّك رسالة بين التصنيفات,https://developers.google.com/gmail/api,mock
+8,Google Calendar,list_events,read,low,calendar:list_events,اقرأ المواعيد,https://developers.google.com/calendar/api,mock
+9,Google Calendar,get_event,read,low,calendar:get_event,اقرأ تفاصيل موعد,https://developers.google.com/calendar/api,mock
+10,Google Calendar,freebusy,read,low,calendar:freebusy,اعرف الأوقات الفاضية,https://developers.google.com/calendar/api,mock
+11,Google Calendar,create_event,write,high,calendar:create_event,يعمل موعد,https://developers.google.com/calendar/api,mock
+12,Google Calendar,update_event,write,high,calendar:update_event,يعدّل موعد,https://developers.google.com/calendar/api,mock
+13,Google Calendar,delete_event,write,high,calendar:delete_event,يمسح موعد,https://developers.google.com/calendar/api,mock
+14,Google Calendar,list_calendars,read,low,calendar:list_calendars,اقرأ التقويمات,https://developers.google.com/calendar/api,mock
+15,Google Drive,list_files,read,low,drive:list_files,اقرأ الملفات,https://developers.google.com/drive/api,mock
+16,Google Drive,search_files,read,low,drive:search_files,ابحث في الملفات,https://developers.google.com/drive/api,mock
+17,Google Drive,get_file_metadata,read,low,drive:get_file_metadata,اقرأ بيانات ملف,https://developers.google.com/drive/api,mock
+18,Google Drive,download_file,read,medium,drive:download_file,ينزّل ملف,https://developers.google.com/drive/api,mock
+19,Google Drive,upload_file,write,high,drive:upload_file,يرفع ملف,https://developers.google.com/drive/api,mock
+20,Google Drive,create_folder,write,medium,drive:create_folder,يعمل مجلد,https://developers.google.com/drive/api,mock
+21,Google Drive,share_file,write,high,drive:share_file,يشارك ملف مع حد,https://developers.google.com/drive/api,mock
+22,GitHub,list_repos,read,low,github:list_repos,اقرأ المستودعات,https://docs.github.com/en/rest,mock
+23,GitHub,get_repo,read,low,github:get_repo,اقرأ بيانات مستودع,https://docs.github.com/en/rest,mock
+24,GitHub,list_issues,read,low,github:list_issues,اقرأ الـissues,https://docs.github.com/en/rest,mock
+25,GitHub,get_file_contents,read,low,github:get_file_contents,اقرأ ملف من مستودع,https://docs.github.com/en/rest,mock
+26,GitHub,create_issue,write,medium,github:create_issue,يفتح issue,https://docs.github.com/en/rest,mock
+27,GitHub,comment_on_issue,write,medium,github:comment_on_issue,يكتب تعليق,https://docs.github.com/en/rest,mock
+28,GitHub,create_branch,write,high,github:create_branch,يعمل فرع,https://docs.github.com/en/rest,mock
+29,Notion,search,read,low,notion:search,ابحث في الصفحات,https://developers.notion.com/reference,mock
+30,Notion,retrieve_page,read,low,notion:retrieve_page,اقرأ صفحة,https://developers.notion.com/reference,mock
+31,Notion,retrieve_block_children,read,low,notion:retrieve_block_children,اقرأ محتوى بلوك,https://developers.notion.com/reference,mock
+32,Notion,query_database,read,low,notion:query_database,استعلام قاعدة بيانات,https://developers.notion.com/reference,mock
+33,Notion,create_page,write,high,notion:create_page,ينشئ صفحة,https://developers.notion.com/reference,mock
+34,Notion,append_blocks,write,high,notion:append_blocks,يضيف محتوى لصفحة,https://developers.notion.com/reference,mock
+35,Notion,update_page_properties,write,medium,notion:update_page_properties,يعدّل خصائص صفحة,https://developers.notion.com/reference,mock
+36,Linear,list_issues,read,low,linear:list_issues,اقرأ المهام,https://developers.linear.app,mock
+37,Linear,get_issue,read,low,linear:get_issue,اقرأ مهمة,https://developers.linear.app,mock
+38,Linear,list_projects,read,low,linear:list_projects,اقرأ المشاريع,https://developers.linear.app,mock
+39,Linear,create_issue,write,medium,linear:create_issue,يعمل مهمة,https://developers.linear.app,mock
+40,Linear,update_issue,write,medium,linear:update_issue,يحدّث مهمة,https://developers.linear.app,mock
+41,Linear,comment_on_issue,write,medium,linear:comment_on_issue,يكتب تعليق,https://developers.linear.app,mock
+42,Linear,list_teams,read,low,linear:list_teams,اقرأ الفرق,https://developers.linear.app,mock
+43,Telegram,get_me,read,low,telegram:get_me,اقرأ بيانات البوت,https://core.telegram.org/bots/api,mock
+44,Telegram,get_updates,read,medium,telegram:get_updates,اقرأ التحديثات,https://core.telegram.org/bots/api,mock
+45,Telegram,send_message,write,high,telegram:send_message,يبعت رسالة,https://core.telegram.org/bots/api,mock
+46,Telegram,edit_message_text,write,medium,telegram:edit_message_text,يعدّل رسالة بعتها,https://core.telegram.org/bots/api,mock
+47,Telegram,send_document,write,high,telegram:send_document,يبعت ملف,https://core.telegram.org/bots/api,mock
+48,Telegram,get_chat,read,low,telegram:get_chat,اقرأ بيانات شات,https://core.telegram.org/bots/api,mock
+49,Telegram,answer_callback_query,write,low,telegram:answer_callback_query,يرد على زرار,https://core.telegram.org/bots/api,mock
+50,Discord,list_guilds,read,low,discord:list_guilds,اقرأ السيرفرات,https://discord.com/developers/docs,mock
+51,Discord,list_channels,read,low,discord:list_channels,اقرأ القنوات,https://discord.com/developers/docs,mock
+52,Discord,list_messages,read,low,discord:list_messages,اقرأ رسائل قناة,https://discord.com/developers/docs,mock
+53,Discord,send_message,write,high,discord:send_message,يبعت رسالة في قناة,https://discord.com/developers/docs,mock
+54,Discord,create_thread,write,medium,discord:create_thread,يفتح ثريد,https://discord.com/developers/docs,mock
+55,Discord,get_member,read,low,discord:get_member,اقرأ بيانات عضو,https://discord.com/developers/docs,mock
+56,Jira,list_projects,read,low,jira:list_projects,اقرأ المشاريع,https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/,mock
+57,Jira,search_issues,read,low,jira:search_issues,ابحث في المهام,https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/,mock
+58,Jira,get_issue,read,low,jira:get_issue,اقرأ مهمة,https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/,mock
+59,Jira,create_issue,write,medium,jira:create_issue,يعمل مهمة,https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/,mock
+60,Jira,transition_issue,write,high,jira:transition_issue,يغيّر حالة مهمة,https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/,mock
+61,Jira,add_comment,write,medium,jira:add_comment,يكتب تعليق,https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/,mock
+62,Asana,list_workspaces,read,low,asana:list_workspaces,اقرأ المساحات,https://developers.asana.com/reference,mock
+63,Asana,list_tasks,read,low,asana:list_tasks,اقرأ المهام,https://developers.asana.com/reference,mock
+64,Asana,get_task,read,low,asana:get_task,اقرأ مهمة,https://developers.asana.com/reference,mock
+65,Asana,create_task,write,medium,asana:create_task,يعمل مهمة,https://developers.asana.com/reference,mock
+66,Asana,update_task,write,medium,asana:update_task,يحدّث مهمة,https://developers.asana.com/reference,mock
+67,Asana,add_comment,write,medium,asana:add_comment,يكتب تعليق,https://developers.asana.com/reference,mock
+68,Airtable,list_bases,read,low,airtable:list_bases,اقرأ القواعد,https://airtable.com/developers/web/api/introduction,mock
+69,Airtable,list_records,read,low,airtable:list_records,اقرأ السجلات,https://airtable.com/developers/web/api/introduction,mock
+70,Airtable,get_record,read,low,airtable:get_record,اقرأ سجل,https://airtable.com/developers/web/api/introduction,mock
+71,Airtable,create_record,write,medium,airtable:create_record,يضيف سجل,https://airtable.com/developers/web/api/introduction,mock
+72,Airtable,update_record,write,medium,airtable:update_record,يعدّل سجل,https://airtable.com/developers/web/api/introduction,mock
+73,Airtable,delete_record,write,high,airtable:delete_record,يمسح سجل,https://airtable.com/developers/web/api/introduction,mock
+74,Stripe,list_customers,read,medium,stripe:list_customers,اقرأ العملاء,https://stripe.com/docs/api,mock
+75,Stripe,list_charges,read,medium,stripe:list_charges,اقرأ المدفوعات,https://stripe.com/docs/api,mock
+76,Stripe,get_balance,read,medium,stripe:get_balance,اقرأ الرصيد,https://stripe.com/docs/api,mock
+77,Stripe,create_payment_link,write,high,stripe:create_payment_link,يعمل لينك دفع,https://stripe.com/docs/api,mock
+78,Stripe,refund_charge,write,high,stripe:refund_charge,يعمل استرداد,https://stripe.com/docs/api,mock
+79,Stripe,list_invoices,read,medium,stripe:list_invoices,اقرأ الفواتير,https://stripe.com/docs/api,mock
+80,Google Sheets,get_values,read,low,sheets:get_values,اقرأ خلايا,https://developers.google.com/sheets/api,mock
+81,Google Sheets,batch_get,read,low,sheets:batch_get,اقرأ نطاقات,https://developers.google.com/sheets/api,mock
+82,Google Sheets,append_values,write,medium,sheets:append_values,يضيف صفوف,https://developers.google.com/sheets/api,mock
+83,Google Sheets,update_values,write,high,sheets:update_values,يعدّل خلايا,https://developers.google.com/sheets/api,mock
+84,Google Sheets,create_spreadsheet,write,medium,sheets:create_spreadsheet,يعمل شيت,https://developers.google.com/sheets/api,mock
+85,Google Sheets,clear_values,write,high,sheets:clear_values,يمسح نطاق,https://developers.google.com/sheets/api,mock
+86,Google Docs,get_document,read,low,docs:get_document,اقرأ مستند,https://developers.google.com/docs/api,mock
+87,Google Docs,batch_update,write,high,docs:batch_update,يعدّل مستند,https://developers.google.com/docs/api,mock
+88,Google Docs,create_document,write,medium,docs:create_document,يعمل مستند,https://developers.google.com/docs/api,mock
+89,Google Docs,list_suggestions,read,low,docs:list_suggestions,اقرأ الاقتراحات,https://developers.google.com/docs/api,mock
+90,Google Docs,export_pdf,read,medium,docs:export_pdf,يصدّر PDF,https://developers.google.com/docs/api,mock
+91,Google Docs,replace_text,write,high,docs:replace_text,يستبدل نص,https://developers.google.com/docs/api,mock
+92,WhatsApp Cloud,send_text,write,high,whatsapp:send_text,يبعت رسالة واتساب,https://developers.facebook.com/docs/whatsapp/cloud-api,mock
+93,WhatsApp Cloud,send_template,write,high,whatsapp:send_template,يبعت قالب,https://developers.facebook.com/docs/whatsapp/cloud-api,mock
+94,WhatsApp Cloud,send_media,write,high,whatsapp:send_media,يبعت ميديا,https://developers.facebook.com/docs/whatsapp/cloud-api,mock
+95,WhatsApp Cloud,mark_read,write,low,whatsapp:mark_read,يعلّم مقروء,https://developers.facebook.com/docs/whatsapp/cloud-api,mock
+96,WhatsApp Cloud,get_media_url,read,medium,whatsapp:get_media_url,يجيب رابط ميديا,https://developers.facebook.com/docs/whatsapp/cloud-api,mock
+97,WhatsApp Cloud,list_templates,read,low,whatsapp:list_templates,اقرأ القوالب,https://developers.facebook.com/docs/whatsapp/cloud-api,mock
+98,Trello,list_boards,read,low,trello:list_boards,اقرأ البوردات,https://developers.trello.com/reference,mock
+99,Trello,list_cards,read,low,trello:list_cards,اقرأ الكروت,https://developers.trello.com/reference,mock
+100,Trello,get_card,read,low,trello:get_card,اقرأ كارت,https://developers.trello.com/reference,mock
+101,Trello,create_card,write,medium,trello:create_card,يعمل كارت,https://developers.trello.com/reference,mock
+102,Trello,move_card,write,medium,trello:move_card,ينقل كارت,https://developers.trello.com/reference,mock
+103,Trello,add_comment,write,medium,trello:add_comment,يكتب تعليق,https://developers.trello.com/reference,mock
+104,Dropbox,list_folder,read,low,dropbox:list_folder,اقرأ مجلد,https://www.dropbox.com/developers/documentation/http/documentation,mock
+105,Dropbox,search,read,low,dropbox:search,ابحث في الملفات,https://www.dropbox.com/developers/documentation/http/documentation,mock
+106,Dropbox,download,read,medium,dropbox:download,ينزّل ملف,https://www.dropbox.com/developers/documentation/http/documentation,mock
+107,Dropbox,upload,write,high,dropbox:upload,يرفع ملف,https://www.dropbox.com/developers/documentation/http/documentation,mock
+108,Dropbox,create_shared_link,write,high,dropbox:create_shared_link,يعمل لينك مشاركة,https://www.dropbox.com/developers/documentation/http/documentation,mock
+109,Dropbox,delete,write,high,dropbox:delete,يمسح ملف,https://www.dropbox.com/developers/documentation/http/documentation,mock
+110,YouTube,search,read,low,youtube:search,ابحث في الفيديوهات,https://developers.google.com/youtube/v3,mock
+111,YouTube,list_channel_videos,read,low,youtube:list_channel_videos,اقرأ فيديوهات قناة,https://developers.google.com/youtube/v3,mock
+112,YouTube,get_video,read,low,youtube:get_video,اقرأ بيانات فيديو,https://developers.google.com/youtube/v3,mock
+113,YouTube,list_comments,read,low,youtube:list_comments,اقرأ التعليقات,https://developers.google.com/youtube/v3,mock
+114,YouTube,list_playlists,read,low,youtube:list_playlists,اقرأ قوائم التشغيل,https://developers.google.com/youtube/v3,mock
+115,YouTube,insert_playlist_item,write,medium,youtube:insert_playlist_item,يضيف فيديو لقائمة,https://developers.google.com/youtube/v3,mock
+116,Spotify,search,read,low,spotify:search,ابحث في الموسيقى,https://developer.spotify.com/documentation/web-api,mock
+117,Spotify,get_track,read,low,spotify:get_track,اقرأ بيانات أغنية,https://developer.spotify.com/documentation/web-api,mock
+118,Spotify,list_playlists,read,low,spotify:list_playlists,اقرأ قوائم التشغيل,https://developer.spotify.com/documentation/web-api,mock
+119,Spotify,get_currently_playing,read,low,spotify:get_currently_playing,اعرف اللي شغال,https://developer.spotify.com/documentation/web-api,mock
+120,Spotify,create_playlist,write,medium,spotify:create_playlist,يعمل قائمة,https://developer.spotify.com/documentation/web-api,mock
+121,Spotify,add_items,write,medium,spotify:add_items,يضيف أغاني لقائمة,https://developer.spotify.com/documentation/web-api,mock
+122,Reddit,list_posts,read,low,reddit:list_posts,اقرأ بوستات صب,https://www.reddit.com/dev/api,mock
+123,Reddit,get_post,read,low,reddit:get_post,اقرأ بوست,https://www.reddit.com/dev/api,mock
+124,Reddit,search,read,low,reddit:search,ابحث في ريديت,https://www.reddit.com/dev/api,mock
+125,Reddit,submit_post,write,high,reddit:submit_post,يكتب بوست,https://www.reddit.com/dev/api,mock
+126,Reddit,add_comment,write,high,reddit:add_comment,يكتب تعليق,https://www.reddit.com/dev/api,mock
+127,Reddit,get_me,read,low,reddit:get_me,اقرأ بيانات الحساب,https://www.reddit.com/dev/api,mock
+128,Mastodon,post_status,write,high,mastodon:post_status,يكتب بوست,https://docs.joinmastodon.org/api/,mock
+129,Mastodon,read_timeline,read,low,mastodon:read_timeline,اقرأ التايم لاين,https://docs.joinmastodon.org/api/,mock
+130,Mastodon,search,read,low,mastodon:search,ابحث,https://docs.joinmastodon.org/api/,mock
+131,Mastodon,get_account,read,low,mastodon:get_account,اقرأ حساب,https://docs.joinmastodon.org/api/,mock
+132,Mastodon,favourite,write,medium,mastodon:favourite,يعمل إعجاب,https://docs.joinmastodon.org/api/,mock
+133,Mastodon,delete_status,write,high,mastodon:delete_status,يمسح بوست,https://docs.joinmastodon.org/api/,mock
+134,Twilio,send_sms,write,high,twilio:send_sms,يبعت SMS,https://www.twilio.com/docs/usage/api,mock
+135,Twilio,list_messages,read,medium,twilio:list_messages,اقرأ الرسائل,https://www.twilio.com/docs/usage/api,mock
+136,Twilio,make_call,write,high,twilio:make_call,يعمل مكالمة,https://www.twilio.com/docs/usage/api,mock
+137,Twilio,list_calls,read,medium,twilio:list_calls,اقرأ المكالمات,https://www.twilio.com/docs/usage/api,mock
+138,Twilio,get_balance,read,medium,twilio:get_balance,اقرأ الرصيد,https://www.twilio.com/docs/usage/api,mock
+139,Twilio,list_numbers,read,low,twilio:list_numbers,اقرأ الأرقام,https://www.twilio.com/docs/usage/api,mock
+140,SendGrid,send_email,write,high,sendgrid:send_email,يبعت بريد,https://docs.sendgrid.com/api-reference,mock
+141,SendGrid,list_templates,read,low,sendgrid:list_templates,اقرأ القوالب,https://docs.sendgrid.com/api-reference,mock
+142,SendGrid,get_stats,read,low,sendgrid:get_stats,اقرأ إحصائيات,https://docs.sendgrid.com/api-reference,mock
+143,SendGrid,list_contacts,read,medium,sendgrid:list_contacts,اقرأ جهات الاتصال,https://docs.sendgrid.com/api-reference,mock
+144,SendGrid,add_contact,write,high,sendgrid:add_contact,يضيف جهة اتصال,https://docs.sendgrid.com/api-reference,mock
+145,SendGrid,validate_email,read,low,sendgrid:validate_email,يتحقق من بريد,https://docs.sendgrid.com/api-reference,mock
+146,Cloudflare,list_zones,read,medium,cloudflare:list_zones,اقرأ الدومينات,https://developers.cloudflare.com/api/,mock
+147,Cloudflare,list_dns_records,read,medium,cloudflare:list_dns_records,اقرأ سجلات DNS,https://developers.cloudflare.com/api/,mock
+148,Cloudflare,create_dns_record,write,high,cloudflare:create_dns_record,يضيف سجل DNS,https://developers.cloudflare.com/api/,mock
+149,Cloudflare,purge_cache,write,high,cloudflare:purge_cache,يمسح الكاش,https://developers.cloudflare.com/api/,mock
+150,Cloudflare,list_workers,read,low,cloudflare:list_workers,اقرأ الوركرز,https://developers.cloudflare.com/api/,mock
+151,Cloudflare,get_analytics,read,low,cloudflare:get_analytics,اقرأ التحليلات,https://developers.cloudflare.com/api/,mock
+152,Vercel,list_projects,read,low,vercel:list_projects,اقرأ المشاريع,https://vercel.com/docs/rest-api,mock
+153,Vercel,list_deployments,read,low,vercel:list_deployments,اقرأ النشرات,https://vercel.com/docs/rest-api,mock
+154,Vercel,get_deployment,read,low,vercel:get_deployment,اقرأ نشرة,https://vercel.com/docs/rest-api,mock
+155,Vercel,create_deployment,write,high,vercel:create_deployment,يعمل نشرة,https://vercel.com/docs/rest-api,mock
+156,Vercel,list_env_vars,read,high,vercel:list_env_vars,اقرأ متغيرات البيئة,https://vercel.com/docs/rest-api,mock
+157,Vercel,get_logs,read,medium,vercel:get_logs,اقرأ اللوجز,https://vercel.com/docs/rest-api,mock
+158,Railway,list_projects,read,low,railway:list_projects,اقرأ المشاريع,https://docs.railway.com/reference/public-api,mock
+159,Railway,list_services,read,low,railway:list_services,اقرأ الخدمات,https://docs.railway.com/reference/public-api,mock
+160,Railway,list_deployments,read,low,railway:list_deployments,اقرأ النشرات,https://docs.railway.com/reference/public-api,mock
+161,Railway,get_logs,read,medium,railway:get_logs,اقرأ اللوجز,https://docs.railway.com/reference/public-api,mock
+162,Railway,set_variable,write,high,railway:set_variable,يعدّل متغير,https://docs.railway.com/reference/public-api,mock
+163,Railway,redeploy,write,high,railway:redeploy,يعيد النشر,https://docs.railway.com/reference/public-api,mock
+164,Hugging Face,list_models,read,low,hf:list_models,اقرأ الموديلات,https://huggingface.co/docs/api-inference,mock
+165,Hugging Face,get_model,read,low,hf:get_model,اقرأ بيانات موديل,https://huggingface.co/docs/api-inference,mock
+166,Hugging Face,run_inference,write,medium,hf:run_inference,يشغّل استدلال,https://huggingface.co/docs/api-inference,mock
+167,Hugging Face,list_datasets,read,low,hf:list_datasets,اقرأ الداتاسِتس,https://huggingface.co/docs/api-inference,mock
+168,Hugging Face,whoami,read,low,hf:whoami,اقرأ بيانات الحساب,https://huggingface.co/docs/api-inference,mock
+169,Hugging Face,list_spaces,read,low,hf:list_spaces,اقرأ المساحات,https://huggingface.co/docs/api-inference,mock
+170,Zoom,list_meetings,read,low,zoom:list_meetings,اقرأ الاجتماعات,https://developers.zoom.us/docs/api/,mock
+171,Zoom,get_meeting,read,low,zoom:get_meeting,اقرأ اجتماع,https://developers.zoom.us/docs/api/,mock
+172,Zoom,create_meeting,write,high,zoom:create_meeting,يعمل اجتماع,https://developers.zoom.us/docs/api/,mock
+173,Zoom,list_recordings,read,medium,zoom:list_recordings,اقرأ التسجيلات,https://developers.zoom.us/docs/api/,mock
+174,Zoom,get_participants,read,low,zoom:get_participants,اقرأ المشاركين,https://developers.zoom.us/docs/api/,mock
+175,Zoom,delete_meeting,write,high,zoom:delete_meeting,يمسح اجتماع,https://developers.zoom.us/docs/api/,mock
+176,Calendly,list_event_types,read,low,calendly:list_event_types,اقرأ أنواع المواعيد,https://developer.calendly.com/api-docs,mock
+177,Calendly,list_scheduled_events,read,low,calendly:list_scheduled_events,اقرأ المواعيد المحجوزة,https://developer.calendly.com/api-docs,mock
+178,Calendly,get_availability,read,low,calendly:get_availability,اقرأ الأوقات المتاحة,https://developer.calendly.com/api-docs,mock
+179,Calendly,create_scheduling_link,write,medium,calendly:create_scheduling_link,يعمل لينك حجز,https://developer.calendly.com/api-docs,mock
+180,Calendly,cancel_event,write,high,calendly:cancel_event,يلغي موعد,https://developer.calendly.com/api-docs,mock
+181,Calendly,get_user,read,low,calendly:get_user,اقرأ بيانات الحساب,https://developer.calendly.com/api-docs,mock
+182,HubSpot,list_contacts,read,medium,hubspot:list_contacts,اقرأ جهات الاتصال,https://developers.hubspot.com/docs/api/overview,mock
+183,HubSpot,get_contact,read,medium,hubspot:get_contact,اقرأ جهة اتصال,https://developers.hubspot.com/docs/api/overview,mock
+184,HubSpot,create_contact,write,high,hubspot:create_contact,يضيف جهة اتصال,https://developers.hubspot.com/docs/api/overview,mock
+185,HubSpot,list_deals,read,medium,hubspot:list_deals,اقرأ الفرص,https://developers.hubspot.com/docs/api/overview,mock
+186,HubSpot,create_note,write,medium,hubspot:create_note,يكتب ملاحظة,https://developers.hubspot.com/docs/api/overview,mock
+187,HubSpot,search,read,low,hubspot:search,ابحث في الـCRM,https://developers.hubspot.com/docs/api/overview,mock
+188,Shopify,list_products,read,low,shopify:list_products,اقرأ المنتجات,https://shopify.dev/docs/api,mock
+189,Shopify,get_product,read,low,shopify:get_product,اقرأ منتج,https://shopify.dev/docs/api,mock
+190,Shopify,list_orders,read,medium,shopify:list_orders,اقرأ الطلبات,https://shopify.dev/docs/api,mock
+191,Shopify,get_order,read,medium,shopify:get_order,اقرأ طلب,https://shopify.dev/docs/api,mock
+192,Shopify,update_inventory,write,high,shopify:update_inventory,يعدّل المخزون,https://shopify.dev/docs/api,mock
+193,Shopify,create_product,write,high,shopify:create_product,يضيف منتج,https://shopify.dev/docs/api,mock
+194,Bluesky,create_post,write,high,bluesky:create_post,يكتب بوست,https://docs.bsky.app/docs/category/http-reference,mock
+195,Bluesky,get_timeline,read,low,bluesky:get_timeline,اقرأ التايم لاين,https://docs.bsky.app/docs/category/http-reference,mock
+196,Bluesky,search_posts,read,low,bluesky:search_posts,ابحث في البوستات,https://docs.bsky.app/docs/category/http-reference,mock
+197,Bluesky,get_profile,read,low,bluesky:get_profile,اقرأ بروفايل,https://docs.bsky.app/docs/category/http-reference,mock
+198,Bluesky,like_post,write,medium,bluesky:like_post,يعمل إعجاب,https://docs.bsky.app/docs/category/http-reference,mock
+199,Bluesky,delete_post,write,high,bluesky:delete_post,يمسح بوست,https://docs.bsky.app/docs/category/http-reference,mock
+200,WordPress,list_posts,read,low,wordpress:list_posts,اقرأ المقالات,https://developer.wordpress.org/rest-api/,mock
+201,WordPress,get_post,read,low,wordpress:get_post,اقرأ مقال,https://developer.wordpress.org/rest-api/,mock
+202,WordPress,create_post,write,high,wordpress:create_post,ينشر مقال,https://developer.wordpress.org/rest-api/,mock
+203,WordPress,update_post,write,high,wordpress:update_post,يعدّل مقال,https://developer.wordpress.org/rest-api/,mock
+204,WordPress,list_comments,read,low,wordpress:list_comments,اقرأ التعليقات,https://developer.wordpress.org/rest-api/,mock
+205,WordPress,upload_media,write,high,wordpress:upload_media,يرفع صورة,https://developer.wordpress.org/rest-api/,mock
+206,Google Contacts,list_connections,read,medium,contacts:list_connections,اقرأ جهات الاتصال,https://developers.google.com/people,mock
+207,Google Contacts,search_contacts,read,medium,contacts:search_contacts,ابحث في جهات الاتصال,https://developers.google.com/people,mock
+208,Google Contacts,get_person,read,medium,contacts:get_person,اقرأ جهة اتصال,https://developers.google.com/people,mock
+209,Google Contacts,create_contact,write,high,contacts:create_contact,يضيف جهة اتصال,https://developers.google.com/people,mock
+210,Google Contacts,update_contact,write,high,contacts:update_contact,يعدّل جهة اتصال,https://developers.google.com/people,mock
+211,Google Contacts,list_groups,read,low,contacts:list_groups,اقرأ المجموعات,https://developers.google.com/people,mock
+212,Google Maps,geocode,read,low,maps:geocode,يحوّل عنوان لإحداثيات,https://developers.google.com/maps,mock
+213,Google Maps,reverse_geocode,read,low,maps:reverse_geocode,يحوّل إحداثيات لعنوان,https://developers.google.com/maps,mock
+214,Google Maps,search_places,read,low,maps:search_places,يبحث عن أماكن,https://developers.google.com/maps,mock
+215,Google Maps,get_place_details,read,low,maps:get_place_details,اقرأ تفاصيل مكان,https://developers.google.com/maps,mock
+216,Google Maps,directions,read,low,maps:directions,يحسب مسار,https://developers.google.com/maps,mock
+217,Google Maps,distance_matrix,read,low,maps:distance_matrix,يحسب مسافات وأزمنة,https://developers.google.com/maps,mock
+218,Google Meet,list_conferences,read,low,meet:list_conferences,اقرأ الاجتماعات,https://developers.google.com/meet/api/guides/overview,mock
+219,Google Meet,get_conference,read,low,meet:get_conference,اقرأ اجتماع,https://developers.google.com/meet/api/guides/overview,mock
+220,Google Meet,list_participants,read,low,meet:list_participants,اقرأ المشاركين,https://developers.google.com/meet/api/guides/overview,mock
+221,Google Meet,list_recordings,read,medium,meet:list_recordings,اقرأ التسجيلات,https://developers.google.com/meet/api/guides/overview,mock
+222,Google Meet,create_space,write,high,meet:create_space,يعمل مساحة اجتماع,https://developers.google.com/meet/api/guides/overview,mock
+223,Google Meet,end_conference,write,high,meet:end_conference,ينهي اجتماع,https://developers.google.com/meet/api/guides/overview,mock
+224,TikTok,list_videos,read,low,tiktok:list_videos,اقرأ الفيديوهات,https://developers.tiktok.com/doc/overview,mock
+225,TikTok,get_video,read,low,tiktok:get_video,اقرأ فيديو,https://developers.tiktok.com/doc/overview,mock
+226,TikTok,get_user_info,read,low,tiktok:get_user_info,اقرأ بيانات الحساب,https://developers.tiktok.com/doc/overview,mock
+227,TikTok,upload_video,write,high,tiktok:upload_video,يرفع فيديو,https://developers.tiktok.com/doc/overview,mock
+228,TikTok,list_comments,read,low,tiktok:list_comments,اقرأ التعليقات,https://developers.tiktok.com/doc/overview,mock
+229,TikTok,get_analytics,read,medium,tiktok:get_analytics,اقرأ التحليلات,https://developers.tiktok.com/doc/overview,mock
+230,Pinterest,search_pins,read,low,pinterest:search_pins,ابحث في البوردات,https://developers.pinterest.com/docs/api/v5/,mock
+231,Pinterest,list_boards,read,low,pinterest:list_boards,اقرأ البوردات,https://developers.pinterest.com/docs/api/v5/,mock
+232,Pinterest,get_pin,read,low,pinterest:get_pin,اقرأ بين,https://developers.pinterest.com/docs/api/v5/,mock
+233,Pinterest,create_pin,write,high,pinterest:create_pin,يعمل بين,https://developers.pinterest.com/docs/api/v5/,mock
+234,Pinterest,create_board,write,medium,pinterest:create_board,يعمل بورد,https://developers.pinterest.com/docs/api/v5/,mock
+235,Pinterest,get_analytics,read,medium,pinterest:get_analytics,اقرأ التحليلات,https://developers.pinterest.com/docs/api/v5/,mock
+236,Twitch,list_streams,read,low,twitch:list_streams,اقرأ البثوث,https://dev.twitch.tv/docs/api/,mock
+237,Twitch,get_channel,read,low,twitch:get_channel,اقرأ قناة,https://dev.twitch.tv/docs/api/,mock
+238,Twitch,get_user,read,low,twitch:get_user,اقرأ مستخدم,https://dev.twitch.tv/docs/api/,mock
+239,Twitch,list_clips,read,low,twitch:list_clips,اقرأ المقاطع,https://dev.twitch.tv/docs/api/,mock
+240,Twitch,create_clip,write,medium,twitch:create_clip,يعمل مقطع,https://dev.twitch.tv/docs/api/,mock
+241,Twitch,send_chat_message,write,high,twitch:send_chat_message,يكتب في الشات,https://dev.twitch.tv/docs/api/,mock
+242,Google Chat,list_spaces,read,low,chat:list_spaces,اقرأ المساحات,https://developers.google.com/chat,mock
+243,Google Chat,list_messages,read,low,chat:list_messages,اقرأ رسائل مساحة,https://developers.google.com/chat,mock
+244,Google Chat,send_message,write,high,chat:send_message,يبعت رسالة,https://developers.google.com/chat,mock
+245,Google Chat,create_space,write,medium,chat:create_space,يعمل مساحة,https://developers.google.com/chat,mock
+246,Google Chat,list_members,read,low,chat:list_members,اقرأ الأعضاء,https://developers.google.com/chat,mock
+247,Google Chat,update_message,write,medium,chat:update_message,يعدّل رسالة,https://developers.google.com/chat,mock
+248,Google Forms,get_form,read,low,forms:get_form,اقرأ فورم,https://developers.google.com/forms/api,mock
+249,Google Forms,list_responses,read,medium,forms:list_responses,اقرأ الردود,https://developers.google.com/forms/api,mock
+250,Google Forms,create_form,write,high,forms:create_form,يعمل فورم,https://developers.google.com/forms/api,mock
+251,Google Forms,batch_update,write,high,forms:batch_update,يعدّل فورم,https://developers.google.com/forms/api,mock
+252,Google Forms,get_response,read,medium,forms:get_response,اقرأ رد,https://developers.google.com/forms/api,mock
+253,Google Forms,list_forms,read,low,forms:list_forms,اقرأ الفورمات,https://developers.google.com/forms/api,mock
+254,Google Analytics,run_report,read,medium,analytics:run_report,تقرير تحليلات,https://developers.google.com/analytics/devguides/reporting/data/v1,mock
+255,Google Analytics,run_realtime_report,read,low,analytics:run_realtime_report,تقرير لحظي,https://developers.google.com/analytics/devguides/reporting/data/v1,mock
+256,Google Analytics,list_properties,read,low,analytics:list_properties,اقرأ الخصائص,https://developers.google.com/analytics/devguides/reporting/data/v1,mock
+257,Google Analytics,get_metadata,read,low,analytics:get_metadata,اقرأ تعريفات المقاييس,https://developers.google.com/analytics/devguides/reporting/data/v1,mock
+258,Search Console,list_sites,read,low,searchconsole:list_sites,اقرأ المواقع,https://developers.google.com/webmaster-tools,mock
+259,Search Console,query_search_analytics,read,medium,searchconsole:query_search_analytics,استعلام أداء البحث,https://developers.google.com/webmaster-tools,mock
+260,Search Console,list_sitemaps,read,low,searchconsole:list_sitemaps,اقرأ خرائط الموقع,https://developers.google.com/webmaster-tools,mock
+261,Search Console,inspect_url,read,medium,searchconsole:inspect_url,افحص رابط,https://developers.google.com/webmaster-tools,mock
+262,Search Console,submit_sitemap,write,medium,searchconsole:submit_sitemap,يرفع خريطة موقع,https://developers.google.com/webmaster-tools,mock
+263,Search Console,delete_sitemap,write,medium,searchconsole:delete_sitemap,يمسح خريطة موقع,https://developers.google.com/webmaster-tools,mock
+264,PayPal,create_order,write,high,paypal:create_order,يعمل طلب دفع,https://developer.paypal.com/api/rest/,mock
+265,PayPal,capture_order,write,high,paypal:capture_order,يقبض طلب,https://developer.paypal.com/api/rest/,mock
+266,PayPal,get_order,read,medium,paypal:get_order,اقرأ طلب,https://developer.paypal.com/api/rest/,mock
+267,PayPal,list_transactions,read,medium,paypal:list_transactions,اقرأ المعاملات,https://developer.paypal.com/api/rest/,mock
+268,PayPal,refund_capture,write,high,paypal:refund_capture,يعمل استرداد,https://developer.paypal.com/api/rest/,mock
+269,PayPal,get_balance,read,medium,paypal:get_balance,اقرأ الرصيد,https://developer.paypal.com/api/rest/,mock
+270,OpenWeather,current_weather,read,low,weather:current_weather,الطقس الحالي,https://openweathermap.org/api,mock
+271,OpenWeather,forecast,read,low,weather:forecast,توقعات الطقس,https://openweathermap.org/api,mock
+272,OpenWeather,geocode,read,low,weather:geocode,يحوّل اسم مدينة لإحداثيات,https://openweathermap.org/api,mock
+273,OpenWeather,air_pollution,read,low,weather:air_pollution,اقرأ جودة الهوا,https://openweathermap.org/api,mock
+274,OpenWeather,historical,read,low,weather:historical,طقس تاريخي,https://openweathermap.org/api,mock
+275,OpenWeather,alerts,read,low,weather:alerts,تنبيهات طقس,https://openweathermap.org/api,mock
+276,Alpha Vantage,quote,read,low,alpha:quote,سعر سهم لحظي,https://www.alphavantage.co/documentation/,mock
+277,Alpha Vantage,daily_prices,read,low,alpha:daily_prices,أسعار يومية,https://www.alphavantage.co/documentation/,mock
+278,Alpha Vantage,search_symbols,read,low,alpha:search_symbols,ابحث عن رمز,https://www.alphavantage.co/documentation/,mock
+279,Alpha Vantage,company_overview,read,low,alpha:company_overview,بيانات شركة,https://www.alphavantage.co/documentation/,mock
+280,Alpha Vantage,fx_rate,read,low,alpha:fx_rate,سعر صرف,https://www.alphavantage.co/documentation/,mock
+281,Alpha Vantage,crypto_price,read,low,alpha:crypto_price,سعر عملة رقمية,https://www.alphavantage.co/documentation/,mock
+282,Google Slides,get_presentation,read,low,slides:get_presentation,اقرأ عرض,https://developers.google.com/slides/api,mock
+283,Google Slides,batch_update,write,high,slides:batch_update,يعدّل عرض,https://developers.google.com/slides/api,mock
+284,Google Slides,create_presentation,write,high,slides:create_presentation,يعمل عرض,https://developers.google.com/slides/api,mock
+285,Google Slides,list_slides,read,low,slides:list_slides,اقرأ الشرائح,https://developers.google.com/slides/api,mock
+286,Google Slides,replace_text,write,high,slides:replace_text,يستبدل نص,https://developers.google.com/slides/api,mock
+287,Google Slides,export_pdf,read,medium,slides:export_pdf,يصدّر PDF,https://developers.google.com/slides/api,mock
+288,Google Classroom,list_courses,read,low,classroom:list_courses,اقرأ الكورسات,https://developers.google.com/classroom,mock
+289,Google Classroom,list_students,read,medium,classroom:list_students,اقرأ الطلبة,https://developers.google.com/classroom,mock
+290,Google Classroom,list_coursework,read,low,classroom:list_coursework,اقرأ الواجبات,https://developers.google.com/classroom,mock
+291,Google Classroom,create_coursework,write,high,classroom:create_coursework,يعمل واجب,https://developers.google.com/classroom,mock
+292,Google Classroom,list_submissions,read,medium,classroom:list_submissions,اقرأ التسليمات,https://developers.google.com/classroom,mock
+293,Google Classroom,grade_submission,write,high,classroom:grade_submission,يصحح تسليم,https://developers.google.com/classroom,mock
+294,Google Books,search_volumes,read,low,books:search_volumes,ابحث عن كتب,https://developers.google.com/books,mock
+295,Google Books,get_volume,read,low,books:get_volume,اقرأ بيانات كتاب,https://developers.google.com/books,mock
+296,Google Books,list_bookshelf,read,low,books:list_bookshelf,اقرأ رف الكتب,https://developers.google.com/books,mock
+297,Google Books,add_to_bookshelf,write,medium,books:add_to_bookshelf,يضيف لرف,https://developers.google.com/books,mock
+298,Google Books,remove_from_bookshelf,write,medium,books:remove_from_bookshelf,يشيل من رف,https://developers.google.com/books,mock
+299,Google Books,get_categories,read,low,books:get_categories,اقرأ التصنيفات,https://developers.google.com/books,mock
+300,Open Library,search,read,low,openlibrary:search,ابحث عن كتاب,https://openlibrary.org/developers/api,mock
+301,Open Library,get_work,read,low,openlibrary:get_work,اقرأ بيانات عمل,https://openlibrary.org/developers/api,mock
+302,Open Library,get_author,read,low,openlibrary:get_author,اقرأ بيانات مؤلف,https://openlibrary.org/developers/api,mock
+303,Open Library,get_edition,read,low,openlibrary:get_edition,اقرأ طبعة,https://openlibrary.org/developers/api,mock
+304,Open Library,list_subjects,read,low,openlibrary:list_subjects,اقرأ الموضوعات,https://openlibrary.org/developers/api,mock
+305,Open Library,cover_url,read,low,openlibrary:cover_url,يجيب رابط غلاف,https://openlibrary.org/developers/api,mock
+306,arXiv,search,read,low,arxiv:search,ابحث في الأوراق,https://info.arxiv.org/help/api/,mock
+307,arXiv,get_abstract,read,low,arxiv:get_abstract,اقرأ ملخص ورقة,https://info.arxiv.org/help/api/,mock
+308,arXiv,list_by_category,read,low,arxiv:list_by_category,اقرأ أوراق تصنيف,https://info.arxiv.org/help/api/,mock
+309,arXiv,download_pdf,read,medium,arxiv:download_pdf,ينزّل PDF,https://info.arxiv.org/help/api/,mock
+310,arXiv,list_versions,read,low,arxiv:list_versions,اقرأ نسخ الورقة,https://info.arxiv.org/help/api/,mock
+311,arXiv,get_author_papers,read,low,arxiv:get_author_papers,أوراق مؤلف,https://info.arxiv.org/help/api/,mock
+312,Hacker News,top_stories,read,low,hn:top_stories,أهم الأخبار,https://github.com/HackerNews/API,mock
+313,Hacker News,new_stories,read,low,hn:new_stories,أحدث الأخبار,https://github.com/HackerNews/API,mock
+314,Hacker News,get_item,read,low,hn:get_item,اقرأ عنصر,https://github.com/HackerNews/API,mock
+315,Hacker News,get_user,read,low,hn:get_user,اقرأ مستخدم,https://github.com/HackerNews/API,mock
+316,Hacker News,ask_stories,read,low,hn:ask_stories,أسئلة,https://github.com/HackerNews/API,mock
+317,Hacker News,best_stories,read,low,hn:best_stories,أفضل الأخبار,https://github.com/HackerNews/API,mock
+318,GitLab,list_projects,read,low,gitlab:list_projects,اقرأ المشاريع,https://docs.gitlab.com/ee/api/rest/,mock
+319,GitLab,list_issues,read,low,gitlab:list_issues,اقرأ المهام,https://docs.gitlab.com/ee/api/rest/,mock
+320,GitLab,create_issue,write,medium,gitlab:create_issue,يعمل مهمة,https://docs.gitlab.com/ee/api/rest/,mock
+321,GitLab,list_merge_requests,read,low,gitlab:list_merge_requests,اقرأ طلبات الدمج,https://docs.gitlab.com/ee/api/rest/,mock
+322,GitLab,get_file,read,low,gitlab:get_file,اقرأ ملف,https://docs.gitlab.com/ee/api/rest/,mock
+323,GitLab,create_pipeline,write,high,gitlab:create_pipeline,يشغّل pipeline,https://docs.gitlab.com/ee/api/rest/,mock
+324,Confluence,list_spaces,read,low,confluence:list_spaces,اقرأ المساحات,https://developer.atlassian.com/cloud/confluence/rest/v2/intro/,mock
+325,Confluence,list_pages,read,low,confluence:list_pages,اقرأ الصفحات,https://developer.atlassian.com/cloud/confluence/rest/v2/intro/,mock
+326,Confluence,get_page,read,low,confluence:get_page,اقرأ صفحة,https://developer.atlassian.com/cloud/confluence/rest/v2/intro/,mock
+327,Confluence,create_page,write,high,confluence:create_page,ينشئ صفحة,https://developer.atlassian.com/cloud/confluence/rest/v2/intro/,mock
+328,Confluence,update_page,write,high,confluence:update_page,يعدّل صفحة,https://developer.atlassian.com/cloud/confluence/rest/v2/intro/,mock
+329,Confluence,search,read,low,confluence:search,ابحث في المحتوى,https://developer.atlassian.com/cloud/confluence/rest/v2/intro/,mock
+330,Figma,list_files,read,low,figma:list_files,اقرأ الملفات,https://www.figma.com/developers/api,mock
+331,Figma,get_file,read,low,figma:get_file,اقرأ ملف تصميم,https://www.figma.com/developers/api,mock
+332,Figma,list_comments,read,low,figma:list_comments,اقرأ التعليقات,https://www.figma.com/developers/api,mock
+333,Figma,post_comment,write,medium,figma:post_comment,يكتب تعليق,https://www.figma.com/developers/api,mock
+334,Figma,export_images,read,medium,figma:export_images,يصدّر صور,https://www.figma.com/developers/api,mock
+335,Figma,get_components,read,low,figma:get_components,اقرأ المكوّنات,https://www.figma.com/developers/api,mock
+336,Miro,list_boards,read,low,miro:list_boards,اقرأ البوردات,https://developers.miro.com/reference,mock
+337,Miro,get_board,read,low,miro:get_board,اقرأ بورد,https://developers.miro.com/reference,mock
+338,Miro,list_items,read,low,miro:list_items,اقرأ العناصر,https://developers.miro.com/reference,mock
+339,Miro,create_sticky_note,write,medium,miro:create_sticky_note,يضيف ملاحظة,https://developers.miro.com/reference,mock
+340,Miro,create_frame,write,medium,miro:create_frame,يضيف إطار,https://developers.miro.com/reference,mock
+341,Miro,share_board,write,high,miro:share_board,يشارك بورد,https://developers.miro.com/reference,mock
+342,Giphy,search,read,low,giphy:search,ابحث عن GIF,https://developers.giphy.com/docs/api,mock
+343,Giphy,trending,read,low,giphy:trending,الأكثر تداولًا,https://developers.giphy.com/docs/api,mock
+344,Giphy,random,read,low,giphy:random,GIF عشوائي,https://developers.giphy.com/docs/api,mock
+345,Giphy,get_by_id,read,low,giphy:get_by_id,اقرأ GIF,https://developers.giphy.com/docs/api,mock
+346,Giphy,translate,read,low,giphy:translate,يحوّل عبارة لـGIF,https://developers.giphy.com/docs/api,mock
+347,Giphy,categories,read,low,giphy:categories,اقرأ التصنيفات,https://developers.giphy.com/docs/api,mock
+348,Mapbox,geocode,read,low,mapbox:geocode,عنوان لإحداثيات,https://docs.mapbox.com/api/,mock
+349,Mapbox,reverse_geocode,read,low,mapbox:reverse_geocode,إحداثيات لعنوان,https://docs.mapbox.com/api/,mock
+350,Mapbox,directions,read,low,mapbox:directions,يحسب مسار,https://docs.mapbox.com/api/,mock
+351,Mapbox,isochrone,read,low,mapbox:isochrone,نطاق الوصول,https://docs.mapbox.com/api/,mock
+352,Mapbox,static_image,read,low,mapbox:static_image,صورة خريطة,https://docs.mapbox.com/api/,mock
+353,Mapbox,search_places,read,low,mapbox:search_places,يبحث أماكن,https://docs.mapbox.com/api/,mock
+354,NewsAPI,top_headlines,read,low,news:top_headlines,أهم العناوين,https://newsapi.org/docs,mock
+355,NewsAPI,search,read,low,news:search,ابحث في الأخبار,https://newsapi.org/docs,mock
+356,NewsAPI,sources,read,low,news:sources,اقرأ المصادر,https://newsapi.org/docs,mock
+357,NewsAPI,everything,read,low,news:everything,بحث شامل,https://newsapi.org/docs,mock
+358,NewsAPI,by_category,read,low,news:by_category,أخبار تصنيف,https://newsapi.org/docs,mock
+359,NewsAPI,by_country,read,low,news:by_country,أخبار بلد,https://newsapi.org/docs,mock
+360,The Guardian,search,read,low,guardian:search,ابحث في الجارديان,https://open-platform.theguardian.com/documentation/,mock
+361,The Guardian,get_article,read,low,guardian:get_article,اقرأ مقال,https://open-platform.theguardian.com/documentation/,mock
+362,The Guardian,list_sections,read,low,guardian:list_sections,اقرأ الأقسام,https://open-platform.theguardian.com/documentation/,mock
+363,The Guardian,by_tag,read,low,guardian:by_tag,مقالات وسم,https://open-platform.theguardian.com/documentation/,mock
+364,The Guardian,list_editions,read,low,guardian:list_editions,اقرأ الإصدارات,https://open-platform.theguardian.com/documentation/,mock
+365,The Guardian,get_item,read,low,guardian:get_item,اقرأ عنصر,https://open-platform.theguardian.com/documentation/,mock
+366,Wikipedia,search,read,low,wiki:search,ابحث في ويكيبيديا,https://www.mediawiki.org/wiki/API:REST_API,mock
+367,Wikipedia,get_page,read,low,wiki:get_page,اقرأ صفحة,https://www.mediawiki.org/wiki/API:REST_API,mock
+368,Wikipedia,get_summary,read,low,wiki:get_summary,ملخص صفحة,https://www.mediawiki.org/wiki/API:REST_API,mock
+369,Wikipedia,list_languages,read,low,wiki:list_languages,اقرأ اللغات,https://www.mediawiki.org/wiki/API:REST_API,mock
+370,Wikipedia,get_media,read,low,wiki:get_media,اقرأ وسائط,https://www.mediawiki.org/wiki/API:REST_API,mock
+371,Wikipedia,random_page,read,low,wiki:random_page,صفحة عشوائية,https://www.mediawiki.org/wiki/API:REST_API,mock
+372,Stack Exchange,search,read,low,stackexchange:search,ابحث في الأسئلة,https://api.stackexchange.com/docs,mock
+373,Stack Exchange,get_answers,read,low,stackexchange:get_answers,اقرأ إجابات,https://api.stackexchange.com/docs,mock
+374,Stack Exchange,get_question,read,low,stackexchange:get_question,اقرأ سؤال,https://api.stackexchange.com/docs,mock
+375,Stack Exchange,list_tags,read,low,stackexchange:list_tags,اقرأ الوسوم,https://api.stackexchange.com/docs,mock
+376,Stack Exchange,user_reputation,read,low,stackexchange:user_reputation,اقرأ سمعة مستخدم,https://api.stackexchange.com/docs,mock
+377,Stack Exchange,similar,read,low,stackexchange:similar,أسئلة مشابهة,https://api.stackexchange.com/docs,mock
+378,Semantic Scholar,search_papers,read,low,semanticscholar:search_papers,ابحث في الأوراق,https://api.semanticscholar.org/api-docs/,mock
+379,Semantic Scholar,get_paper,read,low,semanticscholar:get_paper,اقرأ ورقة,https://api.semanticscholar.org/api-docs/,mock
+380,Semantic Scholar,citations,read,low,semanticscholar:citations,اقرأ الاستشهادات,https://api.semanticscholar.org/api-docs/,mock
+381,Semantic Scholar,references,read,low,semanticscholar:references,اقرأ المراجع,https://api.semanticscholar.org/api-docs/,mock
+382,Semantic Scholar,author_papers,read,low,semanticscholar:author_papers,أوراق مؤلف,https://api.semanticscholar.org/api-docs/,mock
+383,Semantic Scholar,recommendations,read,low,semanticscholar:recommendations,أوراق مقترحة,https://api.semanticscholar.org/api-docs/,mock
+384,DeepL,translate,read,low,deepl:translate,يترجم نص,https://developers.deepl.com/docs,mock
+385,DeepL,detect_language,read,low,deepl:detect_language,يحدد اللغة,https://developers.deepl.com/docs,mock
+386,DeepL,list_languages,read,low,deepl:list_languages,اقرأ اللغات,https://developers.deepl.com/docs,mock
+387,DeepL,translate_document,read,medium,deepl:translate_document,يترجم مستند,https://developers.deepl.com/docs,mock
+388,DeepL,glossary_terms,read,low,deepl:glossary_terms,اقرأ المصطلحات,https://developers.deepl.com/docs,mock
+389,DeepL,usage,read,low,deepl:usage,اقرأ الاستهلاك,https://developers.deepl.com/docs,mock
+390,Pinecone,list_indexes,read,low,pinecone:list_indexes,اقرأ الفهارس,https://docs.pinecone.io/guides/get-started/overview,mock
+391,Pinecone,describe_index,read,low,pinecone:describe_index,اقرأ فهرس,https://docs.pinecone.io/guides/get-started/overview,mock
+392,Pinecone,query,read,medium,pinecone:query,استعلام تشابه,https://docs.pinecone.io/guides/get-started/overview,mock
+393,Pinecone,upsert,write,medium,pinecone:upsert,يضيف متجهات,https://docs.pinecone.io/guides/get-started/overview,mock
+394,Pinecone,delete_vectors,write,high,pinecone:delete_vectors,يمسح متجهات,https://docs.pinecone.io/guides/get-started/overview,mock
+395,Pinecone,fetch,read,low,pinecone:fetch,يجيب متجهات,https://docs.pinecone.io/guides/get-started/overview,mock
+396,Sentry,list_issues,read,low,sentry:list_issues,اقرأ الأخطاء,https://docs.sentry.io/api/,mock
+397,Sentry,get_issue,read,low,sentry:get_issue,اقرأ خطأ,https://docs.sentry.io/api/,mock
+398,Sentry,list_projects,read,low,sentry:list_projects,اقرأ المشاريع,https://docs.sentry.io/api/,mock
+399,Sentry,list_events,read,medium,sentry:list_events,اقرأ الأحداث,https://docs.sentry.io/api/,mock
+400,Sentry,resolve_issue,write,medium,sentry:resolve_issue,يقفل خطأ,https://docs.sentry.io/api/,mock
+401,Sentry,list_releases,read,low,sentry:list_releases,اقرأ الإصدارات,https://docs.sentry.io/api/,mock
+402,Datadog,query_metrics,read,medium,datadog:query_metrics,استعلام مقاييس,https://docs.datadoghq.com/api/latest/,mock
+403,Datadog,list_monitors,read,low,datadog:list_monitors,اقرأ المراقبات,https://docs.datadoghq.com/api/latest/,mock
+404,Datadog,search_logs,read,medium,datadog:search_logs,ابحث في اللوجز,https://docs.datadoghq.com/api/latest/,mock
+405,Datadog,mute_monitor,write,medium,datadog:mute_monitor,يسكّت مراقب,https://docs.datadoghq.com/api/latest/,mock
+406,Datadog,list_dashboards,read,low,datadog:list_dashboards,اقرأ الداشبوردات,https://docs.datadoghq.com/api/latest/,mock
+407,Datadog,post_event,write,medium,datadog:post_event,يسجّل حدث,https://docs.datadoghq.com/api/latest/,mock
+408,PagerDuty,list_incidents,read,low,pagerduty:list_incidents,اقرأ الحوادث,https://developer.pagerduty.com/api-reference/,mock
+409,PagerDuty,get_incident,read,low,pagerduty:get_incident,اقرأ حادثة,https://developer.pagerduty.com/api-reference/,mock
+410,PagerDuty,create_incident,write,high,pagerduty:create_incident,يفتح حادثة,https://developer.pagerduty.com/api-reference/,mock
+411,PagerDuty,acknowledge,write,medium,pagerduty:acknowledge,يقرّ بحادثة,https://developer.pagerduty.com/api-reference/,mock
+412,PagerDuty,resolve_incident,write,medium,pagerduty:resolve_incident,يقفل حادثة,https://developer.pagerduty.com/api-reference/,mock
+413,PagerDuty,list_oncalls,read,low,pagerduty:list_oncalls,اقرأ المناوبات,https://developer.pagerduty.com/api-reference/,mock
+414,Grafana,list_dashboards,read,low,grafana:list_dashboards,اقرأ الداشبوردات,https://grafana.com/docs/grafana/latest/developers/http_api/,mock
+415,Grafana,get_dashboard,read,low,grafana:get_dashboard,اقرأ داشبورد,https://grafana.com/docs/grafana/latest/developers/http_api/,mock
+416,Grafana,query_datasource,read,medium,grafana:query_datasource,استعلام مصدر بيانات,https://grafana.com/docs/grafana/latest/developers/http_api/,mock
+417,Grafana,list_alerts,read,low,grafana:list_alerts,اقرأ التنبيهات,https://grafana.com/docs/grafana/latest/developers/http_api/,mock
+418,Grafana,create_annotation,write,medium,grafana:create_annotation,يضيف تعليق,https://grafana.com/docs/grafana/latest/developers/http_api/,mock
+419,Grafana,list_datasources,read,low,grafana:list_datasources,اقرأ المصادر,https://grafana.com/docs/grafana/latest/developers/http_api/,mock
+420,Bitbucket,list_repos,read,low,bitbucket:list_repos,اقرأ المستودعات,https://developer.atlassian.com/cloud/bitbucket/rest/intro/,mock
+421,Bitbucket,list_pull_requests,read,low,bitbucket:list_pull_requests,اقرأ طلبات الدمج,https://developer.atlassian.com/cloud/bitbucket/rest/intro/,mock
+422,Bitbucket,get_file,read,low,bitbucket:get_file,اقرأ ملف,https://developer.atlassian.com/cloud/bitbucket/rest/intro/,mock
+423,Bitbucket,create_comment,write,medium,bitbucket:create_comment,يكتب تعليق,https://developer.atlassian.com/cloud/bitbucket/rest/intro/,mock
+424,Bitbucket,create_pull_request,write,high,bitbucket:create_pull_request,يفتح طلب دمج,https://developer.atlassian.com/cloud/bitbucket/rest/intro/,mock
+425,Bitbucket,list_pipelines,read,low,bitbucket:list_pipelines,اقرأ الـpipelines,https://developer.atlassian.com/cloud/bitbucket/rest/intro/,mock
+426,Docker,list_containers,read,low,docker:list_containers,اقرأ الحاويات,https://docs.docker.com/reference/api/engine/,mock
+427,Docker,inspect_container,read,low,docker:inspect_container,اقرأ حاوية,https://docs.docker.com/reference/api/engine/,mock
+428,Docker,list_images,read,low,docker:list_images,اقرأ الصور,https://docs.docker.com/reference/api/engine/,mock
+429,Docker,pull_image,write,medium,docker:pull_image,ينزّل صورة,https://docs.docker.com/reference/api/engine/,mock
+430,Docker,start_container,write,high,docker:start_container,يشغّل حاوية,https://docs.docker.com/reference/api/engine/,mock
+431,Docker,logs,read,medium,docker:logs,اقرأ اللوجز,https://docs.docker.com/reference/api/engine/,mock
+432,PyPI,get_project,read,low,pypi:get_project,اقرأ بيانات حزمة,https://docs.pypi.org/api/,mock
+433,PyPI,list_releases,read,low,pypi:list_releases,اقرأ الإصدارات,https://docs.pypi.org/api/,mock
+434,PyPI,search_packages,read,low,pypi:search_packages,ابحث عن حزمة,https://docs.pypi.org/api/,mock
+435,PyPI,get_file_hashes,read,low,pypi:get_file_hashes,اقرأ بصمات الملفات,https://docs.pypi.org/api/,mock
+436,PyPI,get_metadata,read,low,pypi:get_metadata,اقرأ البيانات الوصفية,https://docs.pypi.org/api/,mock
+437,PyPI,list_dependencies,read,low,pypi:list_dependencies,اقرأ الاعتماديات,https://docs.pypi.org/api/,mock
+438,Unsplash,search_photos,read,low,unsplash:search_photos,ابحث عن صور,https://unsplash.com/documentation,mock
+439,Unsplash,get_photo,read,low,unsplash:get_photo,اقرأ صورة,https://unsplash.com/documentation,mock
+440,Unsplash,random_photo,read,low,unsplash:random_photo,صورة عشوائية,https://unsplash.com/documentation,mock
+441,Unsplash,list_collections,read,low,unsplash:list_collections,اقرأ المجموعات,https://unsplash.com/documentation,mock
+442,Unsplash,track_download,write,low,unsplash:track_download,يسجّل تنزيل,https://unsplash.com/documentation,mock
+443,Unsplash,get_user,read,low,unsplash:get_user,اقرأ مصور,https://unsplash.com/documentation,mock
+444,Pexels,search_photos,read,low,pexels:search_photos,ابحث عن صور,https://www.pexels.com/api/documentation/,mock
+445,Pexels,curated_photos,read,low,pexels:curated_photos,صور مختارة,https://www.pexels.com/api/documentation/,mock
+446,Pexels,search_videos,read,low,pexels:search_videos,ابحث عن فيديو,https://www.pexels.com/api/documentation/,mock
+447,Pexels,get_photo,read,low,pexels:get_photo,اقرأ صورة,https://www.pexels.com/api/documentation/,mock
+448,Pexels,popular_videos,read,low,pexels:popular_videos,فيديوهات شائعة,https://www.pexels.com/api/documentation/,mock
+449,Pexels,get_collection,read,low,pexels:get_collection,اقرأ مجموعة,https://www.pexels.com/api/documentation/,mock
+450,Kaggle,list_datasets,read,low,kaggle:list_datasets,اقرأ الداتاسِتس,https://www.kaggle.com/docs/api,mock
+451,Kaggle,get_dataset,read,low,kaggle:get_dataset,اقرأ داتاسِت,https://www.kaggle.com/docs/api,mock
+452,Kaggle,list_competitions,read,low,kaggle:list_competitions,اقرأ المسابقات,https://www.kaggle.com/docs/api,mock
+453,Kaggle,list_notebooks,read,low,kaggle:list_notebooks,اقرأ النوتبوكس,https://www.kaggle.com/docs/api,mock
+454,Kaggle,download_dataset,read,medium,kaggle:download_dataset,ينزّل داتاسِت,https://www.kaggle.com/docs/api,mock
+455,Kaggle,list_kernels,read,low,kaggle:list_kernels,اقرأ الكيرنلز,https://www.kaggle.com/docs/api,mock
+456,YouTube Analytics,query_views,read,medium,yta:query_views,اقرأ المشاهدات,https://developers.google.com/youtube/analytics,mock
+457,YouTube Analytics,query_watch_time,read,medium,yta:query_watch_time,اقرأ وقت المشاهدة,https://developers.google.com/youtube/analytics,mock
+458,YouTube Analytics,query_subscribers,read,medium,yta:query_subscribers,اقرأ المشتركين,https://developers.google.com/youtube/analytics,mock
+459,YouTube Analytics,query_revenue,read,high,yta:query_revenue,اقرأ الإيرادات,https://developers.google.com/youtube/analytics,mock
+460,YouTube Analytics,list_reports,read,low,yta:list_reports,اقرأ التقارير,https://developers.google.com/youtube/analytics,mock
+461,YouTube Analytics,query_traffic_sources,read,medium,yta:query_traffic_sources,اقرأ مصادر الزيارات,https://developers.google.com/youtube/analytics,mock
+462,Strava,list_activities,read,medium,strava:list_activities,اقرأ الأنشطة,https://developers.strava.com/docs/reference/,mock
+463,Strava,get_activity,read,medium,strava:get_activity,اقرأ نشاط,https://developers.strava.com/docs/reference/,mock
+464,Strava,get_athlete,read,medium,strava:get_athlete,اقرأ بيانات الرياضي,https://developers.strava.com/docs/reference/,mock
+465,Strava,list_segments,read,low,strava:list_segments,اقرأ المقاطع,https://developers.strava.com/docs/reference/,mock
+466,Strava,get_stats,read,medium,strava:get_stats,اقرأ الإحصائيات,https://developers.strava.com/docs/reference/,mock
+467,Strava,upload_activity,write,high,strava:upload_activity,يرفع نشاط,https://developers.strava.com/docs/reference/,mock
+468,OpenStreetMap,search,read,low,osm:search,ابحث عن مكان,https://nominatim.org/release-docs/latest/api/Overview/,mock
+469,OpenStreetMap,reverse,read,low,osm:reverse,عنوان من إحداثيات,https://nominatim.org/release-docs/latest/api/Overview/,mock
+470,OpenStreetMap,lookup,read,low,osm:lookup,بيانات عنصر,https://nominatim.org/release-docs/latest/api/Overview/,mock
+471,OpenStreetMap,route,read,low,osm:route,مسار بين نقطتين,https://nominatim.org/release-docs/latest/api/Overview/,mock
+472,OpenStreetMap,status,read,low,osm:status,حالة الخدمة,https://nominatim.org/release-docs/latest/api/Overview/,mock
+473,OpenStreetMap,details,read,low,osm:details,تفاصيل مكان,https://nominatim.org/release-docs/latest/api/Overview/,mock
+474,Wolfram Alpha,query,read,low,wolfram:query,إجابة حسابية/علمية,https://products.wolframalpha.com/api/documentation,mock
+475,Wolfram Alpha,simple_query,read,low,wolfram:simple_query,إجابة مختصرة,https://products.wolframalpha.com/api/documentation,mock
+476,Wolfram Alpha,spoken_result,read,low,wolfram:spoken_result,إجابة منطوقة,https://products.wolframalpha.com/api/documentation,mock
+477,Wolfram Alpha,instant_list,read,low,wolfram:instant_list,نتائج فورية,https://products.wolframalpha.com/api/documentation,mock
+478,Wolfram Alpha,query_recognize,read,low,wolfram:query_recognize,يفهم الصياغة,https://products.wolframalpha.com/api/documentation,mock
+479,Wolfram Alpha,validate_query,read,low,wolfram:validate_query,يتحقق من الاستعلام,https://products.wolframalpha.com/api/documentation,mock
+480,PubMed,search,read,low,pubmed:search,ابحث في الأبحاث الطبية,https://www.ncbi.nlm.nih.gov/books/NBK25501/,mock
+481,PubMed,fetch,read,low,pubmed:fetch,اقرأ ملخص بحث,https://www.ncbi.nlm.nih.gov/books/NBK25501/,mock
+482,PubMed,summary,read,low,pubmed:summary,ملخصات نتائج,https://www.ncbi.nlm.nih.gov/books/NBK25501/,mock
+483,PubMed,list_databases,read,low,pubmed:list_databases,اقرأ القواعد,https://www.ncbi.nlm.nih.gov/books/NBK25501/,mock
+484,PubMed,related,read,low,pubmed:related,أبحاث مشابهة,https://www.ncbi.nlm.nih.gov/books/NBK25501/,mock
+485,PubMed,citation,read,low,pubmed:citation,بيانات استشهاد,https://www.ncbi.nlm.nih.gov/books/NBK25501/,mock
+486,Supabase,select_rows,read,medium,supabase:select_rows,اقرأ صفوف,https://supabase.com/docs/guides/api,mock
+487,Supabase,insert_rows,write,high,supabase:insert_rows,يضيف صفوف,https://supabase.com/docs/guides/api,mock
+488,Supabase,update_rows,write,high,supabase:update_rows,يعدّل صفوف,https://supabase.com/docs/guides/api,mock
+489,Supabase,delete_rows,write,high,supabase:delete_rows,يمسح صفوف,https://supabase.com/docs/guides/api,mock
+490,Supabase,call_function,write,high,supabase:call_function,ينادي دالة,https://supabase.com/docs/guides/api,mock
+491,Supabase,list_tables,read,low,supabase:list_tables,اقرأ الجداول,https://supabase.com/docs/guides/api,mock
+492,Replicate,list_models,read,low,replicate:list_models,اقرأ الموديلات,https://replicate.com/docs/reference/http,mock
+493,Replicate,get_model,read,low,replicate:get_model,اقرأ موديل,https://replicate.com/docs/reference/http,mock
+494,Replicate,create_prediction,write,high,replicate:create_prediction,يشغّل موديل,https://replicate.com/docs/reference/http,mock
+495,Replicate,get_prediction,read,low,replicate:get_prediction,اقرأ نتيجة,https://replicate.com/docs/reference/http,mock
+496,Replicate,cancel_prediction,write,medium,replicate:cancel_prediction,يلغي تشغيل,https://replicate.com/docs/reference/http,mock
+497,Replicate,list_predictions,read,low,replicate:list_predictions,اقرأ التشغيلات,https://replicate.com/docs/reference/http,mock
+498,OpenRouter,list_models,read,low,openrouter:list_models,اقرأ الموديلات المتاحة,https://openrouter.ai/docs/quickstart,mock
+499,OpenRouter,chat_completion,write,medium,openrouter:chat_completion,ينادي موديل,https://openrouter.ai/docs/quickstart,mock
+500,OpenRouter,get_generation,read,low,openrouter:get_generation,اقرأ بيانات توليد,https://openrouter.ai/docs/quickstart,mock
+501,OpenRouter,list_providers,read,low,openrouter:list_providers,اقرأ المزودين,https://openrouter.ai/docs/quickstart,mock
+502,OpenRouter,get_credits,read,medium,openrouter:get_credits,اقرأ الرصيد,https://openrouter.ai/docs/quickstart,mock
+503,OpenRouter,get_key_info,read,low,openrouter:get_key_info,اقرأ بيانات المفتاح,https://openrouter.ai/docs/quickstart,mock
+504,Canva,create_design,write,low,design:content:write,اعمل تصميم جديد (preset أو من أصل موجود),https://www.canva.dev/docs/connect/api-reference/designs/create-design/,documented (مش متكاملة)
+505,Canva,get_design,read,low,design:content:read,اقرأ بيانات تصميم,https://www.canva.dev/docs/connect/api-reference/designs/get-design/,documented (مش متكاملة)
+506,Canva,list_designs,read,low,design:content:read,اعرض تصاميم المكتبة,https://www.canva.dev/docs/connect/api-reference/designs/list-designs/,documented (مش متكاملة)
+507,Canva,create_export_job,write,low,design:content:read,اطلب تصدير التصميم PNG/PDF/PPTX/MP4,https://www.canva.dev/docs/connect/api-reference/exports/create-design-export-job/,documented (مش متكاملة)
+508,Canva,get_export_job,read,low,design:content:read,تابع طلب التصدير وخد لينكات التحميل,https://www.canva.dev/docs/connect/api-reference/exports/get-design-export-job/,documented (مش متكاملة)
+509,Canva,upload_asset,write,medium,asset:write,ارفع صورة لمكتبة المستخدم,https://www.canva.dev/docs/connect/api-reference/assets/create-asset-upload-job/,documented (مش متكاملة)
+510,Canva,autofill_brand_template,write,low,brandtemplate:content:write,املا براند تمبليت ببيانات,https://www.canva.dev/docs/connect/api-reference/brand-templates/create-design-autofill-job/,documented (مش متكاملة)
+511,Canva,resize_design,write,low,design:content:write,اعمل نسخة بمقاس تاني,https://www.canva.dev/docs/connect/api-reference/designs/create-design-resize-job/,documented (مش متكاملة)
+512,Slack,list_conversations,read,low,channels:read,اعرض القنوات,https://docs.slack.dev/,mock
+513,Slack,post_message,write,medium,chat:write,ابعت رسالة في قناة,https://docs.slack.dev/,mock
+514,Microsoft Graph,list_messages,read,medium,Mail.Read,اقرأ رسايل Outlook,https://learn.microsoft.com/en-us/graph/api/overview,mock
+515,Microsoft Graph,send_mail,write,medium,Mail.Send,ابعت إيميل من Outlook,https://learn.microsoft.com/en-us/graph/api/overview,mock
+516,Todoist,list_tasks,read,low,data:read,اعرض المهام,https://developer.todoist.com/rest/v2/,mock
+517,Todoist,create_task,write,low,data:read_write,ضيف مهمة,https://developer.todoist.com/rest/v2/,mock
+518,ClickUp,list_tasks,read,low,tasks:read,اعرض مهام لستة,https://developer.clickup.com/reference,mock
+519,ClickUp,create_task,write,low,tasks:write,ضيف مهمة في لستة,https://developer.clickup.com/reference,mock
+520,Open-Meteo,forecast,read,low,none,توقعات الطقس لكام يوم,https://open-meteo.com/en/docs,mock
+521,Open-Meteo,archive,read,low,none,طقس تاريخي ليوم معيّن,https://open-meteo.com/en/docs,mock
+522,CoinGecko,simple_price,read,low,none,سعر عملة رقمية دلوقتي,https://docs.coingecko.com/reference/introduction,mock
+523,CoinGecko,markets,read,low,none,قايمة العملات بأسعارها,https://docs.coingecko.com/reference/introduction,mock
+524,Aladhan,timings,read,low,none,مواقيت الصلاة لمدينة ويوم,https://aladhan.com/prayer-times-api,mock
+525,Aladhan,calendar,read,low,none,تقويم مواقيت شهر كامل,https://aladhan.com/prayer-times-api,mock
+526,AlQuran Cloud,surah,read,low,none,اقرأ نص سورة من مصحف مرجعي (نص بس، مش تفسير ولا فتوى),https://alquran.cloud/api,mock
+527,AlQuran Cloud,ayah,read,low,none,اقرأ نص آية برقمها,https://alquran.cloud/api,mock
+528,Nager.Date,public_holidays,read,low,none,الإجازات الرسمية لسنة وبلد,https://date.nager.at/Api,mock
+529,Nager.Date,is_today_holiday,read,low,none,هل النهاردة إجازة رسمية,https://date.nager.at/Api,mock
+530,Open Food Facts,product,read,low,none,بيانات منتج بالباركود,https://openfoodfacts.github.io/openfoodfacts-server/api/,mock
+531,Open Food Facts,search,read,low,none,دوّر على منتج بالاسم,https://openfoodfacts.github.io/openfoodfacts-server/api/,mock
+532,Frankfurter,latest_rates,read,low,none,أسعار صرف العملات,https://frankfurter.dev/,mock
+533,Frankfurter,convert,read,low,none,حوّل مبلغ من عملة لعملة,https://frankfurter.dev/,mock

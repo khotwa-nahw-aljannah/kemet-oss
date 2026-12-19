@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><title>real chat check</title>
+<style>html,body{margin:0;height:100%}iframe{border:0;width:100%;height:100vh}</style></head>
+<body>
+<iframe id="frame" src="about:blank"></iframe>
+<script>
+const QUESTION = "الساعة كام دلوقتي؟";
+const EMAIL = "real-" + Date.now() + "@example.com";
+const PASSWORD = "RealChatPass123!";
+function waitFor(check, timeoutMs) {
+  return new Promise((resolve, reject) => {
+    const started = Date.now();
+    (function tick() {
+      let value = null;
+      try { value = check(); } catch (error) { value = null; }
+      if (value) return resolve(value);
+      if (Date.now() - started > (timeoutMs || 15000)) return reject(new Error("timeout"));
+      setTimeout(tick, 120);
+    })();
+  });
+}
+let lastStep = "start";
+const step = (name) => { lastStep = name; document.title = "step:" + name; };
+(async () => {
+ try {
+  step('await fetch("/auth/register"');
+  await fetch("/auth/register", { method: "POST", headers: { "content-type": "application/json" },
+    body: JSON.stringify({ email: EMAIL, password: PASSWORD, display_name: "فحص" }), credentials: "same-origin" });
+  await fetch("/auth/login", { method: "POST", headers: { "content-type": "application/json" },
+    body: JSON.stringify({ email: EMAIL, password: PASSWORD }), credentials: "same-origin" });
+  const created = await fetch("/api/app-conversations", { method: "POST",
+    headers: { "content-type": "application/json" }, credentials: "same-origin",
+    body: JSON.stringify({ title: "مراجعة الكيمياء" }) }).then((r) => r.json());
+
+  step('const frame = document.getEl');
+  await fetch("/", { credentials: "same-origin" });
+  const frame = document.getElementById("frame");
+  frame.src = "/index.html";
+  await new Promise((r) => frame.addEventListener("load", r, { once: true }));
+  const doc = frame.contentDocument;
+  const win = frame.contentWindow;
+
+  // نفتح محادثة جديدة من الزرار الحقيقي — ده اللي بيعمل محادثة kind="app"
+  const opened = new Promise((resolve) => {
+    doc.addEventListener("kemet:conversation-open", (e) => resolve(e.detail), { once: true });
+  });
+  const newChat = await waitFor(() => doc.getElementById("newChatButton"));
+  newChat.click();
+  const openedDetail = await Promise.race([opened, new Promise((r) => setTimeout(() => r(null), 15000))]);
+  const input = await waitFor(() => doc.getElementById("messageInput"));
+  const form = doc.getElementById("composer") || input.form;
+  input.value = QUESTION;
+  form.requestSubmit();
+
+  await new Promise((r) => setTimeout(r, 6000));
+  const hintEl = doc.getElementById("sendHint");
+  const noticeEl = doc.getElementById("notice") || doc.querySelector(".notice");
+  document.title = "diag lib=" + (typeof win.KemetChatStream) +
+    " kind=" + JSON.stringify(openedDetail && openedDetail.kind) +
+    " rows=" + doc.querySelectorAll("#messageList .message-row").length +
+    " hint=" + JSON.stringify(hintEl ? hintEl.textContent : null) +
+    " notice=" + JSON.stringify(noticeEl ? noticeEl.textContent : null) +
+    " csrf=" + (doc.cookie.indexOf("kemet_csrf") >= 0);
+  const rows = doc.querySelectorAll("#messageList .message-row");
+  const lastBubble = rows.length ? rows[rows.length - 1].textContent : "";
+  document.title += " lastLen=" + lastBubble.length +
+    " inputEmpty=" + (doc.getElementById("messageInput").value === "");
+ } catch (error) {
+   document.title = "ERR@" + lastStep + " " + (error && error.message || error);
+ }
+})();
+</script>
+</body></html>

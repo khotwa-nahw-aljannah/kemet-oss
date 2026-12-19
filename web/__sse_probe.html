@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><title>probe</title></head><body>
+<script>
+(async () => {
+  const EMAIL = "probe2-" + Date.now() + "@example.com";
+  const P = "ProbeTwoPass123!";
+  await fetch("/auth/register", {method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({email:EMAIL,password:P,display_name:"p"}),credentials:"same-origin"});
+  await fetch("/auth/login", {method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({email:EMAIL,password:P}),credentials:"same-origin"});
+  const r = await fetch("/api/chat/stream", {method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({message:"الساعة كام دلوقتي؟"}),credentials:"same-origin"});
+  let text = "", frames = 0;
+  const reader = r.body.getReader();
+  const dec = new TextDecoder();
+  const t0 = Date.now();
+  while (true) {
+    const step = await reader.read();
+    if (step.done) break;
+    text += dec.decode(step.value, {stream:true});
+    frames++;
+  }
+  document.title = "status=" + r.status + " frames=" + frames + " bytes=" + text.length +
+    " done=" + (text.indexOf("[DONE]") >= 0) + " ms=" + (Date.now()-t0);
+})();
+</script></body></html>

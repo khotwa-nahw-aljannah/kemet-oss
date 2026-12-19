@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0A0B14">
+  <meta name="description" content="كيميت — مساعد ذكي عربي، بيفتكر وبيدور ويجيب المصدر مع كل رد.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/icons/icon-180.png">
+  <link rel="preload" as="image" href="/media/cleopatra-avatar-128.webp" type="image/webp">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/theme.js" defer></script>
+  <script src="/ui.js" defer></script>
+  <title>كيميت · KEMET AI</title>
+</head>
+<body>
+  <div class="app">
+    <aside id="conversationPanel" class="panel sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-mark brand-mark--cleo">
+          <img src="/media/cleopatra-avatar-128.webp" alt="كليوباترا — شخصية كيميت" width="44" height="44">
+        </span>
+        <span class="brand-copy">
+          <strong>كيميت</strong>
+          <small>كليوباترا · مساعدك الشخصي</small>
+        </span>
+        <button id="sidebarClose" class="icon-button sidebar-close" type="button" aria-label="إغلاق القائمة">✕</button>
+      </div>
+
+      <div class="sidebar-actions">
+        <button id="newChatButton" class="primary-button new-chat" type="button">
+          <span aria-hidden="true">＋</span> محادثة جديدة
+        </button>
+        <input id="chatSearch" class="chat-search" type="search"
+               placeholder="ابحث في المحادثات" autocomplete="off" aria-label="ابحث في المحادثات" />
+      </div>
+
+      <div id="conversationList" class="conversation-list">
+        <div class="empty-state">جاري تحميل المحادثات...</div>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="أقسام كيميت">
+        <button id="todayButton" class="nav-item" type="button"><span class="nav-icon" aria-hidden="true">☀</span> اليوم</button>
+        <button id="remindersButton" class="nav-item" type="button"><span class="nav-icon" aria-hidden="true">◷</span> التذكيرات</button>
+        <button id="settingsButton" class="nav-item" type="button"><span class="nav-icon" aria-hidden="true">⚙</span> الإعدادات</button>
+        <button id="installButton" class="nav-item hidden" type="button"><span class="nav-icon" aria-hidden="true">⤓</span> تثبيت التطبيق</button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <button id="themeToggle" class="chip-button" type="button" aria-label="تبديل الوضع الفاتح والغامق">
+          <span class="chip-icon" aria-hidden="true">◐</span> <span class="chip-label">الوضع</span>
+        </button>
+        <button id="langToggle" class="chip-button" type="button" aria-label="تبديل اللغة">
+          <span class="chip-icon" aria-hidden="true">⇄</span> <span class="chip-label">English</span>
+        </button>
+        <button id="refreshButton" class="chip-button" type="button" aria-label="تحديث">
+          <span class="chip-icon" aria-hidden="true">↻</span> <span class="chip-label">تحديث</span>
+        </button>
+        <button id="logoutButton" class="chip-button hidden" type="button" aria-label="خروج">
+          <span class="chip-icon" aria-hidden="true">⏻</span> <span class="chip-label">خروج</span>
+        </button>
+      </div>
+    </aside>
+
+    <div id="drawerScrim" class="drawer-scrim" hidden></div>
+
+    <div class="workspace">
+      <header class="topbar">
+        <button id="backButton" class="icon-button hidden" type="button" aria-label="رجوع">→</button>
+        <button id="menuButton" class="icon-button menu-button" type="button" aria-label="القائمة">☰</button>
+        <div class="brand">
+          <span class="brand-mark brand-mark--cleo">
+            <img src="/media/cleopatra-avatar-128.webp" alt="" width="38" height="38">
+          </span>
+          <span class="brand-copy">
+            <strong>كيميت</strong>
+            <small id="connectionState">متصل بالخادم</small>
+          </span>
+        </div>
+      </header>
+
+      <main>
+        <section id="authPanel" class="panel auth-panel hidden">
+          <div class="auth-card">
+            <div class="auth-hero">
+              <img src="/media/cleopatra-avatar-256.webp" alt="كليوباترا" width="96" height="96">
+            </div>
+            <div class="section-heading">
+              <div>
+                <h1 id="authTitle">تسجيل الدخول</h1>
+                <p id="authSubtitle">ادخل إلى حسابك في KEMET</p>
+              </div>
+            </div>
+
+            <form id="authForm" class="auth-form">
+              <label class="field">
+                <span>البريد الإلكتروني</span>
+                <input id="authEmail" type="email" autocomplete="username"
+                  inputmode="email" required>
+              </label>
+
+              <label class="field hidden" id="displayNameField">
+                <span>الاسم</span>
+                <input id="authDisplayName" type="text" autocomplete="name"
+                  maxlength="100">
+              </label>
+
+              <label class="field">
+                <span>كلمة المرور</span>
+                <input id="authPassword" type="password" autocomplete="current-password"
+                  minlength="12" required>
+              </label>
+
+              <button id="authSubmit" type="submit" class="primary-button">تسجيل الدخول</button>
+              <button id="authToggle" type="button" class="link-button">ليس لديك حساب؟ إنشاء حساب</button>
+              <p class="send-hint">كلمة المرور ١٢ حرفًا على الأقل.</p>
+            </form>
+          </div>
+        </section>
+
+        <section class="welcome" id="welcomePanel" aria-label="ترحيب">
+          <div class="welcome-frame">
+            <img class="welcome-portrait" src="/media/cleopatra-portrait.webp"
+                 alt="كليوباترا — شخصية كيميت" width="677" height="826">
+            <div class="welcome-glow" aria-hidden="true"></div>
+          </div>
+          <div class="welcome-copy">
+            <p class="welcome-eyebrow"><span>كليوباترا</span><span class="dot" aria-hidden="true">·</span><span dir="ltr">KEMET</span></p>
+            <h1>أهلاً يا أحمد</h1>
+            <p class="welcome-lead">
+              أنا كليوباترا، شخصية كيميت. اسألني في النحو أو الكيمياء أو الفقه،
+              أو اطلب خطة مراجعة — وبجيب مع كل رد المصدر اللي جبته منه.
+            </p>
+            <div class="welcome-chips" id="welcomeChips">
+              <button type="button" class="suggest-chip" data-prompt="إعراب: «الطالبُ المجتهدُ نجحَ»" data-prompt-en="Parse: «الطالبُ المجتهدُ نجحَ»">إعراب جملة</button>
+              <button type="button" class="suggest-chip" data-prompt="اشرحلي الفرق بين الحال والتمييز بمثال" data-prompt-en="Explain ḥāl vs. tamyīz with an example">الحال والتمييز</button>
+              <button type="button" class="suggest-chip" data-prompt="اعملي خطة مراجعة ٣ أيام قبل امتحان الكيمياء" data-prompt-en="Make a 3-day revision plan before the chemistry exam">خطة مراجعة</button>
+              <button type="button" class="suggest-chip" data-prompt="لخّصلي أهم ٥ قواعد في باب المرفوعات" data-prompt-en="Summarise the 5 key rules of the marfūʿāt chapter">تلخيص قواعد</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="settingsPanel" class="panel hidden">
+          <div class="section-heading">
+            <div>
+              <h1>الإعدادات</h1>
+              <p>مفتاح الذكاء الاصطناعي اللي بيكتب مسودات الردود.</p>
+            </div>
+          </div>
+
+          <div id="statusPanel" class="status-panel" aria-live="polite">
+            <div class="status-grid" id="statusGrid"></div>
+            <ul id="statusMissing" class="status-missing"></ul>
+            <p id="statusLast" class="send-hint"></p>
+          </div>
+
+          <div id="pendingBox" class="status-panel hidden">
+            <strong>جهات منتظرة تأكيدك</strong>
+            <p class="send-hint">دي أرقام أو شاتات بعتتلك ومحدش رد عليها. اضغط "ده أنا" لو تعرفها.</p>
+            <div id="pendingList" class="conversation-list"></div>
+          </div>
+
+          <p id="brainState" class="send-hint"></p>
+
+          <form id="settingsForm" class="auth-form" autocomplete="off">
+            <label class="field">
+              <span>المزوّد</span>
+              <select id="settingsProvider"></select>
+            </label>
+            <label class="field">
+              <span>رابط المزوّد (Base URL)</span>
+              <input id="settingsBaseUrl" type="url" dir="ltr" required>
+            </label>
+            <label class="field">
+              <span>الموديل</span>
+              <input id="settingsModel" type="text" dir="ltr" required>
+            </label>
+
+            <div id="keySaved" class="key-saved hidden">
+              <span>مفتاح API: <strong>محفوظ ✓</strong></span>
+              <button id="keyChange" type="button" class="link-button">تغيير</button>
+            </div>
+            <label class="field" id="keyField">
+              <span>مفتاح API</span>
+              <input id="settingsKey" type="password" dir="ltr"
+                autocomplete="new-password" spellcheck="false">
+            </label>
+
+            <button id="settingsSave" type="submit" class="primary-button">حفظ</button>
+            <button id="settingsTest" type="button" class="link-button">جرّب المفتاح</button>
+            <p id="testResult" class="send-hint" role="status"></p>
+          </form>
+
+          <section class="settings-block" id="providerBlock">
+            <h2>المزوّدون</h2>
+            <p class="send-hint">
+              القايمة دي من سجل المزوّدين في السيرفر نفسه: عشرة مزوّدين، مرتّبين.
+              «شغال» = ده اللي الطلب بيروحله الأول دلوقتي.
+            </p>
+            <div class="provider-table-wrap">
+              <table class="provider-table">
+                <thead>
+                  <tr>
+                    <th>#</th><th>المزوّد</th><th>مجاني إزاي</th>
+                    <th>مفتاح</th><th>الحالة</th>
+                  </tr>
+                </thead>
+                <tbody id="providerRows"></tbody>
+              </table>
+            </div>
+            <label class="field">
+              <span>الأساسي</span>
+              <select id="providerPrimary"></select>
+            </label>
+            <button id="providerSave" type="button" class="primary-button">خلّيه الأساسي</button>
+            <p id="providerResult" class="send-hint" role="status"></p>
+            <p class="send-hint privacy-note">
+              تحذير خصوصية: الطبقة المجانية من ⁦Gemini⁩ بتستخدم المحادثات لتحسين
+              منتجات جوجل، ومراجعين بشريين ممكن يقرأوها — فمينفعش نبعت عليها بيانات
+              شخصية أو أسئلة طلبة حساسة.
+            </p>
+          </section>
+
+          <section class="settings-block" id="memoryBlock">
+            <h2>اللي كيميت فاكره</h2>
+            <p class="send-hint">
+              كل بند هنا كيميت فاكره عنك من كلامك. راجعه، وامسح أي بند مش صح.
+            </p>
+            <label class="field">
+              <span>دوّر في اللي فاكره</span>
+              <input id="memorySearch" type="search" placeholder="كلمة أو جملة">
+            </label>
+            <div id="memoryList" class="memory-list"></div>
+            <p id="memoryResult" class="send-hint" role="status"></p>
+          </section>
+
+          <section class="settings-block" id="telegramBlock">
+            <h2>تليجرام</h2>
+            <div id="tgSaved" class="key-saved hidden">
+              <span>توكن البوت: <strong>محفوظ ✓</strong></span>
+              <button id="tgChange" type="button" class="link-button">تغيير</button>
+            </div>
+            <label class="field" id="tgField">
+              <span>توكن البوت (من BotFather)</span>
+              <input id="tgToken" type="password" dir="ltr" autocomplete="new-password" spellcheck="false">
+            </label>
+            <button id="tgSave" type="button" class="primary-button">حفظ</button>
+            <button id="tgTest" type="button" class="link-button">جرّب</button>
+            <label class="field">
+              <span>عنوان السيرفر العام (https://...)</span>
+              <input id="tgPublicUrl" type="url" dir="ltr" placeholder="https://kemet.example.com">
+            </label>
+            <button id="tgWebhook" type="button" class="link-button">اربط تليجرام بالسيرفر</button>
+            <p id="tgResult" class="send-hint" role="status"></p>
+          </section>
+
+          <section class="settings-block" id="whatsappBlock">
+            <h2>واتساب</h2>
+            <div id="waSaved" class="key-saved hidden">
+              <span>Access token: <strong>محفوظ ✓</strong></span>
+              <button id="waChange" type="button" class="link-button">تغيير</button>
+            </div>
+            <label class="field" id="waTokenField">
+              <span>Access token</span>
+              <input id="waToken" type="password" dir="ltr" autocomplete="new-password" spellcheck="false">
+            </label>
+            <label class="field">
+              <span>Phone number ID</span>
+              <input id="waPhone" type="text" dir="ltr" inputmode="numeric" autocomplete="off">
+            </label>
+            <label class="field">
+              <span>App secret <small id="waSecretState"></small></span>
+              <input id="waSecret" type="password" dir="ltr" autocomplete="new-password" spellcheck="false">
+            </label>
+            <label class="field">
+              <span>Verify token <small id="waVerifyState"></small></span>
+              <input id="waVerify" type="password" dir="ltr" autocomplete="new-password" spellcheck="false">
+            </label>
+            <button id="waSave" type="button" class="primary-button">حفظ</button>
+            <button id="waTest" type="button" class="link-button">جرّب</button>
+            <p class="send-hint" dir="ltr" style="text-align:left">Webhook: /webhooks/whatsapp</p>
+            <p id="waResult" class="send-hint" role="status"></p>
+          </section>
+
+        </section>
+
+        <section id="todayPanel" class="panel hidden">
+          <div class="section-heading">
+            <div>
+              <h1>اليوم</h1>
+              <p id="todaySummary">جاري التحميل...</p>
+            </div>
+          </div>
+
+          <div class="status-panel">
+            <div class="status-grid" id="todayStatus"></div>
+            <p id="todayBrain" class="send-hint"></p>
+          </div>
+
+          <h2 class="today-title">تذكيرات الـ ٢٤ ساعة الجاية</h2>
+          <div id="todayReminders" class="conversation-list"></div>
+
+          <h2 class="today-title">ردود مستنية موافقتك</h2>
+          <div id="todayDrafts" class="conversation-list"></div>
+
+          <section class="settings-block" id="briefingBlock">
+            <h2 class="today-title">ملخص الصبح على تليجرام</h2>
+            <p class="send-hint">مقفول لحد ما تفتحه. بيتبعت مرة واحدة في اليوم، والشغّال لازم يكون شغال.</p>
+            <label class="field check-field">
+              <input id="briefingEnabled" type="checkbox">
+              <span>ابعتلي ملخص كل يوم</span>
+            </label>
+            <label class="field">
+              <span>يوصل لمين</span>
+              <select id="briefingRecipient"></select>
+            </label>
+            <label class="field">
+              <span>الساعة (بتوقيت القاهرة)</span>
+              <input id="briefingAt" type="time" dir="ltr" value="07:30">
+            </label>
+            <button id="briefingSave" type="button" class="primary-button">حفظ</button>
+            <p id="briefingResult" class="send-hint" role="status"></p>
+          </section>
+
+          <section class="settings-block" id="appearanceBlock">
+            <h2 class="today-title">الشكل</h2>
+            <p class="send-hint">كل الثيمات متاحة. الافتراضي كليوباترا الملكي، والاختيار بيتحفظ لحسابك.</p>
+            <div id="themeGrid" class="theme-grid" role="radiogroup" aria-label="الثيم"></div>
+            <p id="appearanceResult" class="send-hint" role="status"></p>
+
+            <h2 class="today-title">اللغة</h2>
+            <p class="send-hint">لغة الواجهة. كيميت بيرد بلغة سؤالك مهما كانت لغة الواجهة.</p>
+            <div id="languageOptions" class="style-options" role="radiogroup" aria-label="اللغة"></div>
+            <p id="languageResult" class="send-hint" role="status"></p>
+
+            <h2 class="today-title">الأسلوب</h2>
+            <p class="send-hint">إزاي كيميت يرد عليك. الافتراضي هو أسلوبه العادي.</p>
+            <div id="styleOptions" class="style-options" role="radiogroup" aria-label="أسلوب الرد"></div>
+            <p id="styleResult" class="send-hint" role="status"></p>
+
+            <h2 class="today-title">المحادثات</h2>
+            <p class="send-hint">تصدير كل المحادثات في ملف، واستيرادها تاني على أي جهاز.</p>
+            <div class="conversation-io">
+              <button id="exportConversations" type="button" class="primary-button">تصدير المحادثة</button>
+              <label class="link-button" for="importConversationsFile">استيراد المحادثة</label>
+              <input id="importConversationsFile" type="file" accept="application/json,.json" class="hidden">
+            </div>
+            <p id="conversationsIoResult" class="send-hint" role="status"></p>
+          </section>
+        </section>
+
+        <section id="remindersPanel" class="panel hidden">
+          <div class="section-heading">
+            <div>
+              <h1>التذكيرات</h1>
+              <p>بتوقيت القاهرة. كل تذكير بيظهر كمسودة تستنى موافقتك.</p>
+            </div>
+          </div>
+
+          <form id="reminderForm" class="auth-form">
+            <label class="field">
+              <span>المحادثة</span>
+              <select id="reminderRecipient" required></select>
+            </label>
+            <label class="field">
+              <span>نص التذكير</span>
+              <input id="reminderMessage" type="text" maxlength="4000" required>
+            </label>
+            <label class="field">
+              <span>الموعد (توقيت القاهرة)</span>
+              <input id="reminderAt" type="datetime-local" required>
+            </label>
+            <label class="field">
+              <span>التكرار</span>
+              <select id="reminderRecurrence">
+                <option value="once">مرة واحدة</option>
+                <option value="daily">كل يوم</option>
+                <option value="weekly">كل أسبوع</option>
+                <option value="interval">كل فترة (بالدقايق)</option>
+              </select>
+            </label>
+            <label class="field hidden" id="reminderIntervalField">
+              <span>كل كام دقيقة (٥ على الأقل)</span>
+              <input id="reminderInterval" type="number" min="5" step="1" value="60">
+            </label>
+            <button id="reminderSubmit" type="submit" class="primary-button">حفظ التذكير</button>
+            <button id="reminderCancel" type="button" class="link-button hidden">إلغاء التعديل</button>
+          </form>
+
+          <div id="reminderList" class="conversation-list">
+            <div class="empty-state">لا توجد تذكيرات.</div>
+          </div>
+        </section>
+
+        <section id="chatPanel" class="panel chat-panel hidden">
+          <div class="chat-heading">
+            <div class="contact-avatar" id="contactAvatar">ك</div>
+            <div class="contact-info">
+              <strong id="chatTitle">المحادثة</strong>
+              <small id="chatSubtitle"></small>
+            </div>
+            <button id="exportMarkdown" type="button" class="ghost-button"
+              aria-label="تصدير المحادثة Markdown" title="تصدير المحادثة Markdown">⤓ Markdown</button>
+          </div>
+
+          <div id="messageList" class="message-list">
+            <div class="empty-state">اختر محادثة للبدء</div>
+          </div>
+
+          <div class="composer-tools">
+            <button id="attachToggle" type="button" class="link-button">إرفاق ملف</button>
+            <span id="appAttachmentStaged" class="hidden"></span>
+            <button id="clearAppAttachment" type="button" class="link-button hidden">إزالة المرفق</button>
+            <button id="ringToggle" type="button" class="link-button">نغمة</button>
+            <button id="templateToggle" type="button" class="link-button">إرسال قالب واتساب</button>
+            <input id="attachInput" type="file" class="hidden"
+              accept="image/*,audio/*,.pdf,.doc,.docx,.xls,.xlsx,.txt,.csv">
+          </div>
+
+          <form id="ringForm" class="auth-form template-form hidden">
+            <p class="field-hint">
+              النغمة تُقرأ بصوت عالٍ وتتبعت كرسالة صوتية، وتتكرر لحد ما يرد
+              عليك أو تخلص مراتها. الموافقة هنا واحدة لكل التكرارات.
+            </p>
+            <label class="field">
+              <span>الرسالة</span>
+              <input id="ringMessage" type="text" maxlength="500" required>
+            </label>
+            <label class="field">
+              <span>كل كام دقيقة (٢ إلى ٦٠)</span>
+              <input id="ringInterval" type="number" min="2" max="60" step="1" value="5">
+            </label>
+            <label class="field">
+              <span>أقصى عدد مرات (١ إلى ١٠)</span>
+              <input id="ringRepeats" type="number" min="1" max="10" step="1" value="5">
+            </label>
+            <button id="ringSubmit" type="submit" class="primary-button">شغّل النغمة</button>
+          </form>
+
+          <div id="ringBanner" class="ring-banner hidden"></div>
+
+          <form id="templateForm" class="auth-form template-form hidden">
+            <label class="field">
+              <span>اسم القالب</span>
+              <input id="templateName" type="text" value="hello_world" required>
+            </label>
+            <label class="field">
+              <span>اللغة</span>
+              <input id="templateLang" type="text" value="en_US" required>
+            </label>
+            <label class="field">
+              <span>المتغيرات (افصل بفاصلة، اتركها فارغة إن لم توجد)</span>
+              <input id="templateVars" type="text" placeholder="Ahmed,1234">
+            </label>
+            <button id="templateSend" type="submit" class="primary-button">إرسال القالب</button>
+          </form>
+
+          <form id="sendForm" class="send-form">
+            <textarea id="messageInput" rows="1" maxlength="4096"
+              placeholder="اكتب رسالتك..." required></textarea>
+            <button id="micButton" class="mic-button" type="button" hidden
+              aria-label="تحدّث بدل الكتابة" title="تحدّث بدل الكتابة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg></button>
+            <button id="regenerateButton" type="button" class="ghost-button"
+              aria-label="إعادة توليد الرد" title="إعادة توليد الرد">↻ <span class="regen-label">رد جديد</span></button>
+            <button id="sendButton" type="submit" aria-label="إرسال">➤</button>
+          </form>
+          <p class="send-hint" id="sendHint">تُرسل الرسائل عبر خادم KEMET.</p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div id="notice" class="notice hidden" role="status"></div>
+
+  <script src="/intro.js" defer></script>
+  <script src="/conversations.js" defer></script>
+  <script src="/chat_stream.js"></script>
+  <script src="/voice.js"></script>
+  <script src="/app.js" defer></script>
+  <script src="/delivery.js" defer></script>
+</body>
+</html>

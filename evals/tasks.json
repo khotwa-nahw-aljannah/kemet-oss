@@ -1,0 +1,940 @@
+{
+  "note": "مهام حقيقية من حياة أحمد. كل مهمة: المتوقع من طبقة الأدوات. اللي محتاج موديل (كيمياء/أحياء/نحو/بلاغة/إنجليزي) متسجل كـ model_needed ومش بيتقاس هنا.",
+  "tasks": [
+    {
+      "id": "m1",
+      "cat": "رياضيات",
+      "prompt": "احسب 12*8+5",
+      "expect": {
+        "tool": "math.calc",
+        "value": "101"
+      }
+    },
+    {
+      "id": "m2",
+      "cat": "رياضيات",
+      "prompt": "لو معايا 250 جنيه وصرفت 37 و85، فاضل كام؟",
+      "expect": {
+        "tool": "math.calc",
+        "value": "128"
+      }
+    },
+    {
+      "id": "m3",
+      "cat": "رياضيات",
+      "prompt": "جذر 144 كام؟",
+      "expect": {
+        "tool": "math.calc",
+        "value": "12"
+      }
+    },
+    {
+      "id": "m4",
+      "cat": "رياضيات",
+      "prompt": "احسب 2 أس 10",
+      "expect": {
+        "tool": "math.calc",
+        "value": "1024"
+      }
+    },
+    {
+      "id": "m5",
+      "cat": "رياضيات",
+      "prompt": "احسب 15% من 800",
+      "expect": {
+        "tool": "math.calc",
+        "value": "120"
+      }
+    },
+    {
+      "id": "m6",
+      "cat": "رياضيات",
+      "prompt": "احسب (7+3)*4-6",
+      "expect": {
+        "tool": "math.calc",
+        "value": "34"
+      }
+    },
+    {
+      "id": "m7",
+      "cat": "رياضيات",
+      "prompt": "احسب 8+3*12",
+      "expect": {
+        "tool": "math.calc",
+        "value": "44"
+      }
+    },
+    {
+      "id": "m8",
+      "cat": "رياضيات",
+      "prompt": "احسب ٨+٣*١٢",
+      "expect": {
+        "tool": "math.calc",
+        "value": "44"
+      }
+    },
+    {
+      "id": "t1",
+      "cat": "وقت",
+      "prompt": "الساعة كام؟",
+      "expect": {
+        "tool": "time.now"
+      }
+    },
+    {
+      "id": "t2",
+      "cat": "وقت",
+      "prompt": "فاضل كام يوم على 2027-01-01؟",
+      "expect": {
+        "tool": "time.until"
+      }
+    },
+    {
+      "id": "t3",
+      "cat": "وقت",
+      "prompt": "تاريخ النهاردة ايه؟",
+      "expect": {
+        "tool": "time.now"
+      }
+    },
+    {
+      "id": "n1",
+      "cat": "بحث",
+      "prompt": "آخر أخبار غزة",
+      "expect": {
+        "tool": "web.search",
+        "min_results": 1
+      }
+    },
+    {
+      "id": "n2",
+      "cat": "بحث",
+      "prompt": "أخبار مصر",
+      "expect": {
+        "tool": "web.search",
+        "min_results": 1
+      }
+    },
+    {
+      "id": "n3",
+      "cat": "بحث",
+      "prompt": "أسعار الذهب النهاردة في مصر",
+      "expect": {
+        "tool": "web.search",
+        "honest_empty": true
+      }
+    },
+    {
+      "id": "w1",
+      "cat": "بحث",
+      "prompt": "مين كليوباترا؟",
+      "expect": {
+        "tool": "web.wiki_summary",
+        "contains": "كليوباترا"
+      }
+    },
+    {
+      "id": "w2",
+      "cat": "بحث",
+      "prompt": "ملخص عن الخلية",
+      "expect": {
+        "tool": "web.wiki_summary"
+      }
+    },
+    {
+      "id": "w3",
+      "cat": "بحث",
+      "prompt": "ابحث في ويكيبيديا عن الأزهر",
+      "expect": {
+        "tool": "web.wikipedia",
+        "contains": "الأزهر"
+      }
+    },
+    {
+      "id": "x1",
+      "cat": "نص",
+      "prompt": "عد كلمات: أنا بحب الكيمياء جدا",
+      "expect": {
+        "tool": "text.wordcount"
+      }
+    },
+    {
+      "id": "g1",
+      "cat": "تحويل",
+      "prompt": "ازيك",
+      "expect": {
+        "tool": null
+      }
+    },
+    {
+      "id": "g2",
+      "cat": "تحويل",
+      "prompt": "صباح الخير",
+      "expect": {
+        "tool": null
+      }
+    },
+    {
+      "id": "g3",
+      "cat": "تحويل",
+      "prompt": "شكرا",
+      "expect": {
+        "tool": null
+      }
+    },
+    {
+      "id": "g4",
+      "cat": "تحويل",
+      "prompt": "عايز أنام",
+      "expect": {
+        "tool": null
+      }
+    },
+    {
+      "id": "k1",
+      "cat": "كيمياء",
+      "prompt": "اشرحلي الرابطة التساهمية",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "k2",
+      "cat": "كيمياء",
+      "prompt": "وازن معادلة احتراق الميثان",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "k3",
+      "cat": "كيمياء",
+      "prompt": "الفرق بين الألكان والألكين",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "b1",
+      "cat": "أحياء",
+      "prompt": "اشرح الانقسام الميتوزي",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "b2",
+      "cat": "أحياء",
+      "prompt": "وظيفة الميتوكوندريا",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "b3",
+      "cat": "أحياء",
+      "prompt": "الفرق بين DNA و RNA",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "r1",
+      "cat": "نحو",
+      "prompt": "أعرب: الطالبُ مجتهدٌ",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "r2",
+      "cat": "نحو",
+      "prompt": "ما هو المفعول به",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "r3",
+      "cat": "بلاغة",
+      "prompt": "اشرح الاستعارة المكنية",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "r4",
+      "cat": "بلاغة",
+      "prompt": "الفرق بين التشبيه والاستعارة",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "e1",
+      "cat": "إنجليزي",
+      "prompt": "ترجم: أنا طالب في الثانوية الأزهرية",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "e2",
+      "cat": "إنجليزي",
+      "prompt": "صحح الجملة: He go to school every day",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "s1",
+      "cat": "متعدد الخطوات",
+      "prompt": "احسب 20% من 450 وبعدين اطرح 30",
+      "expect": {
+        "tool": "math.calc",
+        "value": "60"
+      }
+    },
+    {
+      "id": "s2",
+      "cat": "متعدد الخطوات",
+      "prompt": "فاضل كام يوم على 2027-01-01 ولو الأسبوع 7 أيام يبقى كام أسبوع؟",
+      "expect": {
+        "tool": "time.until"
+      }
+    },
+    {
+      "id": "m9",
+      "cat": "رياضيات",
+      "prompt": "احسب 100-45",
+      "expect": {
+        "tool": "math.calc",
+        "value": "55"
+      }
+    },
+    {
+      "id": "m10",
+      "cat": "رياضيات",
+      "prompt": "احسب 12/4",
+      "expect": {
+        "tool": "math.calc",
+        "value": "3"
+      }
+    },
+    {
+      "id": "m11",
+      "cat": "رياضيات",
+      "prompt": "احسب (2+3)*6",
+      "expect": {
+        "tool": "math.calc",
+        "value": "30"
+      }
+    },
+    {
+      "id": "m12",
+      "cat": "رياضيات",
+      "prompt": "جذر 81 كام",
+      "expect": {
+        "tool": "math.calc",
+        "value": "9"
+      }
+    },
+    {
+      "id": "m13",
+      "cat": "رياضيات",
+      "prompt": "احسب 25% من 200",
+      "expect": {
+        "tool": "math.calc",
+        "value": "50"
+      }
+    },
+    {
+      "id": "m14",
+      "cat": "رياضيات",
+      "prompt": "احسب 10 أس 3",
+      "expect": {
+        "tool": "math.calc",
+        "value": "1000"
+      }
+    },
+    {
+      "id": "t4",
+      "cat": "وقت",
+      "prompt": "الساعه كام",
+      "expect": {
+        "tool": "time.now"
+      }
+    },
+    {
+      "id": "t5",
+      "cat": "وقت",
+      "prompt": "فاضل كام يوم على 2026-12-31",
+      "expect": {
+        "tool": "time.until"
+      }
+    },
+    {
+      "id": "t6",
+      "cat": "وقت",
+      "prompt": "باقي كام يوم على 2027-03-01",
+      "expect": {
+        "tool": "time.until"
+      }
+    },
+    {
+      "id": "g5",
+      "cat": "تحويل",
+      "prompt": "عامل ايه",
+      "expect": {
+        "tool": null
+      }
+    },
+    {
+      "id": "g6",
+      "cat": "تحويل",
+      "prompt": "تصبح على خير",
+      "expect": {
+        "tool": null
+      }
+    },
+    {
+      "id": "g7",
+      "cat": "تحويل",
+      "prompt": "مين قال كده؟",
+      "expect": {
+        "tool": null
+      }
+    },
+    {
+      "id": "g8",
+      "cat": "تحويل",
+      "prompt": "تمام",
+      "expect": {
+        "tool": null
+      }
+    },
+    {
+      "id": "x2",
+      "cat": "نص",
+      "prompt": "عدد كلمات: الكيمياء مادة ممتعة جدا",
+      "expect": {
+        "tool": "text.wordcount"
+      }
+    },
+    {
+      "id": "x3",
+      "cat": "نص",
+      "prompt": "كام كلمة في: أنا طالب",
+      "expect": {
+        "tool": "text.wordcount"
+      }
+    },
+    {
+      "id": "s3",
+      "cat": "متعدد الخطوات",
+      "prompt": "احسب 10% من 300 وبعدين اجمع 45",
+      "expect": {
+        "tool": "math.calc",
+        "value": "75"
+      }
+    },
+    {
+      "id": "tr1",
+      "cat": "ترجمة",
+      "prompt": "ترجم للإنجليزي: أنا طالب في الثانوية الأزهرية",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "student",
+          "secondary",
+          "Azhar"
+        ]
+      }
+    },
+    {
+      "id": "tr2",
+      "cat": "ترجمة",
+      "prompt": "ترجم للعربي: The mitochondrion is the powerhouse of the cell",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "ميتوكوندريا",
+          "الميتوكوندريا"
+        ]
+      }
+    },
+    {
+      "id": "tr3",
+      "cat": "ترجمة",
+      "prompt": "ترجم للعربي: Photosynthesis occurs in the chloroplast",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "البناء الضوئي",
+          "كلوروفيل",
+          "البلاستيدات"
+        ]
+      }
+    },
+    {
+      "id": "tr4",
+      "cat": "ترجمة",
+      "prompt": "Translate to English: الرابطة التساهمية تشارك فيها الإلكترونات",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "covalent",
+          "electrons",
+          "electron"
+        ]
+      }
+    },
+    {
+      "id": "tr5",
+      "cat": "ترجمة",
+      "prompt": "ترجم للعربي: Water boils at one hundred degrees Celsius",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "الماء",
+          "يغلي",
+          "درجة"
+        ]
+      }
+    },
+    {
+      "id": "f1",
+      "cat": "ملفات",
+      "prompt": "لخّص الملف المرفق في ٣ نقط",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "f2",
+      "cat": "ملفات",
+      "prompt": "استخرج التواريخ من الملف المرفق",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "f3",
+      "cat": "ملفات",
+      "prompt": "كام صفحة في الملف المرفق؟",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "f4",
+      "cat": "ملفات",
+      "prompt": "حوّل الجدول في الملف لصيغة نصية",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "f5",
+      "cat": "ملفات",
+      "prompt": "إيه عنوان أول صفحة في الملف؟",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "r5",
+      "cat": "نحو",
+      "prompt": "أعرب: جاء الطلابُ جميعًا",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "r6",
+      "cat": "نحو",
+      "prompt": "استخرج المبتدأ والخبر من: العلمُ نورٌ",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "العلم",
+          "نور"
+        ]
+      }
+    },
+    {
+      "id": "r7",
+      "cat": "نحو",
+      "prompt": "صحّح: لن يذهبون إلى المدرسة",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "يذهبوا"
+        ]
+      }
+    },
+    {
+      "id": "bl1",
+      "cat": "بلاغة",
+      "prompt": "استخرج الاستعارة من: ابتسم الصباح",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "bl2",
+      "cat": "بلاغة",
+      "prompt": "ما نوع الصورة في: كأن القمر مصباح",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "تشبيه"
+        ]
+      }
+    },
+    {
+      "id": "en1",
+      "cat": "إنجليزي",
+      "prompt": "صحح: She don't like chemistry",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "doesn't",
+          "does not"
+        ]
+      }
+    },
+    {
+      "id": "en2",
+      "cat": "إنجليزي",
+      "prompt": "اكتب جملة إنجليزية فيها present perfect",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "has ",
+          "have "
+        ]
+      }
+    },
+    {
+      "id": "k4",
+      "cat": "كيمياء",
+      "prompt": "وازن: H2 + O2 -> H2O",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "2H2",
+          "2 H2",
+          "2H₂"
+        ]
+      }
+    },
+    {
+      "id": "k5",
+      "cat": "كيمياء",
+      "prompt": "ما هو الرقم الهيدروجيني لمحلول متعادل؟",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "7"
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "cat": "أحياء",
+      "prompt": "اذكر مرحلتين من الانقسام الميتوزي",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "ms1",
+      "cat": "رياضيات خطوة بخطوة",
+      "prompt": "حل المعادلة: 2x + 6 = 20",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "7"
+        ]
+      }
+    },
+    {
+      "id": "ms2",
+      "cat": "رياضيات خطوة بخطوة",
+      "prompt": "مساحة مستطيل طوله 8 وعرضه 5",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "40"
+        ]
+      }
+    },
+    {
+      "id": "ms3",
+      "cat": "رياضيات خطوة بخطوة",
+      "prompt": "محيط دايرة نصف قطرها 7 (بـπ)",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "44",
+          "43.9",
+          "14π"
+        ]
+      }
+    },
+    {
+      "id": "sw1",
+      "cat": "بحث بمصادر",
+      "prompt": "ابحث عن أحدث أخبار الذهب في مصر وقولي المصدر",
+      "expect": {
+        "tool": "web.search",
+        "min_results": 1
+      }
+    },
+    {
+      "id": "sw2",
+      "cat": "بحث بمصادر",
+      "prompt": "ابحث عن مواعيد امتحانات الثانوية الأزهرية",
+      "expect": {
+        "tool": "web.search"
+      }
+    },
+    {
+      "id": "g9",
+      "cat": "تحويل",
+      "prompt": "ازيك يا كيميت",
+      "expect": {
+        "tool": null
+      }
+    },
+    {
+      "id": "g10",
+      "cat": "تحويل",
+      "prompt": "بحبك",
+      "expect": {
+        "tool": null
+      }
+    },
+    {
+      "id": "tr6",
+      "cat": "ترجمة",
+      "prompt": "ترجم للإنجليزي: الطالب بيذاكر الكيمياء كل يوم",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "student",
+          "studies",
+          "chemistry"
+        ]
+      }
+    },
+    {
+      "id": "tr7",
+      "cat": "ترجمة",
+      "prompt": "Translate to Arabic: The exam starts at nine in the morning",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "الامتحان",
+          "التاسعة",
+          "صباح"
+        ]
+      }
+    },
+    {
+      "id": "tr8",
+      "cat": "ترجمة",
+      "prompt": "ترجم للعربي: The cell membrane controls what enters the cell",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "الغشاء",
+          "الخلية"
+        ]
+      }
+    },
+    {
+      "id": "tr9",
+      "cat": "ترجمة",
+      "prompt": "ترجم للإنجليزي: الأزهر جامع وجامعة",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "Azhar",
+          "mosque",
+          "university"
+        ]
+      }
+    },
+    {
+      "id": "tr10",
+      "cat": "ترجمة",
+      "prompt": "ترجم للعربي: Osmosis is the movement of water molecules",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "الأسموزية",
+          "الانتشار",
+          "الماء"
+        ]
+      }
+    },
+    {
+      "id": "f6",
+      "cat": "ملفات",
+      "prompt": "استخرج الجداول من الملف المرفق",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "f7",
+      "cat": "ملفات",
+      "prompt": "اقرأ الملف المرفق وقولي فيه كام فقرة",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "f8",
+      "cat": "ملفات",
+      "prompt": "لخّص الملف المرفق لجملتين بس",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "f9",
+      "cat": "ملفات",
+      "prompt": "إيه أسماء الأشخاص المذكورين في الملف؟",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "f10",
+      "cat": "ملفات",
+      "prompt": "هل الملف المرفق فيه أرقام؟ اذكرها",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "r8",
+      "cat": "نحو",
+      "prompt": "أعرب: كاد الطالبُ ينجح",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "r9",
+      "cat": "نحو",
+      "prompt": "ما نوع «ما» في: ما أجملَ السماءَ",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "تعجب",
+          "تعجبية"
+        ]
+      }
+    },
+    {
+      "id": "r10",
+      "cat": "نحو",
+      "prompt": "حوّل: الطالب مجتهد إلى جمع",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "الطلاب",
+          "مجتهدون"
+        ]
+      }
+    },
+    {
+      "id": "bl3",
+      "cat": "بلاغة",
+      "prompt": "ما نوع الأسلوب في: يا ليت الشباب يعود",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "تمني",
+          "تمنّي"
+        ]
+      }
+    },
+    {
+      "id": "bl4",
+      "cat": "بلاغة",
+      "prompt": "اشرح الكناية في: فلان طويل اليد",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "en3",
+      "cat": "إنجليزي",
+      "prompt": "اكتب جملة فيها passive voice",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "was ",
+          "is ",
+          "were ",
+          "be "
+        ]
+      }
+    },
+    {
+      "id": "en4",
+      "cat": "إنجليزي",
+      "prompt": "صحح: I have saw this film yesterday",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "seen"
+        ]
+      }
+    },
+    {
+      "id": "k6",
+      "cat": "كيمياء",
+      "prompt": "ما هو العنصر الذي عدده الذري 11؟",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "صوديوم",
+          "الصوديوم"
+        ]
+      }
+    },
+    {
+      "id": "k7",
+      "cat": "كيمياء",
+      "prompt": "اشرح الفرق بين الحمض والقاعدة",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "b5",
+      "cat": "أحياء",
+      "prompt": "ما وظيفة الكلوروفيل؟",
+      "expect": {
+        "model_needed": true
+      }
+    },
+    {
+      "id": "ms4",
+      "cat": "رياضيات خطوة بخطوة",
+      "prompt": "حل: 3x = 21",
+      "expect": {
+        "model_needed": true,
+        "contains_any": [
+          "7"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "provider": "pollinations.ai",
+  "cost": "free, no key, 1 image per 45s per IP",
+  "note": "cropped 44px bottom to drop watermark",
+  "variants": [
+    {
+      "file": "cleopatra-avatar-r1.png",
+      "model": "flux",
+      "seed": "3001",
+      "desc": "stylized avatar, dark teal bg, gold rim light, front view",
+      "prompt": "clean 3D game character render of Cleopatra, an ancient Egyptian queen avatar, bold black Egyptian kohl eyeliner extended toward the temples, a nemes headdress of blue and gold stripes flaring out above the shoulders in two flaps, a golden cobra uraeus on the brow, a wide gold usekh collar, a long sleeved white linen tunic closed to the neck, fully covered, no bare shoulders, sitting at a wooden desk typing on a laptop computer, semi realistic stylized character design, game avatar, soft studio lighting, high detail"
+    },
+    {
+      "file": "cleopatra-avatar-r2.png",
+      "model": "flux",
+      "seed": "3002",
+      "desc": "stylized avatar, warm sandstone room, side three quarter",
+      "prompt": "clean 3D game character render of Cleopatra, an ancient Egyptian queen avatar, bold black Egyptian kohl eyeliner extended toward the temples, a nemes headdress of blue and gold stripes flaring out above the shoulders in two flaps, a golden cobra uraeus on the brow, a wide gold usekh collar, a long sleeved white linen tunic closed to the neck, fully covered, no bare shoulders, sitting at a wooden desk typing on a laptop computer, semi realistic stylized character design, game avatar, soft studio lighting, high detail"
+    },
+    {
+      "file": "cleopatra-avatar-r3.png",
+      "model": "flux",
+      "seed": "3003",
+      "desc": "stylized avatar, dark room, blue laptop glow on face",
+      "prompt": "clean 3D game character render of Cleopatra, an ancient Egyptian queen avatar, bold black Egyptian kohl eyeliner extended toward the temples, a nemes headdress of blue and gold stripes flaring out above the shoulders in two flaps, a golden cobra uraeus on the brow, a wide gold usekh collar, a long sleeved white linen tunic closed to the neck, fully covered, no bare shoulders, sitting at a wooden desk typing on a laptop computer, semi realistic stylized character design, game avatar, soft studio lighting, high detail"
+    },
+    {
+      "file": "cleopatra-avatar-s1.png",
+      "model": "flux",
+      "seed": "4003",
+      "desc": "stylized avatar behind desk with laptop, teal studio (desk instruction ignored by model)",
+      "prompt": "stylized 3D game character render of Cleopatra, an ancient Egyptian queen avatar, bold black kohl eyeliner extended to the temples, a blue and gold striped nemes headdress with two flaps falling over the shoulders, a golden cobra uraeus on the brow, a wide gold usekh collar, a high necked long sleeved white and gold tunic, she sits behind a wooden desk with an open laptop in front of her, both hands on the keyboard, framed from the waist up, the desk and laptop hide her body, game avatar, clean studio lighting, high detail"
+    },
+    {
+      "file": "cleopatra-avatar-s2.png",
+      "model": "sana",
+      "seed": "4002",
+      "desc": "stylized avatar behind desk with laptop, sandstone office (desk instruction ignored by model)",
+      "prompt": "stylized 3D game character render of Cleopatra, an ancient Egyptian queen avatar, bold black kohl eyeliner extended to the temples, a blue and gold striped nemes headdress with two flaps falling over the shoulders, a golden cobra uraeus on the brow, a wide gold usekh collar, a high necked long sleeved white and gold tunic, she sits behind a wooden desk with an open laptop in front of her, both hands on the keyboard, framed from the waist up, the desk and laptop hide her body, game avatar, clean studio lighting, high detail"
+    }
+  ]
+}

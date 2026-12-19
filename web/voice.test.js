@@ -1,0 +1,13 @@
+const assert = require("assert");
+const V = require("./voice.js");
+assert.strictEqual(V.canSpeak({}), false);
+assert.strictEqual(V.canListen({}), false);
+assert.strictEqual(V.canListen({ webkitSpeechRecognition: function () {} }), true);
+const spoken = [];
+const w = { speechSynthesis: { cancel() {}, speak(u) { spoken.push(u); } }, SpeechSynthesisUtterance: function (t) { this.text = t; } };
+assert.strictEqual(V.canSpeak(w), true);
+assert.strictEqual(V.speak("**مرحبا** https://x.com", w), true);
+assert.strictEqual(spoken[0].lang, "ar-EG");
+assert.strictEqual(spoken[0].text, "مرحبا");
+assert.strictEqual(V.speak("hi", {}), false);
+console.log("voice ok");

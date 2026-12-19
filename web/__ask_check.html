@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><title>ask check</title>
+<style>html,body{margin:0;height:100%}iframe{border:0;width:100%;height:100vh}</style></head>
+<body>
+<iframe id="frame"></iframe>
+<script>
+const QUESTION = "اشرحلي الرابطة التساهمية في جملة واحدة";
+const EMAIL = "ask-" + Date.now() + "@example.com";
+const PASSWORD = "AskCheckPass123!";
+async function post(path, body) {
+  const r = await fetch(path, { method: "POST", headers: { "content-type": "application/json" },
+    body: JSON.stringify(body), credentials: "same-origin" });
+  return r.status;
+}
+(async () => {
+  await post("/auth/register", { email: EMAIL, password: PASSWORD, display_name: "فحص" });
+  await post("/auth/login", { email: EMAIL, password: PASSWORD });
+  const frame = document.getElementById("frame");
+  frame.src = "/ask.html";
+  await new Promise((resolve) => frame.addEventListener("load", resolve, { once: true }));
+  const doc = frame.contentDocument;
+  const input = doc.getElementById("input");
+  input.value = QUESTION;
+  doc.getElementById("composer").requestSubmit();
+  // نستنى حدث «الرد خلص» اللي الصفحة نفسها بتطلقه — مفيش polling
+  const done = new Promise((resolve) => {
+    doc.addEventListener("kemet:reply-done", (event) => resolve(event.detail), { once: true });
+  });
+  const detail = await Promise.race([done, new Promise((r) => setTimeout(() => r(null), 15000))]);
+  const stop = doc.getElementById("stop");
+  const reply = doc.querySelector(".msg.bot");
+  document.title = "ask ok=" + (reply ? reply.textContent.length : 0) +
+    " doneEvent=" + (detail ? "yes" : "no") +
+    " stopHidden=" + (!stop.classList.contains("on")) +
+    " inputEmpty=" + (input.value === "");
+})();
+</script>
+</body></html>
