@@ -1,0 +1,13 @@
+Third-party material in this repository, and material that is not part of it
+---------------------------------------------------------------------------
+
+This repository is licensed under the MIT license (see LICENSE). That license
+covers the code here. It does not grant any rights to third-party content.
+
+- app/assets/fonts/ contains Noto Sans Arabic, released by Google under the SIL
+  Open Font License 1.1. The license text is in app/assets/fonts/OFL.txt and
+  stays with the fonts.
+- The curriculum and book text the live service answers from is not included in
+  this repository, and nothing here grants rights to redistribute it.
+- Any API keys, bot tokens, database URLs or other credentials are not included.
+  Configuration comes from environment variables; .env.example lists the names.
